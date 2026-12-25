@@ -2,9 +2,10 @@
 # survey_documentation.pl - find every function of a set of PDL distributions from their
 # source trees, without building them, and record how well each one is documented.
 #
-#   perl tools/survey_documentation.pl CLONE_DIR OUT.json
+#   perl tools/survey_documentation.pl CLONE_DIR OUT.json [results/repositories.tsv]
 #
-# For each repository under CLONE_DIR:
+# For each repository under CLONE_DIR (with a list: those it calls active, so that clones
+# left from an earlier run do not count):
 #   1. .pd files are run through PDL::PP, which writes the .pm with its POD.  Nothing is
 #      compiled, so the C libraries that a distribution wraps are not needed.  A .pd that
 #      cannot be processed (it runs a missing program, say) is read as text instead, and
@@ -32,17 +33,23 @@ use POSIX qw(strftime);
 use PDL ();
 use PDL::Doc;
 
-my ($clones, $out) = @ARGV;
-die "usage: $0 CLONE_DIR OUT.json\n" if !defined $out or !-d $clones;
+my ($clones, $out, $list) = @ARGV;
+die "usage: $0 CLONE_DIR OUT.json [repositories.tsv]\n" if !defined $out or !-d $clones;
 $clones = abs_path($clones);
 my $tmp = tempdir(CLEANUP => 1);
 my $SKIP = qr{(?:^|/)(?:\.git|t|xt|inc|blib|examples?|local|dot-git|share|maint)(?:/|$)};
 my $PP_TIMEOUT = 60;    # seconds for one .pd
 my %RANK = (pdldoc => 0, 'pdldoc-noref' => 1, pod => 2, code => 3);
 
+my %active;
+if (defined $list) {
+  open my $l, '<', $list or die "$list: $!\n";
+  m{^[^#\t]*/([^/\t]+)\tactive$} and $active{$1} = 1 while <$l>;
+  die "$list names no active repository\n" if !%active;
+}
 my (%repos, @functions);
 opendir my $dh, $clones or die "$clones: $!\n";
-for my $repo (sort { lc $a cmp lc $b } grep { !/^\./ && -d "$clones/$_" } readdir $dh) {
+for my $repo (sort { lc $a cmp lc $b } grep { !/^\./ && -d "$clones/$_" && (!%active || $active{$_}) } readdir $dh) {
   my ($info, $funcs) = survey(abs_path("$clones/$repo"), $repo);
   next if !$info;
   $repos{$repo} = $info;

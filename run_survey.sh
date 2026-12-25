@@ -13,6 +13,6 @@ if [ -z "$KEEP_LIST" ]; then
   mv results/repositories.tmp results/repositories.tsv
 fi
 sh tools/clone_repositories.sh results/repositories.tsv "$clones"
-"$perl" tools/survey_documentation.pl "$clones" results/functions.json
+"$perl" tools/survey_documentation.pl "$clones" results/functions.json results/repositories.tsv
 "$perl" tools/write_report.pl results/functions.json results/repositories.tsv "$clones/devops/data/project.yml" > results/REPORT.md
 echo "wrote results/functions.json and results/REPORT.md"

@@ -9,7 +9,7 @@ The results are a snapshot. The report gives the date, and the commit read for e
 
 ## Method
 
-1. List the organisation's repositories and make shallow clones of the active ones, eight at a time. The website's repository is skipped: it is not a Perl distribution, and is larger than all the others together.
+1. List the organisation's repositories and make shallow clones of the active ones, eight at a time. Two are skipped because they hold no PDL distribution: the website and a copy of Devel::Cover.
 2. Run each `.pd` file through `PDL::PP`, which writes the `.pm` with its POD. Nothing is compiled, so OpenCV, HDF5 and the other wrapped libraries are not needed. A `.pd` that `PDL::PP` cannot process here is read as text, and named in the report.
 3. Read every `.pm` and `.pod` with PDL::Doc's own parser. This gives what `pdldoc` lists.
 4. Look for the remaining functions in the rest of the POD, in `sub` lines and in `@EXPORT` lists.
