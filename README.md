@@ -1,0 +1,56 @@
+# PDL-Doc-Survey
+
+Lists the functions of the PDL distributions in the [PDLPorters](https://github.com/PDLPorters) organisation, read from their source without building them, and shows how each one is documented.
+
+- [`results/REPORT.md`](results/REPORT.md): what pdldoc lists for each repository, and what it misses
+- [`results/functions.json`](results/functions.json): every function found, with module, description, signature and usage
+
+The results are a snapshot. The report gives the date, and the commit read for each repository.
+
+## Method
+
+1. List the organisation's repositories and make shallow clones of the active ones, eight at a time. The website's repository is skipped: it is not a Perl distribution, and is larger than all the others together.
+2. Run each `.pd` file through `PDL::PP`, which writes the `.pm` with its POD. Nothing is compiled, so OpenCV, HDF5 and the other wrapped libraries are not needed. A `.pd` that `PDL::PP` cannot process here is read as text, and named in the report.
+3. Read every `.pm` and `.pod` with PDL::Doc's own parser. This gives what `pdldoc` lists.
+4. Look for the remaining functions in the rest of the POD, in `sub` lines and in `@EXPORT` lists.
+
+Each function in the JSON has a `source`:
+
+| `source` | Meaning |
+|---|---|
+| `pdldoc` | pdldoc lists it, with a `=for ref` description |
+| `pdldoc-noref` | pdldoc lists it without a description; `ref` is the first sentence of its POD |
+| `pod` | documented outside the headings that pdldoc reads; `ref` as above |
+| `code` | a public sub or export with no POD of its own, internal helpers included |
+
+## Check against real builds
+
+`tools/compare_with_built.pl` compares the JSON with the databases that `make` writes. For the 24 distributions that were built and have functions in their database, PDL itself included, the survey found all 1004 functions that pdldoc lists.
+
+## Use
+
+Needs `git`, `curl` and a perl with PDL 2.106 or later.
+
+```sh
+sh run_survey.sh                       # list, clone, read, report
+perl tools/find_function.pl parquet    # search the JSON by words
+prove t/
+```
+
+Step 2 runs Perl code from the cloned repositories.
+
+The clones go into `clones/` and take about 125 MB (December 2026). A second run fetches only what changed. The clones can be deleted afterwards: searching needs only `results/functions.json`.
+
+| File | Purpose |
+|---|---|
+| `run_survey.sh` | the whole survey |
+| `tools/list_repositories.pl` | repository list from GitHub's public API |
+| `tools/clone_repositories.sh` | shallow clones, or updates of them |
+| `tools/survey_documentation.pl` | steps 2 to 4 |
+| `tools/write_report.pl` | JSON to `REPORT.md` |
+| `tools/find_function.pl` | word search |
+| `tools/compare_with_built.pl` | check against built pdldoc databases |
+
+## License
+
+Copyright (c) 2026 by goosh_cpan. The same terms as Perl 5 itself; see `LICENSE`.
