@@ -37,6 +37,12 @@ perl tools/find_function.pl parquet    # search the JSON by words
 prove t/
 ```
 
+`run_survey.sh` ends with a summary: the repositories surveyed, the functions by `source`, and the number of repositories for each finding. To print the summary again from the saved results, without a new survey:
+
+```sh
+perl tools/write_report.pl results/functions.json results/repositories.tsv > /dev/null
+```
+
 Step 2 runs Perl code from the cloned repositories.
 
 The clones go into `clones/` and take about 125 MB (December 2026). A second run fetches only what changed. The clones can be deleted afterwards: searching needs only `results/functions.json`.
