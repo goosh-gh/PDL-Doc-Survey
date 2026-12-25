@@ -3,6 +3,8 @@
 #
 #   perl tools/write_report.pl results/functions.json results/repositories.tsv \
 #        [CLONE_DIR/devops/data/project.yml] > results/REPORT.md
+#
+# Also prints a short summary to standard error, for the terminal.
 use strict;
 use warnings;
 use JSON::PP;
@@ -17,7 +19,9 @@ my @note = map { /^#\s*(.*)/ ? $1 : () } split /\n/, slurp($list);
 my @src = qw(pdldoc pdldoc-noref pod code);
 my %n; $n{ $_->{source} }++ for @{ $j->{functions} };
 sub n { my ($r, @s) = @_; my $t = 0; $t += $R->{$r}{functions}{$_} // 0 for @s; $t }
+my %count;
 sub section { my ($title, $text, @names) = @_;
+  $count{$title} = @names;
   print "## $title (", scalar @names, ")\n\n$text\n\n", (@names ? join(', ', @names) : 'None.'), "\n\n" }
 
 my @all  = sort { lc $a cmp lc $b } keys %$R;
@@ -55,3 +59,16 @@ if (defined $project and -f $project) {
 print "## All repositories\n\n| Repository | Commit | Date | Hook | ", join(' | ', @src), " |\n|---|---|---|---|---:|---:|---:|---:|\n";
 print "| $_ | ", substr($R->{$_}{commit}, 0, 7), " | $R->{$_}{date} | ", $R->{$_}{hook} || '-', " | ",
   join(' | ', do { my $r = $_; map n($r, $_), @src }), " |\n" for @all;
+
+# --- summary for the terminal
+my %status;
+/^[^#\t]+\t(\w+)/ and $status{$1}++ for split /\n/, slurp($list);
+my $left_out = join ', ', map "$status{$_} $_", grep $status{$_}, qw(archived other);
+print STDERR "\n", scalar @all, " repositories surveyed, of ", $status{active} // 0, " active",
+  ($left_out ? " (left out: $left_out)" : ''), "\n";
+printf STDERR "%d functions\n", scalar @{ $j->{functions} };
+printf STDERR "  %5d %s\n", $n{$_} // 0, $_ for @src;
+print STDERR "Repositories by finding\n";
+printf STDERR "  %5d %s\n", $count{$_}, $_
+  for 'No pdldoc hook', 'Hook present, no function listed', 'Functions listed, none with a description', 'No issue-notify.yml';
+printf STDERR "%d .pd files read as text\n\n", $count{'.pd files read as text'};
