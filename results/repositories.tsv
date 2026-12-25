@@ -16,7 +16,7 @@ PDLPorters/Alien-TensorRT	active
 PDLPorters/Alien-TensorRT-EdgeLLM	active
 PDLPorters/Alien-XGBoost	active
 PDLPorters/App-Prima-REPL	active
-PDLPorters/Devel--Cover	active
+PDLPorters/Devel--Cover	other
 PDLPorters/devops	active
 PDLPorters/extutils-f77	active
 PDLPorters/pdl	active
@@ -107,7 +107,7 @@ PDLPorters/pdla-io-misc	archived
 PDLPorters/pdla-rest	archived
 PDLPorters/pdla-stats	archived
 PDLPorters/pdla-transform	archived
-PDLPorters/pdlporters.github.com	active
+PDLPorters/pdlporters.github.com	other
 PDLPorters/PDLx-FFI	active
 PDLPorters/perl5-PGPLOT	active
 PDLPorters/SciPDL	active

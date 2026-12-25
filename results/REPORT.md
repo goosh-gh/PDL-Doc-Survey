@@ -1,14 +1,14 @@
 # Survey of PDL function documentation
 
-Made 2026-12-25 by `run_survey.sh` with PDL 2.106, from 95 repositories.
+Made 2026-12-25 by `run_survey.sh` with PDL 2.106, from 94 repositories.
 
 | Functions | Count | Meaning |
 |---|---:|---|
 | pdldoc | 2315 | pdldoc lists it with a description (`=for ref`) |
-| pdldoc-noref | 625 | pdldoc lists it without a description; the first sentence of its POD is used here |
-| pod | 214 | has POD, but outside the headings pdldoc reads |
-| code | 2067 | public sub or export with no POD of its own; includes internal helpers |
-| total | 5221 | |
+| pdldoc-noref | 587 | pdldoc lists it without a description; the first sentence of its POD is used here |
+| pod | 208 | has POD, but outside the headings pdldoc reads |
+| code | 1751 | public sub or export with no POD of its own; includes internal helpers |
+| total | 4861 | |
 
 ## No pdldoc hook (21)
 
@@ -28,11 +28,11 @@ No `=for ref` line.
 
 PDL-Graphics-Prima, PDL-IO-Matlab, PDL-IO-Protobuf, PDL-IO-Safetensors, PDL-ML, PDL-ML-Gateway, PDL-ML-Serve, PDL-ML-Vision, PDL-Perldl2, PDL-SampleData, PDL-Transform-Proj4
 
-## Odd names (5)
+## Odd names (4)
 
 PDL::Doc splits `=head2 f($x, $y)` at the comma before it removes the parentheses, so `$y)` becomes another name of `f`. These are left out of the JSON.
 
-Devel--Cover: `@coverage)`, PDL-IO-Protobuf: `$class` `$class_or_msg` `$dest` `$field` `%opts)`, PDL-IO-Safetensors: `[\%metadata])` `\%tensors`, PDL-ML: `$package` `%opts)` `\@extensions)` `%opts)`, PDL-ML-Gateway: `$body)` `$headers` `$opts)` `$payload)` `$prompt` `$url`
+PDL-IO-Protobuf: `$class` `$class_or_msg` `$dest` `$field` `%opts)`, PDL-IO-Safetensors: `[\%metadata])` `\%tensors`, PDL-ML: `$package` `%opts)` `\@extensions)` `%opts)`, PDL-ML-Gateway: `$body)` `$headers` `$opts)` `$payload)` `$prompt` `$url`
 
 ## .pd files read as text (3)
 
@@ -40,11 +40,11 @@ Devel--Cover: `@coverage)`, PDL-IO-Protobuf: `$class` `$class_or_msg` `$dest` `$
 
 PDL-DSP-Iir `iir.pd`, PDL-Fit-Levmar `levmar.pd`, PDL-Fit-OO `lib/PDL/Fit/Householder.pd`
 
-## No issue-notify.yml (50)
+## No issue-notify.yml (49)
 
 No `.github/workflows/issue-notify.yml`.
 
-Alien-Arrow, Alien-DuckDB, Alien-FAISS, Alien-libggml, Alien-libonnxruntime, Alien-LibTorch, Alien-LiteRT, Alien-MLPack, Alien-SentencePiece, Alien-TensorRT, Alien-TensorRT-EdgeLLM, Alien-XGBoost, Devel--Cover, PDL-DSP-Iir, PDL-Fit-OO, PDL-IO-Arrow, PDL-IO-DuckDB, PDL-IO-GGUF, PDL-IO-ONNX, PDL-IO-Protobuf, PDL-IO-Safetensors, PDL-ML, PDL-ML-A2A, PDL-ML-Agent, PDL-ML-Dataset, PDL-ML-Engine-LibTorch, PDL-ML-Engine-LiteRT, PDL-ML-Engine-MLPack, PDL-ML-Engine-ONNX, PDL-ML-Engine-TensorRT, PDL-ML-Engine-TensorRT-EdgeLLM, PDL-ML-Engine-XGBoost, PDL-ML-Gateway, PDL-ML-Hub, PDL-ML-MCP, PDL-ML-Metrics, PDL-ML-NDArray, PDL-ML-Preprocess, PDL-ML-Quantize, PDL-ML-RAG, PDL-ML-Serve, PDL-ML-Token-SentencePiece, PDL-ML-Token-Tokenisers, PDL-ML-Transformers, PDL-ML-Vector-FAISS, PDL-ML-Vision, PDL-Parallel-MPI, PDL-SampleData, PDL-StatPhys-Cluster, PDLx-FFI
+Alien-Arrow, Alien-DuckDB, Alien-FAISS, Alien-libggml, Alien-libonnxruntime, Alien-LibTorch, Alien-LiteRT, Alien-MLPack, Alien-SentencePiece, Alien-TensorRT, Alien-TensorRT-EdgeLLM, Alien-XGBoost, PDL-DSP-Iir, PDL-Fit-OO, PDL-IO-Arrow, PDL-IO-DuckDB, PDL-IO-GGUF, PDL-IO-ONNX, PDL-IO-Protobuf, PDL-IO-Safetensors, PDL-ML, PDL-ML-A2A, PDL-ML-Agent, PDL-ML-Dataset, PDL-ML-Engine-LibTorch, PDL-ML-Engine-LiteRT, PDL-ML-Engine-MLPack, PDL-ML-Engine-ONNX, PDL-ML-Engine-TensorRT, PDL-ML-Engine-TensorRT-EdgeLLM, PDL-ML-Engine-XGBoost, PDL-ML-Gateway, PDL-ML-Hub, PDL-ML-MCP, PDL-ML-Metrics, PDL-ML-NDArray, PDL-ML-Preprocess, PDL-ML-Quantize, PDL-ML-RAG, PDL-ML-Serve, PDL-ML-Token-SentencePiece, PDL-ML-Token-Tokenisers, PDL-ML-Transformers, PDL-ML-Vector-FAISS, PDL-ML-Vision, PDL-Parallel-MPI, PDL-SampleData, PDL-StatPhys-Cluster, PDLx-FFI
 
 ## Not in devops data/project.yml (56)
 
@@ -73,7 +73,6 @@ Alien-Arrow, Alien-DuckDB, Alien-FAISS, Alien-libggml, Alien-libonnxruntime, Ali
 | Alien-TensorRT-EdgeLLM | e711b43 | 2026-12-24 | - | 0 | 0 | 0 | 1 |
 | Alien-XGBoost | 0d0ecc3 | 2026-12-23 | - | 0 | 0 | 0 | 2 |
 | App-Prima-REPL | 4240c21 | 2024-09-30 | - | 0 | 0 | 11 | 59 |
-| Devel--Cover | 7a718d7 | 2024-07-07 | - | 0 | 38 | 6 | 316 |
 | extutils-f77 | c07d13c | 2025-06-02 | - | 0 | 6 | 0 | 10 |
 | pdl | 23ae6b6 | 2026-12-23 | pdlpp_postamble | 658 | 71 | 23 | 293 |
 | PDL-Complex | 4f276ed | 2026-08-19 | pdlpp_postamble | 41 | 2 | 1 | 10 |
