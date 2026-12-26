@@ -31,6 +31,7 @@ my @pdl  = grep $_ eq 'pdl' || /^(?:PDL|pdl)/ || $_ eq 'perl5-PGPLOT', @dist;
 print "# Survey of PDL function documentation\n\n";
 print "Made ", substr($j->{generated}, 0, 10), " by `run_survey.sh` with PDL $j->{pdl_version}, from ", scalar @all, " repositories.",
   (@note ? ' ' . join(' ', @note) : ''), "\n\n";
+print "The survey reads the default branch of each repository on GitHub, not the releases on CPAN. It shows whether a description exists, not whether it is correct.\n\n";
 print "| Functions | Count | Meaning |\n|---|---:|---|\n";
 my %mean = (
   'pdldoc'       => 'pdldoc lists it with a description (`=for ref`)',

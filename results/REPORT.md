@@ -2,6 +2,8 @@
 
 Made 2026-12-25 by `run_survey.sh` with PDL 2.106, from 94 repositories.
 
+The survey reads the default branch of each repository on GitHub, not the releases on CPAN. It shows whether a description exists, not whether it is correct.
+
 | Functions | Count | Meaning |
 |---|---:|---|
 | pdldoc | 2315 | pdldoc lists it with a description (`=for ref`) |

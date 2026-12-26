@@ -7,6 +7,8 @@ Lists the functions of the PDL distributions in the [PDLPorters](https://github.
 
 The results are a snapshot. The report gives the date, and the commit read for each repository.
 
+The survey reads the default branch of each repository on GitHub, not the releases on CPAN. It shows whether a description exists, not whether it is correct.
+
 ## Method
 
 1. List the organisation's repositories and make shallow clones of the active ones, eight at a time. Two are skipped because they hold no PDL distribution: the website and a copy of Devel::Cover.
