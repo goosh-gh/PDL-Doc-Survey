@@ -208,7 +208,7 @@ sub read_module {
       my $sig = squash($v->{Sig});
       $add->($name,
         source => length $ref ? 'pdldoc' : 'pdldoc-noref',
-        ref    => length $ref ? $ref : first_sentence($desc->{$name}{text}),
+        ref    => length $ref ? $ref : first_sentence(($desc->{$name} // $desc->{ $to // '' } // {})->{text}),
         (length $sig ? (signature => $sig) : ()),
         (defined $v->{Usage} ? (usage => $v->{Usage} =~ s/^\s+|\s+$//gr) : ()),
         (defined $to ? (alias_of => $to) : ()));

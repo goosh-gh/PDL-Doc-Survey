@@ -30,6 +30,10 @@ ${eq}head2 bare(\$x, \$y)
 
 Described without C<for ref>. More text.
 
+${eq}head2 twin(\$x, \$n), sibling(\$y)
+
+Two functions in one heading.
+
 ${eq}head1 OTHER
 
 ${eq}over
@@ -44,6 +48,8 @@ ${eq}cut
 
 sub listed {} sub x {}
 sub bare {}
+sub twin {}
+sub sibling {}
 sub elsewhere {}
 sub silent {}
 sub _private {}
@@ -74,7 +80,9 @@ ${eq}cut
 
 EOD
 E3
-is system($^X, (map "-I$_", @INC), "$FindBin::Bin/../tools/survey_documentation.pl", "$dir/c", "$dir/out.json"), 0, 'survey runs';
+my $messages = qx{"$^X" @{[ map qq{"-I$_"}, @INC ]} "$FindBin::Bin/../tools/survey_documentation.pl" "$dir/c" "$dir/out.json" 2>&1};
+is $?, 0, 'survey runs';
+unlike $messages, qr/uninitialized/, 'without warnings';
 open my $fh, '<', "$dir/out.json" or die $!;
 my $j = decode_json(do { local $/; <$fh> });
 my %f = map +($_->{name} => $_), @{ $j->{functions} };
@@ -83,6 +91,8 @@ is $f{listed}{source}, 'pdldoc', '=for ref';
 is $f{listed}{ref}, 'Has a reference line.', 'its text';
 is $f{bare}{source}, 'pdldoc-noref', 'no =for ref';
 is $f{bare}{ref}, 'Described without for ref.', 'first sentence, formatting codes removed';
+is $f{sibling}{alias_of}, 'twin', 'second function of a heading';
+is $f{sibling}{ref}, 'Two functions in one heading.', 'shares its text';
 is $f{elsewhere}{source}, 'pod', '=item in another section';
 is $f{silent}{source}, 'code', 'no POD';
 ok !$f{_private} && !$f{DESTROY}, 'private and special subs left out';
