@@ -1,5 +1,5 @@
 #!/bin/sh
-# run_survey.sh - do the whole survey: list, clone, read, report.
+# run_survey.sh - do the whole survey: list, clone, read, count, report.
 #
 #   sh run_survey.sh [CLONE_DIR]        (default: ./clones)
 #
@@ -14,5 +14,8 @@ if [ -z "$KEEP_LIST" ]; then
 fi
 sh tools/clone_repositories.sh results/repositories.tsv "$clones"
 "$perl" tools/survey_documentation.pl "$clones" results/functions.json results/repositories.tsv
-"$perl" tools/write_report.pl results/functions.json results/repositories.tsv "$clones/devops/data/project.yml" > results/REPORT.md
-echo "wrote results/functions.json and results/REPORT.md"
+sh tools/clone_histories.sh results/repositories.tsv "$clones/.history"
+"$perl" tools/count_commits_after_tag.pl "$clones/.history" results/repositories.tsv > results/commits_after_tag.tmp
+mv results/commits_after_tag.tmp results/commits_after_tag.json
+"$perl" tools/write_report.pl results/functions.json results/repositories.tsv results/commits_after_tag.json "$clones/devops/data/project.yml" > results/REPORT.md
+echo "wrote results/functions.json, results/commits_after_tag.json and results/REPORT.md"

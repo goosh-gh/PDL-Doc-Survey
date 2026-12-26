@@ -116,4 +116,56 @@ is $?, 0, 'report runs';
 like $summary, qr/^1 repositories surveyed, of 1 active \(left out: 1 archived, 1 other\)$/m, 'summary: repositories';
 like $summary, qr/^${\scalar keys %f} functions$/m, 'summary: functions';
 ok -s "$dir/REPORT.md", 'report written';
+
+# Commits after the latest tag, on made-up repositories
+SKIP: {
+  skip 'no git', 13 if system('git --version >/dev/null 2>&1') != 0;
+  local @ENV{qw(GIT_CONFIG_GLOBAL GIT_CONFIG_NOSYSTEM GIT_AUTHOR_NAME GIT_AUTHOR_EMAIL GIT_COMMITTER_NAME GIT_COMMITTER_EMAIL)} =
+    ('/dev/null', 1, ('t', 't@example.com') x 2);
+  my $git = sub { my $repo = shift; system('git', "--git-dir=$dir/h/$repo.git", @_) == 0 or die "git @_ failed" };
+  my $commit = sub { my ($repo, $subject, $day, $branch) = @_;
+    local @ENV{qw(GIT_AUTHOR_DATE GIT_COMMITTER_DATE)} = ("2026-01-${day}T12:00:00Z") x 2;
+    my $at = "refs/heads/" . ($branch // 'main');
+    my $dot = "$dir/h/$repo.git";
+    chomp(my $tree = qx{git --git-dir="$dot" hash-object -t tree -w /dev/null});
+    chomp(my $parent = qx{git --git-dir="$dot" rev-parse -q --verify $at});
+    open my $p, '-|', 'git', "--git-dir=$dot", 'commit-tree', $tree, ($parent ? ('-p', $parent) : ()), '-m', $subject or die $!;
+    chomp(my $id = <$p>); close $p;
+    $git->($repo, 'update-ref', $at, $id) };
+  make_path("$dir/h");
+  for (qw(Ahead Even Untagged)) {
+    system('git', 'init', '-q', '--bare', "$dir/h/$_.git") == 0 or die 'git init failed';
+    $git->($_, qw(symbolic-ref HEAD refs/heads/main));
+    $commit->($_, 'first', '01');
+  }
+  $git->('Ahead', qw(tag 0.1 main));
+  $commit->('Ahead', 'second', '02');
+  $git->('Ahead', qw(tag 0.2 main));
+  $commit->('Ahead', "change $_", "0$_") for 3 .. 8;
+  $commit->('Ahead', 'a | b <c> d_e', '09');
+  $git->('Ahead', qw(branch side 0.1));
+  $commit->('Ahead', 'elsewhere', '10', 'side');
+  $git->('Ahead', qw(tag 0.9 side));
+  $git->('Even', qw(tag release/1.0 main));
+  put('list3.tsv', join '', map("Org/$_\tactive\n", qw(Ahead Even Untagged Missing)), "Org/Old\tarchived\n");
+  my $said = qx{"$^X" "$FindBin::Bin/../tools/count_commits_after_tag.pl" "$dir/h" "$dir/list3.tsv" 2>&1 >"$dir/tags.json"};
+  is $said, "no history: Missing\n", 'count runs, and names the repository without a history';
+  open $fh, '<', "$dir/tags.json" or die $!;
+  my $t = decode_json(do { local $/; <$fh> })->{repositories};
+  is_deeply [sort keys %$t], [qw(Ahead Even Missing Untagged)], 'only the active repositories';
+  is $t->{Ahead}{tag}, '0.2', 'latest tag of the default branch, not of another one';
+  is $t->{Ahead}{tag_date}, '2026-01-02', 'its date';
+  is @{ $t->{Ahead}{commits} }, 7, 'commits after it';
+  is $t->{Ahead}{commits}[0]{subject}, 'a | b <c> d_e', 'newest first';
+  is_deeply $t->{Even}{commits}, [], 'none after the tag';
+  ok !exists $t->{Untagged}{tag}, 'no tag';
+  $summary = qx{"$^X" "$FindBin::Bin/../tools/write_report.pl" "$dir/out2.json" "$dir/list2.tsv" "$dir/tags.json" 2>&1 >"$dir/REPORT.md"};
+  like $summary, qr/^ +1 repositories with some\n +1 with none\n +1 without a tag\n +1 not readable$/m, 'summary: tags';
+  open $fh, '<', "$dir/REPORT.md" or die $!;
+  my $report = do { local $/; <$fh> };
+  like $report, qr{^\| \[Ahead\]\(https://github.com/Org/Ahead\) \| 0\.2 \| 2026-01-02 \| \[7\]\(\S+/compare/0\.2\.\.\.HEAD\) \|}m, 'row of the table';
+  like $report, qr{a \\\| b &lt;c> d\\_e<br>change 8<br>change 7<br>change 6<br>change 5<br>and 2 more \|$}m, 'subjects, escaped and cut';
+  like $report, qr/^No commits after the latest tag \(1\): Even release\/1\.0$/m, 'repositories with none';
+  like $report, qr/^No tag .*: Untagged$/m, 'repositories without a tag';
+}
 done_testing;

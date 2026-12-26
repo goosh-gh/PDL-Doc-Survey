@@ -2,15 +2,18 @@
 # write_report.pl - turn the survey's JSON into a Markdown report.
 #
 #   perl tools/write_report.pl results/functions.json results/repositories.tsv \
-#        [CLONE_DIR/devops/data/project.yml] > results/REPORT.md
+#        [results/commits_after_tag.json] [CLONE_DIR/devops/data/project.yml] > results/REPORT.md
 #
 # Also prints a short summary to standard error, for the terminal.
 use strict;
 use warnings;
 use JSON::PP;
 
-my ($json, $list, $project) = @ARGV;
-die "usage: $0 functions.json repositories.tsv [project.yml]\n" if !defined $list;
+my ($json, $list, @more) = @ARGV;
+die "usage: $0 functions.json repositories.tsv [commits_after_tag.json] [project.yml]\n" if !defined $list;
+my ($after_tag) = grep /\.json$/, @more;
+my ($project)   = grep /\.yml$/, @more;
+my $SUBJECTS = 5;    # commits shown for each repository in the table; the JSON has them all
 sub slurp { open my $f, '<', $_[0] or die "$_[0]: $!\n"; local $/; <$f> }
 my $j = decode_json(slurp($json));
 binmode STDOUT, ':encoding(UTF-8)';
@@ -32,6 +35,7 @@ print "# Survey of PDL function documentation\n\n";
 print "Made ", substr($j->{generated}, 0, 10), " by `run_survey.sh` with PDL $j->{pdl_version}, from ", scalar @all, " repositories.",
   (@note ? ' ' . join(' ', @note) : ''), "\n\n";
 print "The survey reads the default branch of each repository on GitHub, not the releases on CPAN. It shows whether a description exists, not whether it is correct.\n\n";
+print "For what has been committed since the last release, see [Commits after the latest tag](#commits-after-the-latest-tag).\n\n" if defined $after_tag;
 print "| Functions | Count | Meaning |\n|---|---:|---|\n";
 my %mean = (
   'pdldoc'       => 'pdldoc lists it with a description (`=for ref`)',
@@ -57,6 +61,31 @@ if (defined $project and -f $project) {
   my %in = map +(lc $_ => 1), slurp($project) =~ m{github\.com/PDLPorters/([\w.-]+)}g;
   section('Not in devops data/project.yml', 'No entry with a PDLPorters URL.', grep !$in{lc $_}, @all);
 }
+my (@ahead, @even, @untagged, @unread);
+if (defined $after_tag) {
+  my $T = decode_json(slurp($after_tag));
+  my $S = $T->{repositories};
+  for (sort { lc $a cmp lc $b } keys %$S) {
+    push @{ !$S->{$_}{head} ? \@unread : !defined $S->{$_}{tag} ? \@untagged : @{ $S->{$_}{commits} } ? \@ahead : \@even }, $_;
+  }
+  @ahead = sort { @{ $S->{$b}{commits} } <=> @{ $S->{$a}{commits} } || lc $a cmp lc $b } @ahead;
+  my $text = sub { my $t = shift; $t =~ s/&/&amp;/g; $t =~ s/</&lt;/g; $t =~ s/([\\`*_\[\]|~])/\\$1/g; $t };
+  print "## Commits after the latest tag\n\n",
+    "Counted ", substr($T->{generated}, 0, 10), " on the default branch of all ", scalar keys %$S, " active repositories, those without functions included. ",
+    "The latest tag is the nearest one in the history of the branch (`git describe --tags --abbrev=0`). Merge commits count. ",
+    "Each count links to the comparison on GitHub. The last column has the newest $SUBJECTS commits; `results/commits_after_tag.json` has them all. ",
+    "Tags were not compared with the releases on CPAN.\n\n",
+    "| Repository | Latest tag | Tag date | Commits after it | Newest commits |\n|---|---|---|---:|---|\n";
+  for (@ahead) {
+    my ($r, @c) = ($S->{$_}, @{ $S->{$_}{commits} });
+    my $left = @c - $SUBJECTS;
+    print "| [$_]($r->{url}) | ", $text->($r->{tag}), " | $r->{tag_date} | [", scalar @c, "]($r->{url}/compare/$r->{tag}...HEAD) | ",
+      join('<br>', (map $text->($_->{subject}), @c[0 .. ($left > 0 ? $SUBJECTS : @c) - 1]), $left > 0 ? "and $left more" : ()), " |\n";
+  }
+  print "\nNo commits after the latest tag (", scalar @even, "): ", join(', ', map "$_ " . $text->($S->{$_}{tag}), @even) || 'none', "\n\n";
+  print "No tag in the repository's history (", scalar @untagged, "); this does not mean that nothing was released: ", join(', ', @untagged) || 'none', "\n\n";
+  print "History not readable (", scalar @unread, "): ", join(', ', @unread), "\n\n" if @unread;
+}
 print "## All repositories\n\n| Repository | Commit | Date | Hook | ", join(' | ', @src), " |\n|---|---|---|---|---:|---:|---:|---:|\n";
 print "| $_ | ", substr($R->{$_}{commit}, 0, 7), " | $R->{$_}{date} | ", $R->{$_}{hook} || '-', " | ",
   join(' | ', do { my $r = $_; map n($r, $_), @src }), " |\n" for @all;
@@ -72,4 +101,7 @@ printf STDERR "  %5d %s\n", $n{$_} // 0, $_ for @src;
 print STDERR "Repositories by finding\n";
 printf STDERR "  %5d %s\n", $count{$_}, $_
   for 'No pdldoc hook', 'Hook present, no function listed', 'Functions listed, none with a description', 'No issue-notify.yml';
-printf STDERR "%d .pd files read as text\n\n", $count{'.pd files read as text'};
+printf STDERR "%d .pd files read as text\n", $count{'.pd files read as text'};
+printf STDERR "Commits after the latest tag\n  %5d repositories with some\n  %5d with none\n  %5d without a tag\n%s",
+  scalar @ahead, scalar @even, scalar @untagged, @unread ? sprintf("  %5d not readable\n", scalar @unread) : '' if defined $after_tag;
+print STDERR "\n";
