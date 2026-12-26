@@ -1,0 +1,2452 @@
+{
+ "generated": "2026-12-26T22:57:45Z",
+ "repositories": {
+  ".github": {
+   "head": "1a3f7bcaf6bd613ddf777a5e1a257009a4a775ed",
+   "url": "https://github.com/PDLPorters/.github"
+  },
+  "Alien-Arrow": {
+   "head": "852657de0fe191292cc8983ab96596f4e59fc80f",
+   "url": "https://github.com/PDLPorters/Alien-Arrow"
+  },
+  "Alien-DuckDB": {
+   "head": "910439c6c8265ab7908bafcd6ba6c811f647c7c7",
+   "url": "https://github.com/PDLPorters/Alien-DuckDB"
+  },
+  "Alien-FAISS": {
+   "head": "575002f5805583d134d87373b8d2905888f74eb0",
+   "url": "https://github.com/PDLPorters/Alien-FAISS"
+  },
+  "Alien-FFTW3": {
+   "commits": [
+    {
+     "commit": "df1a6bfd742df0092445d1ff5449bafd18b5e933",
+     "date": "2024-09-30",
+     "subject": "CI no need notify"
+    },
+    {
+     "commit": "8f3776dd006dcc8670ee084a936f09348bd17f63",
+     "date": "2024-04-08",
+     "subject": "Merge pull request #10 from PDLPorters/devops-46-ci-macos-latest"
+    },
+    {
+     "commit": "b8116d447a11a2d45e8421d9c9be140adcaa4d92",
+     "date": "2024-04-07",
+     "subject": "GHA: Update CI to use `os: macos-latest`"
+    },
+    {
+     "commit": "68b71032d1ea09c68ecf957453dc699f49d9a13c",
+     "date": "2022-01-24",
+     "subject": "Update issue-notify from devops template"
+    },
+    {
+     "commit": "001475bcf0c1e1d7da9dc1ac9a7dde2133490105",
+     "date": "2021-11-20",
+     "subject": "GHA: Install configure deps using ci-dist action"
+    },
+    {
+     "commit": "a7d2c8e982d60accde79d2f696d9063a80fa0167",
+     "date": "2021-10-31",
+     "subject": "Merge pull request #5 from PDLPorters/gha-shared-actions"
+    },
+    {
+     "commit": "f1786abc694a0377b28e4392bdfd2f3d8f494dcf",
+     "date": "2021-10-30",
+     "subject": "GHA: Enable shared actions"
+    },
+    {
+     "commit": "ff3733c54d4389a05a393c681350e9f6f8954680",
+     "date": "2021-10-30",
+     "subject": "Do not try to install to prefix unless root"
+    },
+    {
+     "commit": "93a5749e41ae94bbea3feeafe7030aa1c89a4ae7",
+     "date": "2021-10-30",
+     "subject": "GHA: extraneous if: for ubuntu-latest"
+    },
+    {
+     "commit": "0452907f24e5a62813f868f1b931c06e6848b538",
+     "date": "2021-10-30",
+     "subject": "Use shared GitHub Actions"
+    },
+    {
+     "commit": "0d31e3f6c7cf28f14125939e2673ae4f4f5cc12b",
+     "date": "2021-10-01",
+     "subject": "Merge pull request #7 from PDLPorters/update-repo-meta"
+    },
+    {
+     "commit": "5f95ffcd44385dcfaeb8b01f3f1ecbb23a5520e4",
+     "date": "2021-09-26",
+     "subject": "Update repo metadata for transfer to PDLPorters"
+    },
+    {
+     "commit": "2b6eef19b66ac66bc5863cd5c4271edfc895d62a",
+     "date": "2021-04-18",
+     "subject": ".gitignore"
+    }
+   ],
+   "head": "df1a6bfd742df0092445d1ff5449bafd18b5e933",
+   "tag": "0.04",
+   "tag_date": "2021-04-18",
+   "url": "https://github.com/PDLPorters/Alien-FFTW3"
+  },
+  "Alien-HDF4": {
+   "commits": [
+    {
+     "commit": "f4033ad359e989fd22b0ffb00879a494d84a7306",
+     "date": "2024-09-30",
+     "subject": "CI no need notify"
+    },
+    {
+     "commit": "aeb631254c64f6c55b33e9411dccdb02540a6586",
+     "date": "2024-04-08",
+     "subject": "Merge pull request #7 from PDLPorters/devops-46-ci-macos-latest"
+    },
+    {
+     "commit": "6b18b0dea6ff1b874107062a2ac40fe1bafe68af",
+     "date": "2024-04-07",
+     "subject": "GHA: Update CI to use `os: macos-latest`"
+    }
+   ],
+   "head": "f4033ad359e989fd22b0ffb00879a494d84a7306",
+   "tag": "0.06",
+   "tag_date": "2023-01-27",
+   "url": "https://github.com/PDLPorters/Alien-HDF4"
+  },
+  "Alien-LibTorch": {
+   "head": "81467c7d704b36216f24eff8aa8e07efc8acf135",
+   "url": "https://github.com/PDLPorters/Alien-LibTorch"
+  },
+  "Alien-LiteRT": {
+   "head": "ef7b6368e8b8756ff5490673ffaf3bb07e30cd5f",
+   "url": "https://github.com/PDLPorters/Alien-LiteRT"
+  },
+  "Alien-MLPack": {
+   "head": "d91f29c6a87d69a5ac69a31101aa6047c0fd18ea",
+   "url": "https://github.com/PDLPorters/Alien-MLPack"
+  },
+  "Alien-PLplot": {
+   "commits": [
+    {
+     "commit": "d34f768b53da5ac7e049292dacd440eb7fb6d719",
+     "date": "2024-09-05",
+     "subject": "download-artifact -> v4"
+    },
+    {
+     "commit": "369bbe2e8b03a4318e92ccc20dab2cdb9c316a99",
+     "date": "2024-03-30",
+     "subject": "use macos-latest in CI"
+    },
+    {
+     "commit": "dc2bb1055dd91bc4468b4326c2a177b990fedf80",
+     "date": "2022-12-29",
+     "subject": "CI: dump build log and fail"
+    },
+    {
+     "commit": "ec35537b4aadba10115801cffa29107de123e53f",
+     "date": "2022-01-24",
+     "subject": "Update issue-notify from devops template"
+    },
+    {
+     "commit": "80160da8816e208f5e482342ff79c16982f71718",
+     "date": "2021-10-25",
+     "subject": "Update from macos-latest (macos-10) to macos-11"
+    },
+    {
+     "commit": "e4e7dd82501a0081e3c117dbcdb6d933f3bab8ed",
+     "date": "2021-10-22",
+     "subject": "cpanm: dump log on failure"
+    }
+   ],
+   "head": "d34f768b53da5ac7e049292dacd440eb7fb6d719",
+   "tag": "v0.001",
+   "tag_date": "2021-10-20",
+   "url": "https://github.com/PDLPorters/Alien-PLplot"
+  },
+  "Alien-Proj4": {
+   "commits": [
+    {
+     "commit": "d32a1a7c27dbf4dae154057014a350679bc91e2f",
+     "date": "2024-04-08",
+     "subject": "Merge pull request #17 from PDLPorters/devops-46-ci-macos-latest"
+    },
+    {
+     "commit": "58b602b01a21f3f0145f44fae370dfb9cb43c2ca",
+     "date": "2024-04-07",
+     "subject": "GHA: Update CI to use `os: macos-latest`"
+    },
+    {
+     "commit": "2cb6403e85fe55739ed36880072531ab66f93330",
+     "date": "2022-12-29",
+     "subject": "CI: dump build log and fail"
+    },
+    {
+     "commit": "f652b3d32922c84283ea20d89c69f4ab0ec055f4",
+     "date": "2022-01-24",
+     "subject": "Update issue-notify from devops template"
+    },
+    {
+     "commit": "e2ee96b413b9de501510ee64ac07383504d0760a",
+     "date": "2021-11-20",
+     "subject": "GHA: Install configure deps using ci-dist action"
+    }
+   ],
+   "head": "d32a1a7c27dbf4dae154057014a350679bc91e2f",
+   "tag": "2.019113",
+   "tag_date": "2021-11-10",
+   "url": "https://github.com/PDLPorters/Alien-Proj4"
+  },
+  "Alien-SentencePiece": {
+   "head": "c2cb85f5df1e848b2e329c66dc7958a19dae86d7",
+   "url": "https://github.com/PDLPorters/Alien-SentencePiece"
+  },
+  "Alien-TensorRT": {
+   "head": "bddbec01a9869c1978429219e4e6f82262bed468",
+   "url": "https://github.com/PDLPorters/Alien-TensorRT"
+  },
+  "Alien-TensorRT-EdgeLLM": {
+   "head": "e711b4362e32b38bbefa46534a8e4c23e12ea00e",
+   "url": "https://github.com/PDLPorters/Alien-TensorRT-EdgeLLM"
+  },
+  "Alien-XGBoost": {
+   "commits": [
+    {
+     "commit": "0d0ecc39f87ea919e14057f75a075b887701e054",
+     "date": "2026-12-23",
+     "subject": "Merge pull request #8 from LLC-Technologies-Collier/release/v0.051"
+    },
+    {
+     "commit": "15fd34fe22f14239827b6bd045df5c75543cf5fb",
+     "date": "2026-12-24",
+     "subject": "release: v0.051"
+    },
+    {
+     "commit": "415c8c4b3e354a36a2abb192a12440c97bd56d4d",
+     "date": "2026-12-24",
+     "subject": "fix(windows): clone dmlc/xgboost v2.1.4 recursively with core.symlinks=false"
+    },
+    {
+     "commit": "c34bd182bd0797aa7941b38c3b1788adbbdf4d59",
+     "date": "2026-12-23",
+     "subject": "docs(Changes): add unreleased {{$NEXT}} entries"
+    },
+    {
+     "commit": "d0fce08c02d1c53fe9f3e987ad00d84300c4ea31",
+     "date": "2026-12-23",
+     "subject": "fix(alienfile): cap CMake --parallel jobs (ALIEN_BUILD_JOBS / AUTOMATED_TESTING)"
+    },
+    {
+     "commit": "0d3495abbfdcd4e95aac9707f196a0cae8830473",
+     "date": "2026-12-23",
+     "subject": "fix(alienfile): use GitHub archive tag URL for xgboost v2.1.4"
+    },
+    {
+     "commit": "3efd53c33e2970cde7175cc1c759d65ad70cd456",
+     "date": "2026-12-23",
+     "subject": "feat(alienfile): add GitHub v2.1.4 share fetch and CMake build"
+    },
+    {
+     "commit": "c07ed7b53263363db80c9cb1b009c7d3ac1f1280",
+     "date": "2026-12-23",
+     "subject": "ci(windows): run windows-ci in cjacgoog/pdl-ml-ci-windows:5.42-pdl-base"
+    },
+    {
+     "commit": "7fb805a538ce372c793b1409a835397c39a8f379",
+     "date": "2026-12-23",
+     "subject": "ci: verify AI::XGBoost FFI contract and fix Strawberry Perl release tag"
+    },
+    {
+     "commit": "de3bd39666304d883c5929ab4562d98f41b966ba",
+     "date": "2026-12-22",
+     "subject": "ci(win32): use cached Strawberry Perl 5.42.3.2 PDL edition"
+    },
+    {
+     "commit": "82c14b4f05425e662c17cec621180b0ea656b056",
+     "date": "2026-12-22",
+     "subject": "ci(win32): add windows-latest Strawberry Perl job"
+    },
+    {
+     "commit": "dd0fbda1d1ad15fe3edfe248a83cbd534cd30dfb",
+     "date": "2026-12-22",
+     "subject": "fix(macos): resolve dynamic_libs via Homebrew/libs for AI::XGBoost FFI"
+    },
+    {
+     "commit": "f5d01849446fd945791843be4b8f1b449b2fa023",
+     "date": "2026-12-22",
+     "subject": "ci: verify downstream AI::XGBoost compatibility"
+    },
+    {
+     "commit": "34eb2df086f2d52ef96b28aa2ba5b372517a1caf",
+     "date": "2026-12-22",
+     "subject": "feat: modernize Alien::XGBoost 0.051 on Alien::Build::MM with co-maint attribution"
+    }
+   ],
+   "head": "0d0ecc39f87ea919e14057f75a075b887701e054",
+   "tag": "v0.05",
+   "tag_date": "2017-09-10",
+   "url": "https://github.com/PDLPorters/Alien-XGBoost"
+  },
+  "Alien-libggml": {
+   "head": "2cf8c7ea924742fdbcc2e2f4373e77f5030dbef7",
+   "url": "https://github.com/PDLPorters/Alien-libggml"
+  },
+  "Alien-libonnxruntime": {
+   "head": "93eba663b8c51891442767f01e9541685f40528d",
+   "url": "https://github.com/PDLPorters/Alien-libonnxruntime"
+  },
+  "App-Prima-REPL": {
+   "head": "4240c21eb45befb0625ae6352651508c39c77991",
+   "url": "https://github.com/PDLPorters/App-Prima-REPL"
+  },
+  "PDL-Complex": {
+   "commits": [],
+   "head": "4f276ed44f2af313e3997b69a646c950d0d5d8c7",
+   "tag": "2.012",
+   "tag_date": "2026-08-19",
+   "url": "https://github.com/PDLPorters/PDL-Complex"
+  },
+  "PDL-DSP-Fir": {
+   "commits": [
+    {
+     "commit": "5dc3509525448d15361ab0c400cd036aa825ef9b",
+     "date": "2026-12-23",
+     "subject": "now under PDLPorters; update \"notify\" CI"
+    },
+    {
+     "commit": "2ef3bf12a57ec3d924cfee3295f9fbe153d0462e",
+     "date": "2026-12-23",
+     "subject": "zap now-unnecessary `$PDL::onlinedoc` stuff"
+    },
+    {
+     "commit": "9df6bb13d54da5c9a83a7862072c4fd42980f497",
+     "date": "2026-12-12",
+     "subject": "Update repository and bugtracker URLs in Makefile.PL"
+    }
+   ],
+   "head": "5dc3509525448d15361ab0c400cd036aa825ef9b",
+   "tag": "0.008",
+   "tag_date": "2026-08-19",
+   "url": "https://github.com/PDLPorters/PDL-DSP-Fir"
+  },
+  "PDL-DSP-Iir": {
+   "commits": [],
+   "head": "229efff599b94e3a611bce314318f5fee12952be",
+   "tag": "release/0.002",
+   "tag_date": "2012-07-29",
+   "url": "https://github.com/PDLPorters/PDL-DSP-Iir"
+  },
+  "PDL-DSP-Windows": {
+   "commits": [
+    {
+     "commit": "15f250718908db146f94656042860827997cfa1e",
+     "date": "2026-12-23",
+     "subject": "zap now-unnecessary `$PDL::onlinedoc` stuff"
+    },
+    {
+     "commit": "36b7f8746e73dbbae2f2f81ae9af0f69bff171f7",
+     "date": "2026-05-22",
+     "subject": "Bump version"
+    }
+   ],
+   "head": "15f250718908db146f94656042860827997cfa1e",
+   "tag": "release/0.103",
+   "tag_date": "2026-05-22",
+   "url": "https://github.com/PDLPorters/PDL-DSP-Windows"
+  },
+  "PDL-Filter": {
+   "commits": [],
+   "head": "72e87b84ef24c9ba0ed2daf394d9527b2112832f",
+   "tag": "2.098",
+   "tag_date": "2026-08-19",
+   "url": "https://github.com/PDLPorters/PDL-Filter"
+  },
+  "PDL-Fit": {
+   "commits": [],
+   "head": "31df37af5b38ec375b2c33919a966481aab902b0",
+   "tag": "2.101",
+   "tag_date": "2026-08-17",
+   "url": "https://github.com/PDLPorters/PDL-Fit"
+  },
+  "PDL-Fit-ExpRate": {
+   "head": "48c2965e2bf23743113380e51944176e74ba7f9a",
+   "url": "https://github.com/PDLPorters/PDL-Fit-ExpRate"
+  },
+  "PDL-Fit-Levmar": {
+   "commits": [],
+   "head": "af2cd309e9ddf56262c54907f3bd1dc90c3377bd",
+   "tag": "0.0111",
+   "tag_date": "2026-08-31",
+   "url": "https://github.com/PDLPorters/PDL-Fit-Levmar"
+  },
+  "PDL-Fit-OO": {
+   "head": "a18a3b1656100ec1f50a1e052daf60f4b7ffb88d",
+   "url": "https://github.com/PDLPorters/PDL-Fit-OO"
+  },
+  "PDL-GSL": {
+   "commits": [],
+   "head": "f20261d77532ffdab9ce9968389bb863534a128a",
+   "tag": "2.104",
+   "tag_date": "2026-12-13",
+   "url": "https://github.com/PDLPorters/PDL-GSL"
+  },
+  "PDL-Graphics-ColorSpace": {
+   "commits": [
+    {
+     "commit": "25c2a3e4de8f2a9591d47db3579af92b0b3b237b",
+     "date": "2025-01-19",
+     "subject": "add xt"
+    }
+   ],
+   "head": "25c2a3e4de8f2a9591d47db3579af92b0b3b237b",
+   "tag": "0.206",
+   "tag_date": "2025-01-19",
+   "url": "https://github.com/PDLPorters/PDL-Graphics-ColorSpace"
+  },
+  "PDL-Graphics-Gnuplot": {
+   "commits": [],
+   "head": "cee6fe152a5c649f481a32dd78666ea9fe5f1122",
+   "tag": "2.033",
+   "tag_date": "2026-08-17",
+   "url": "https://github.com/PDLPorters/PDL-Graphics-Gnuplot"
+  },
+  "PDL-Graphics-IIS": {
+   "commits": [
+    {
+     "commit": "c8df7a268a140484ccc2dbddc6db042dd0b24455",
+     "date": "2024-09-30",
+     "subject": "no CI windows since unsupported"
+    },
+    {
+     "commit": "d67267be563edd79379cd90c590a67b44326c551",
+     "date": "2024-09-30",
+     "subject": "add CI and issue notifications"
+    }
+   ],
+   "head": "c8df7a268a140484ccc2dbddc6db042dd0b24455",
+   "tag": "0.001",
+   "tag_date": "2024-09-30",
+   "url": "https://github.com/PDLPorters/PDL-Graphics-IIS"
+  },
+  "PDL-Graphics-Limits": {
+   "commits": [],
+   "head": "757801877e18f554ea51d5fcc023b4663ab691e1",
+   "tag": "0.031",
+   "tag_date": "2026-08-17",
+   "url": "https://github.com/PDLPorters/PDL-Graphics-Limits"
+  },
+  "PDL-Graphics-Prima": {
+   "commits": [
+    {
+     "commit": "f5f5f5786cf31fe16447f485f041ced48c4d8667",
+     "date": "2025-01-30",
+     "subject": "Documentation: Add some links"
+    },
+    {
+     "commit": "7222b4914a9934ec36b96cb36dae9051c61222ed",
+     "date": "2025-01-30",
+     "subject": "update CI"
+    },
+    {
+     "commit": "ad8312b2946afbc0b1a5c7ef5f5e8b56e66e8a32",
+     "date": "2024-09-30",
+     "subject": "CI no need notify"
+    }
+   ],
+   "head": "f5f5f5786cf31fe16447f485f041ced48c4d8667",
+   "tag": "0.21",
+   "tag_date": "2024-04-22",
+   "url": "https://github.com/PDLPorters/PDL-Graphics-Prima"
+  },
+  "PDL-Graphics-Simple": {
+   "commits": [],
+   "head": "459f67a480293fc0a6562fcc8f3b088eb116508e",
+   "tag": "1.017",
+   "tag_date": "2026-08-17",
+   "url": "https://github.com/PDLPorters/PDL-Graphics-Simple"
+  },
+  "PDL-Graphics-TriD": {
+   "commits": [],
+   "head": "7f2f214d7de86ff4dfde39781a54b68643a0cfac",
+   "tag": "2.103",
+   "tag_date": "2026-12-24",
+   "url": "https://github.com/PDLPorters/PDL-Graphics-TriD"
+  },
+  "PDL-IO-Arrow": {
+   "commits": [
+    {
+     "commit": "cfd50f723173a1257a1cb63d73c6f92cc0ad0cc5",
+     "date": "2026-12-25",
+     "subject": "fix(demo): fix warrow/wparquet arg order in demo"
+    }
+   ],
+   "head": "cfd50f723173a1257a1cb63d73c6f92cc0ad0cc5",
+   "tag": "v0.018",
+   "tag_date": "2026-12-25",
+   "url": "https://github.com/PDLPorters/PDL-IO-Arrow"
+  },
+  "PDL-IO-Browser": {
+   "commits": [
+    {
+     "commit": "0e60cce3e7eca7a4a7be8fc6ba8d39031ff29eac",
+     "date": "2026-11-12",
+     "subject": "Merge pull request #1 from vaerksted/master"
+    },
+    {
+     "commit": "4d784f55d7baf84c64fc19dba6f2686ff6a44e29",
+     "date": "2026-09-10",
+     "subject": "remove duplicate line"
+    },
+    {
+     "commit": "4122b2a5a5e3390312f1083b8c04dc76942ab392",
+     "date": "2024-12-07",
+     "subject": "more inclusive issue-notify"
+    }
+   ],
+   "head": "0e60cce3e7eca7a4a7be8fc6ba8d39031ff29eac",
+   "tag": "0.001",
+   "tag_date": "2024-11-26",
+   "url": "https://github.com/PDLPorters/PDL-IO-Browser"
+  },
+  "PDL-IO-Dicom": {
+   "commits": [],
+   "head": "e4c69f43c008a7ac806da8f178995f3521f84d73",
+   "tag": "2.099",
+   "tag_date": "2026-08-17",
+   "url": "https://github.com/PDLPorters/PDL-IO-Dicom"
+  },
+  "PDL-IO-DuckDB": {
+   "head": "bc8c2f41e7c11f91903bb71523a8607afc282f98",
+   "url": "https://github.com/PDLPorters/PDL-IO-DuckDB"
+  },
+  "PDL-IO-ENVI": {
+   "commits": [],
+   "head": "b824d43cf72bf9053e31e3df7e69876a165ed7cc",
+   "tag": "2.099",
+   "tag_date": "2026-08-17",
+   "url": "https://github.com/PDLPorters/PDL-IO-ENVI"
+  },
+  "PDL-IO-GD": {
+   "commits": [
+    {
+     "commit": "e6fed1e6d0c52c044db252a1bacee9a5edcd0ac0",
+     "date": "2026-05-23",
+     "subject": "add error-checking for gdImageCreate*"
+    }
+   ],
+   "head": "e6fed1e6d0c52c044db252a1bacee9a5edcd0ac0",
+   "tag": "2.103",
+   "tag_date": "2025-01-06",
+   "url": "https://github.com/PDLPorters/PDL-IO-GD"
+  },
+  "PDL-IO-GGUF": {
+   "head": "8b84244aaeb1f590de47ec4450879d43d3e01754",
+   "url": "https://github.com/PDLPorters/PDL-IO-GGUF"
+  },
+  "PDL-IO-HDF": {
+   "commits": [],
+   "head": "154c02be9b73a227daeb449abe28f088a455305c",
+   "tag": "2.005",
+   "tag_date": "2026-09-05",
+   "url": "https://github.com/PDLPorters/PDL-IO-HDF"
+  },
+  "PDL-IO-IDL": {
+   "commits": [],
+   "head": "b9a09a31b9d23e971bfb243b6f357b8e72826345",
+   "tag": "2.099",
+   "tag_date": "2026-08-17",
+   "url": "https://github.com/PDLPorters/PDL-IO-IDL"
+  },
+  "PDL-IO-Matlab": {
+   "commits": [
+    {
+     "commit": "cc9ad052ddd7ee98900a4d424a007947a3285a25",
+     "date": "2026-12-23",
+     "subject": "don't link with -lmatio when using the bundled matio"
+    },
+    {
+     "commit": "4c4fd442c100e9c3be3897eb5987cfd803c2d7d1",
+     "date": "2026-12-23",
+     "subject": "now under PDLPorters"
+    },
+    {
+     "commit": "f7ec45dacac7a1928ce2f49587d02edab1dcef2f",
+     "date": "2026-12-23",
+     "subject": "zap now-unnecessary `$PDL::onlinedoc` stuff"
+    },
+    {
+     "commit": "1de838b5caea4038a06a7569798fdaf44a1c57fb",
+     "date": "2026-12-12",
+     "subject": "Update repository and bugtracker URLs in Makefile.PL"
+    }
+   ],
+   "head": "cc9ad052ddd7ee98900a4d424a007947a3285a25",
+   "tag": "0.008",
+   "tag_date": "2026-08-31",
+   "url": "https://github.com/PDLPorters/PDL-IO-Matlab"
+  },
+  "PDL-IO-ONNX": {
+   "head": "e1b7596f68783e3432da4b553119d57a8b7adcf6",
+   "url": "https://github.com/PDLPorters/PDL-IO-ONNX"
+  },
+  "PDL-IO-Protobuf": {
+   "head": "b5115686dbb6f5401822505f79b897453b3b00c3",
+   "url": "https://github.com/PDLPorters/PDL-IO-Protobuf"
+  },
+  "PDL-IO-Safetensors": {
+   "head": "befceb49ec5c243ae0a3c7b3be048347b3d4625a",
+   "url": "https://github.com/PDLPorters/PDL-IO-Safetensors"
+  },
+  "PDL-ML": {
+   "head": "9cbcf1d0c486d2b844b036a325edbe42bf69dd20",
+   "url": "https://github.com/PDLPorters/PDL-ML"
+  },
+  "PDL-ML-A2A": {
+   "head": "7bdb0253c7ed53e9350d67f593d98e1f27b824c6",
+   "url": "https://github.com/PDLPorters/PDL-ML-A2A"
+  },
+  "PDL-ML-Agent": {
+   "head": "d849b3ca026c9449aee1e28d9ecb6ce97d22635f",
+   "url": "https://github.com/PDLPorters/PDL-ML-Agent"
+  },
+  "PDL-ML-Dataset": {
+   "head": "190da02ac71119fa390b4a57269c398702b43b5a",
+   "url": "https://github.com/PDLPorters/PDL-ML-Dataset"
+  },
+  "PDL-ML-Engine-LibTorch": {
+   "head": "fca51c28b1a74413923bf9536a395a3676f95b15",
+   "url": "https://github.com/PDLPorters/PDL-ML-Engine-LibTorch"
+  },
+  "PDL-ML-Engine-LiteRT": {
+   "head": "1f53b2671c7b72d555c531847eb69e08a80cfded",
+   "url": "https://github.com/PDLPorters/PDL-ML-Engine-LiteRT"
+  },
+  "PDL-ML-Engine-MLPack": {
+   "head": "ef9edafcf7e213a6f417abd8373c2378a48097c9",
+   "url": "https://github.com/PDLPorters/PDL-ML-Engine-MLPack"
+  },
+  "PDL-ML-Engine-ONNX": {
+   "head": "13f99bed69f62bed4b2fc650b1bf8bfc868714f2",
+   "url": "https://github.com/PDLPorters/PDL-ML-Engine-ONNX"
+  },
+  "PDL-ML-Engine-TensorRT": {
+   "head": "6e30c69e4f2bf8c85ac052daae2b34b0777dcbb1",
+   "url": "https://github.com/PDLPorters/PDL-ML-Engine-TensorRT"
+  },
+  "PDL-ML-Engine-TensorRT-EdgeLLM": {
+   "head": "8e8f874137eaace38d5e37d0ebffeea47e66d4a7",
+   "url": "https://github.com/PDLPorters/PDL-ML-Engine-TensorRT-EdgeLLM"
+  },
+  "PDL-ML-Engine-XGBoost": {
+   "head": "5277c60a71f03c0d2a958dc4fb0e607bf95f0019",
+   "url": "https://github.com/PDLPorters/PDL-ML-Engine-XGBoost"
+  },
+  "PDL-ML-Gateway": {
+   "head": "61c0a147ef2c2c4d2840b323930a9f6b609dc9ba",
+   "url": "https://github.com/PDLPorters/PDL-ML-Gateway"
+  },
+  "PDL-ML-Hub": {
+   "head": "929658264dd9c4dc5d2ad20f2efbfb5985e0bda7",
+   "url": "https://github.com/PDLPorters/PDL-ML-Hub"
+  },
+  "PDL-ML-MCP": {
+   "head": "ffc8e82e52601e2a1063d6cdf5570516a2e8afcb",
+   "url": "https://github.com/PDLPorters/PDL-ML-MCP"
+  },
+  "PDL-ML-Metrics": {
+   "head": "915f6cda063293bc5163afa441a7bf5080244f12",
+   "url": "https://github.com/PDLPorters/PDL-ML-Metrics"
+  },
+  "PDL-ML-NDArray": {
+   "head": "f51f68aa4f9dd3ae5c10d07df20624dfc51d5c45",
+   "url": "https://github.com/PDLPorters/PDL-ML-NDArray"
+  },
+  "PDL-ML-Preprocess": {
+   "head": "e7391066c6d7ddcc42060ed35bd81fc631bd30d7",
+   "url": "https://github.com/PDLPorters/PDL-ML-Preprocess"
+  },
+  "PDL-ML-Quantize": {
+   "head": "04bed5cce8d3c72da5dc90988b0335375dd6eeee",
+   "url": "https://github.com/PDLPorters/PDL-ML-Quantize"
+  },
+  "PDL-ML-RAG": {
+   "head": "2de04011552a339aabc0225a65487813b438f43b",
+   "url": "https://github.com/PDLPorters/PDL-ML-RAG"
+  },
+  "PDL-ML-Serve": {
+   "head": "16f6758f70eaa70520d168dd10ef8390c00f9652",
+   "url": "https://github.com/PDLPorters/PDL-ML-Serve"
+  },
+  "PDL-ML-Token-SentencePiece": {
+   "head": "fb5a1437eb772eeb27cd8299f0c8aeb650fcf807",
+   "url": "https://github.com/PDLPorters/PDL-ML-Token-SentencePiece"
+  },
+  "PDL-ML-Token-Tokenisers": {
+   "head": "5a38f391be566d3940dd6d2f02a7a3b614898485",
+   "url": "https://github.com/PDLPorters/PDL-ML-Token-Tokenisers"
+  },
+  "PDL-ML-Transformers": {
+   "head": "1bc3c4b1c0d438206fb90e5bbef89df2419c57a6",
+   "url": "https://github.com/PDLPorters/PDL-ML-Transformers"
+  },
+  "PDL-ML-Vector-FAISS": {
+   "head": "48da4d19d10d2a978facb3c137260538993e3e38",
+   "url": "https://github.com/PDLPorters/PDL-ML-Vector-FAISS"
+  },
+  "PDL-ML-Vision": {
+   "head": "70767716d13649454361bb784d45dff5c5bab008",
+   "url": "https://github.com/PDLPorters/PDL-ML-Vision"
+  },
+  "PDL-Minuit": {
+   "commits": [],
+   "head": "57a08b86d4e1bd93d0f46c272ddd112d8465ede4",
+   "tag": "0.002",
+   "tag_date": "2026-03-04",
+   "url": "https://github.com/PDLPorters/PDL-Minuit"
+  },
+  "PDL-NDBin": {
+   "commits": [
+    {
+     "commit": "78fe04f2e50b2a53f6302c9bc0e317652d1c5130",
+     "date": "2026-11-23",
+     "subject": "now under PDLPorters"
+    }
+   ],
+   "head": "78fe04f2e50b2a53f6302c9bc0e317652d1c5130",
+   "tag": "v0.029",
+   "tag_date": "2025-01-18",
+   "url": "https://github.com/PDLPorters/PDL-NDBin"
+  },
+  "PDL-NetCDF": {
+   "commits": [],
+   "head": "721618e9dd1291ba784b14f4999350480ad557f0",
+   "tag": "4.26",
+   "tag_date": "2026-11-19",
+   "url": "https://github.com/PDLPorters/PDL-NetCDF"
+  },
+  "PDL-OpenCV": {
+   "commits": [
+    {
+     "commit": "630152c92e50bc786abfb1e08c45572e5c2b5002",
+     "date": "2026-12-11",
+     "subject": "fix the demo - #10"
+    },
+    {
+     "commit": "14279786635afdb6d29cf7e86a87ae536da975ef",
+     "date": "2026-12-11",
+     "subject": "fix t/videocapture.t to not ask question with inconsistent answers - #10"
+    }
+   ],
+   "head": "630152c92e50bc786abfb1e08c45572e5c2b5002",
+   "tag": "0.002",
+   "tag_date": "2026-12-11",
+   "url": "https://github.com/PDLPorters/PDL-OpenCV"
+  },
+  "PDL-Opt-NonLinear": {
+   "commits": [],
+   "head": "66bc5748c6566c08d989e42c31dd3a84765165fe",
+   "tag": "0.091",
+   "tag_date": "2026-12-23",
+   "url": "https://github.com/PDLPorters/PDL-Opt-NonLinear"
+  },
+  "PDL-Opt-Simplex": {
+   "commits": [],
+   "head": "fe2c8e6d5dd31eda81c83c97d8eebfd1b28ae08a",
+   "tag": "2.098",
+   "tag_date": "2026-08-17",
+   "url": "https://github.com/PDLPorters/PDL-Opt-Simplex"
+  },
+  "PDL-Parallel-MPI": {
+   "commits": [
+    {
+     "commit": "514a4997d11f310ae4ac2ae7efbb77daf38dfa06",
+     "date": "2026-12-26",
+     "subject": "simplify MPI_Init to MPI-4 standards of ignoring ARGV"
+    },
+    {
+     "commit": "d55aaea5e1013b5185e371e287cbc4b2f91c3b95",
+     "date": "2026-12-26",
+     "subject": "fix non-my in tests"
+    },
+    {
+     "commit": "7797d263f8dff410bfc0948dd72f9f0a0f72fcc1",
+     "date": "2026-12-26",
+     "subject": "zap VERSION etc override"
+    },
+    {
+     "commit": "1c7a48641a1208a57f31f204032aa971b75072b2",
+     "date": "2026-12-26",
+     "subject": "fix some missing `my`"
+    },
+    {
+     "commit": "d5d8c9067ad9a3f2ade8d6aa84acfa85d0c34767",
+     "date": "2026-12-26",
+     "subject": "add in_mpi, document mpirun better"
+    },
+    {
+     "commit": "48d328ce28f7fd5891a111abd39728c1852af4b2",
+     "date": "2026-12-26",
+     "subject": "replace removed MPI_Errhandler_set with MPI_Comm_set_errhandler"
+    },
+    {
+     "commit": "fd5a1dacdffb7e052da12fef3bf2711bf21f1c61",
+     "date": "2026-12-26",
+     "subject": "use MPI_Get_count to get bytes, not MPICH-specific `status` field"
+    },
+    {
+     "commit": "5ccd0405a539a2cafdcb611a62f7617e6dc08280",
+     "date": "2026-12-26",
+     "subject": "use PDL typemap and PDL->SvPDLV"
+    },
+    {
+     "commit": "2f2a283353f9dc1a721e51e3a1d2da9fe8c311cd",
+     "date": "2026-12-26",
+     "subject": "use die(\"%s\", arg)"
+    },
+    {
+     "commit": "100dbce3457078a5a5777e228f92904a324b0878",
+     "date": "2026-12-26",
+     "subject": "p"
+    },
+    {
+     "commit": "70f40803b524641e0a69c1edbb2a61fce356526b",
+     "date": "2026-12-26",
+     "subject": "zap now-unused MPIpm_*pack*, incorporate MPIpm_errhandler in MPI.xs"
+    },
+    {
+     "commit": "d00ace8a7ac27c9ad586a8b41e13c5aa62dad5e5",
+     "date": "2026-12-26",
+     "subject": "update doc hyperlinks"
+    },
+    {
+     "commit": "4fda903f7aedee543f11f51fd15b0690e5f794d8",
+     "date": "2026-12-26",
+     "subject": "adjust AUTHOR to reflect now"
+    },
+    {
+     "commit": "9298997c4df9c8ebd0f01ae5127d18827b9bf7d5",
+     "date": "2026-12-26",
+     "subject": "zap wishlist of vaffine because in issue - #2"
+    },
+    {
+     "commit": "7b35f1671c326e4a1cc1895f7d003dd0f0e01be7",
+     "date": "2026-12-26",
+     "subject": "zap wishlist of interactive multi-computer program, because impossible"
+    },
+    {
+     "commit": "4ed608dd6cd4995e55cac11977d630bce06ffdc9",
+     "date": "2026-12-26",
+     "subject": "stop exporting non-idiomatic functions"
+    },
+    {
+     "commit": "222254f542f97148c00c6cc5c7f0982038b12e5e",
+     "date": "2026-12-26",
+     "subject": "p"
+    },
+    {
+     "commit": "2cd1c37ca0fee40e1bb8fb3afebc06fc21742339",
+     "date": "2026-12-26",
+     "subject": "zap xs_receive for MPI_Recv"
+    },
+    {
+     "commit": "c1c05497e45c92ef16635a2dad74167dace19681",
+     "date": "2026-12-26",
+     "subject": "zap xs_send for MPI_Send"
+    },
+    {
+     "commit": "77615f2c2b6d9cd03dbf1174ec7e2a19dd156f96",
+     "date": "2026-12-26",
+     "subject": "zap xs_reduce for MPI_Reduce"
+    },
+    {
+     "commit": "e4b8d86f6a7bb01d86800b9304090390158226a7",
+     "date": "2026-12-26",
+     "subject": "zap xs_allreduce for MPI_Allreduce"
+    },
+    {
+     "commit": "7471e7a07959b7299f71a4630a5f5ffffb5eda43",
+     "date": "2026-12-26",
+     "subject": "better error labels"
+    },
+    {
+     "commit": "ea949c77118a4f161ea7e42c4de18da963520ffd",
+     "date": "2026-12-26",
+     "subject": "zap xs_scatter for MPI_Scatter"
+    },
+    {
+     "commit": "005240e3f316bbe48a5a5cebbc0eb552c6b4447e",
+     "date": "2026-12-26",
+     "subject": "zap xs_gather for MPI_Gather"
+    },
+    {
+     "commit": "80fcbefbeed3701aa801da121028bbd499021d1e",
+     "date": "2026-12-26",
+     "subject": "zap xs_broadcast in favour of identical MPI_Bcast"
+    },
+    {
+     "commit": "f997d9934f2bbd00c21ee58425c18e7b07bc7203",
+     "date": "2026-12-26",
+     "subject": "MPI_Sendrecv takes ndarrays only"
+    },
+    {
+     "commit": "2b43ae1d74b62ada66438e94908b86c32ff6a7a7",
+     "date": "2026-12-26",
+     "subject": "replace comm_size with equiv MPI_Comm_size"
+    },
+    {
+     "commit": "4d76758a11b76f0bbbc2a8b4c44f1553b961f331",
+     "date": "2026-12-26",
+     "subject": "zap get_rank, replace with already-there and equivalent MPI_Comm_rank"
+    },
+    {
+     "commit": "28e1af7cdae0bb4f502aefc987ba2c47221f7703",
+     "date": "2026-12-26",
+     "subject": "zap xs_nvals, use ->nelem"
+    },
+    {
+     "commit": "2b825af5700ba1d69dc8ec65d8a90fc3a736fd43",
+     "date": "2026-12-26",
+     "subject": "zap get_status, replace with status2hash"
+    },
+    {
+     "commit": "adbc36dc2816af192d2b3d0d1734c0fb825837f1",
+     "date": "2026-12-26",
+     "subject": "zap print_status"
+    },
+    {
+     "commit": "4de5003f4093997f9bb069563f8605f9c098361c",
+     "date": "2026-12-26",
+     "subject": "zap pointless blank lines"
+    },
+    {
+     "commit": "40e7cfe9384633e09e4c3b98c8f75403367e4df8",
+     "date": "2026-12-26",
+     "subject": "use MPI_Request* not void* where appropriate"
+    },
+    {
+     "commit": "5bfaffeb84a9ffe2519fa2ebcb910cb9e46f2622",
+     "date": "2026-12-26",
+     "subject": "fix typo"
+    },
+    {
+     "commit": "3ad6e384b12306f435769436e6160829c958dda2",
+     "date": "2026-12-26",
+     "subject": "piddle -> ndarray"
+    },
+    {
+     "commit": "724c9bc037e7dd8069e58dd811215021a7ae0514",
+     "date": "2026-12-26",
+     "subject": "zap {send,receive}_test"
+    },
+    {
+     "commit": "4f0aad7e4b884d33e02b55285259796c6c6649c8",
+     "date": "2026-12-26",
+     "subject": "zap FLOAT_HACK"
+    },
+    {
+     "commit": "6c9cd4437ef8677038cfca13385919c50ed20cee",
+     "date": "2026-12-26",
+     "subject": "zap ill-conceived MPI_STRING idea"
+    },
+    {
+     "commit": "b367795fc516693738bba8162ff67d5e929c8209",
+     "date": "2026-12-26",
+     "subject": "MPIpm_bufsize to use MPI_Type_size, croak if not initialised, or post finalised"
+    },
+    {
+     "commit": "44fabfae24d193b328e6e2e118e93122943bd5b3",
+     "date": "2026-12-26",
+     "subject": "generate constants with XS not autoload and `constant` XSUB"
+    },
+    {
+     "commit": "47bfd1019b9527e0567f6631688b18946a9a45cc",
+     "date": "2026-12-25",
+     "subject": "zap unused MPIpm_bufsize param"
+    },
+    {
+     "commit": "9ff56c2e328bc25a4199820272e3ad50da679364",
+     "date": "2026-12-25",
+     "subject": "zap all autoload-like"
+    },
+    {
+     "commit": "8fc4bc33c0707eac81faf6c3b1b740c2b0a5076d",
+     "date": "2026-12-25",
+     "subject": "whitespace"
+    },
+    {
+     "commit": "2a24f3258952042a27f0b5f6bf085cfc63071edb",
+     "date": "2026-12-25",
+     "subject": "zap local copy of mpi.h"
+    },
+    {
+     "commit": "f22630ebc26a28d820b8f090c2477f403548398c",
+     "date": "2026-12-24",
+     "subject": "zap link to long-gone homepage and ref to never-implemented module"
+    },
+    {
+     "commit": "f611bdf265904e7ab0d1111d410e1ad2d42c44f4",
+     "date": "2026-12-24",
+     "subject": "correctly-formatted ABSTRACT"
+    },
+    {
+     "commit": "8b0932f4e2a36a376f56957c46a02b58d9da6734",
+     "date": "2026-12-24",
+     "subject": "zap check_piddle because $pdl->dump exists and doesn't assume double"
+    },
+    {
+     "commit": "132ca8d42a30d4499b0b4327c2639c00104795a8",
+     "date": "2026-12-24",
+     "subject": "re-sort MANIFEST"
+    },
+    {
+     "commit": "65cd220ebd3362635aca7ab6e6e11191313e79d0",
+     "date": "2026-12-24",
+     "subject": "gitignore"
+    },
+    {
+     "commit": "741010ce7ef3abc263377390a1e4b8309c4013d2",
+     "date": "2026-12-24",
+     "subject": "Makefile.PL probes using pkg-config of various MPIs"
+    },
+    {
+     "commit": "2515f889cf680b7d1be30a76106e7649af8b15c9",
+     "date": "2026-12-24",
+     "subject": "strict+warnings in tests, not fix for that yet"
+    },
+    {
+     "commit": "ec992b5fc15e7e5e47161d2e6132f8f0a5f7a667",
+     "date": "2026-12-24",
+     "subject": "zap #! lines"
+    },
+    {
+     "commit": "d8e973f1dbfca2fe4800928b099ae251d3f8a424",
+     "date": "2026-12-24",
+     "subject": "zap load test"
+    },
+    {
+     "commit": "d4219a4f7ece056b747ffc830dd04fac5e1d4b41",
+     "date": "2026-12-24",
+     "subject": "tidy Makefile.PL"
+    },
+    {
+     "commit": "3df238ebe9937ce1ac3d0cf07bd8d50417da9cb8",
+     "date": "2026-12-24",
+     "subject": "Makefile.PL die if not found mpi.h"
+    },
+    {
+     "commit": "d368c0e0ffb35506a34fed54b675bc66aec32d51",
+     "date": "2026-12-23",
+     "subject": "remove manual shebang-mangler"
+    },
+    {
+     "commit": "c3fd0465403159e7d1fe28426001e0113baad306",
+     "date": "2026-12-23",
+     "subject": "remove benchmark/out"
+    },
+    {
+     "commit": "aae3dc008f503905f25839e90e3179189698ea2d",
+     "date": "2026-12-23",
+     "subject": "remove random a.out"
+    },
+    {
+     "commit": "d5c74f09d27727a17bc12865690418da5cc9f4d6",
+     "date": "2026-12-23",
+     "subject": "add xt"
+    }
+   ],
+   "head": "514a4997d11f310ae4ac2ae7efbb77daf38dfa06",
+   "tag": "0.02",
+   "tag_date": "2014-10-24",
+   "url": "https://github.com/PDLPorters/PDL-Parallel-MPI"
+  },
+  "PDL-Perldl2": {
+   "commits": [],
+   "head": "85ebe6f88d2ae223a142b8f7e367c84b7c821d98",
+   "tag": "2.003",
+   "tag_date": "2026-03-08",
+   "url": "https://github.com/PDLPorters/PDL-Perldl2"
+  },
+  "PDL-SampleData": {
+   "head": "e70e01732fecac83415295076f480730b2ca257e",
+   "url": "https://github.com/PDLPorters/PDL-SampleData"
+  },
+  "PDL-Slatec": {
+   "commits": [],
+   "head": "b9d25a1b1314ad13c2f57f8a06a822965f19b981",
+   "tag": "2.098",
+   "tag_date": "2026-03-22",
+   "url": "https://github.com/PDLPorters/PDL-Slatec"
+  },
+  "PDL-StatPhys-Cluster": {
+   "commits": [
+    {
+     "commit": "76116ea06d49d30da4adac5baf6032dab8000944",
+     "date": "2012-07-24",
+     "subject": "small doc corrections."
+    },
+    {
+     "commit": "5feb4a2650adbd710db55d33cac01776f3747bf4",
+     "date": "2012-07-24",
+     "subject": "README.pod and small doc corrections."
+    }
+   ],
+   "head": "76116ea06d49d30da4adac5baf6032dab8000944",
+   "tag": "release/0.001",
+   "tag_date": "2012-07-24",
+   "url": "https://github.com/PDLPorters/PDL-StatPhys-Cluster"
+  },
+  "PDL-Stats": {
+   "commits": [
+    {
+     "commit": "7c24c689a4d5caac329dfb205003fc0c76fce1ca",
+     "date": "2026-12-23",
+     "subject": "update \"notify\" CI, no need Fortran stuff"
+    },
+    {
+     "commit": "dc3a2103195544f0ce2f3824260a7c8a15005ad6",
+     "date": "2026-05-13",
+     "subject": "credit @duffee in Changes for #35 #36"
+    },
+    {
+     "commit": "6cf53f754499d125ef693284c6356be5ac9843d1",
+     "date": "2026-05-13",
+     "subject": "Fix acf and acvf default handling (#36)"
+    }
+   ],
+   "head": "7c24c689a4d5caac329dfb205003fc0c76fce1ca",
+   "tag": "0.856",
+   "tag_date": "2026-03-22",
+   "url": "https://github.com/PDLPorters/PDL-Stats"
+  },
+  "PDL-Transform-Color": {
+   "commits": [],
+   "head": "df7e48131669ba356ad3c8235cb655890f09810c",
+   "tag": "1.011",
+   "tag_date": "2026-08-17",
+   "url": "https://github.com/PDLPorters/PDL-Transform-Color"
+  },
+  "PDL-Transform-Proj4": {
+   "commits": [],
+   "head": "d1146e6b6e3765215654a146174f4cfaa7487b17",
+   "tag": "2.099",
+   "tag_date": "2026-02-26",
+   "url": "https://github.com/PDLPorters/PDL-Transform-Proj4"
+  },
+  "PDLx-FFI": {
+   "head": "0253efcd047c934dfecdab9d74084ce8c7e9fece",
+   "url": "https://github.com/PDLPorters/PDLx-FFI"
+  },
+  "SciPDL": {
+   "commits": [
+    {
+     "commit": "26f8a5d41d573719caf03fbb7673e6cfb82047fc",
+     "date": "2026-08-09",
+     "subject": "Add UPGRADING.md runbook; reorganise gotchas across docs"
+    },
+    {
+     "commit": "24f271056b813264dcbde66f767afcc3ae9d428d",
+     "date": "2026-04-25",
+     "subject": "Add BUILDING.md - step-by-step maintainer build guide"
+    }
+   ],
+   "head": "26f8a5d41d573719caf03fbb7673e6cfb82047fc",
+   "tag": "v2.104",
+   "tag_date": "2026-04-24",
+   "url": "https://github.com/PDLPorters/SciPDL"
+  },
+  "devops": {
+   "head": "18bc1ced38612dbd721daddf275f1bdb118d9b0f",
+   "url": "https://github.com/PDLPorters/devops"
+  },
+  "extutils-f77": {
+   "commits": [
+    {
+     "commit": "c07d13c9d2fcd49c4da0f6c1d6de58e712b87204",
+     "date": "2025-06-02",
+     "subject": "xt means no need guard on env var"
+    },
+    {
+     "commit": "e0a8a08a1951fc70738fbea7632ef8b06a75b664",
+     "date": "2024-09-30",
+     "subject": "CI no need notify"
+    },
+    {
+     "commit": "1fa2c1a6c00222d0877619ad80b1d29766be5fdf",
+     "date": "2024-04-08",
+     "subject": "Merge pull request #16 from PDLPorters/devops-46-ci-macos-latest"
+    },
+    {
+     "commit": "382157f32ad6e4cfb4f23e73dcd0ca11880a0227",
+     "date": "2024-04-07",
+     "subject": "GHA: Update CI to use `os: macos-latest`"
+    },
+    {
+     "commit": "633cc4df7b42501caf510b1753e7ada3286b2734",
+     "date": "2022-01-24",
+     "subject": "Update issue-notify from devops template"
+    },
+    {
+     "commit": "7380cbb0ca29952226799b9e2f2a313e1ad124d6",
+     "date": "2022-01-08",
+     "subject": "DRY in testcompiler"
+    },
+    {
+     "commit": "9fa886aad76712b4588783669801b20c76c0da22",
+     "date": "2022-01-08",
+     "subject": "fix uninit warning"
+    },
+    {
+     "commit": "221dd0d5410a40234d9b94f5d2a9d7edb4bba7ce",
+     "date": "2022-01-08",
+     "subject": ".gitignore"
+    },
+    {
+     "commit": "c5b8092ec0a4b0912eda94e5e90fe35483c75231",
+     "date": "2021-11-20",
+     "subject": "GHA: Install configure deps using ci-dist action"
+    },
+    {
+     "commit": "e55ce0726941dc4b6b88e91bd0b95c5626b0df73",
+     "date": "2021-10-31",
+     "subject": "Merge pull request #12 from PDLPorters/gha-shared-actions"
+    },
+    {
+     "commit": "f4fa924b107965c5730e15810174832a8d0d850e",
+     "date": "2021-10-30",
+     "subject": "GHA: Enable shared actions"
+    },
+    {
+     "commit": "265a8b0758c0e54fae89bf70315842d25d3d22b8",
+     "date": "2021-10-25",
+     "subject": "Update from macos-latest (macos-10) to macos-11"
+    },
+    {
+     "commit": "3339ac4a92a4426ca3235139d15d9df0163f4ebf",
+     "date": "2021-10-24",
+     "subject": "Use shared GitHub Actions"
+    }
+   ],
+   "head": "c07d13c9d2fcd49c4da0f6c1d6de58e712b87204",
+   "tag": "1.26",
+   "tag_date": "2021-02-16",
+   "url": "https://github.com/PDLPorters/extutils-f77"
+  },
+  "pdl": {
+   "commits": [
+    {
+     "commit": "59e97874518767a01e70c9418a2c07d36e7ff6ee",
+     "date": "2026-12-26",
+     "subject": "credit @goosh-gh for #580"
+    },
+    {
+     "commit": "b2151048150666470ba07f9eacbc0ab1ccc2dbb2",
+     "date": "2026-12-26",
+     "subject": "PDL::Doc don't split =head2 at commas inside an argument list"
+    },
+    {
+     "commit": "23ae6b6803d356a4b6c5e14711282322464684ee",
+     "date": "2026-12-23",
+     "subject": "fftn proper workspace calculation - #577"
+    },
+    {
+     "commit": "62c20d166c5c65b808a696ad8849f3e1d9795ce3",
+     "date": "2026-12-23",
+     "subject": "fftn guard setting `perms[0]` for where >1 unpaired prime - #577"
+    },
+    {
+     "commit": "9e8fc253cec74cdfd40171fe059b51dc8dc7bc7f",
+     "date": "2026-12-23",
+     "subject": "fftn add simple 10k elts `realfft` test like PDL::DSP::Windows - #577"
+    },
+    {
+     "commit": "4915d4863669cf6743c0dcfa3d645deb270bc9b1",
+     "date": "2026-12-22",
+     "subject": "fft remove note about limits to prime factors - #577"
+    },
+    {
+     "commit": "179903291b11c4bd479d325e862a844774bc3b60",
+     "date": "2026-12-22",
+     "subject": "fftn factorise fast return if < 6 - #577"
+    },
+    {
+     "commit": "3a7a34520677b53535cb27ea6e8c9595e6480839",
+     "date": "2026-12-22",
+     "subject": "fftradix add trig_count param, reorder - #577"
+    },
+    {
+     "commit": "2581c321d1a4f00731b55e06ac399f21472045a9",
+     "date": "2026-12-22",
+     "subject": "fftn simplify some do/while into for, avoid pipeline stalls - #577"
+    },
+    {
+     "commit": "e6bd246d0c9a7aa6762436f5973dfa8f50ee4f50",
+     "date": "2026-12-22",
+     "subject": "fftn factorise only search primes once, stashing unpaired - #577"
+    },
+    {
+     "commit": "44d61ff96bf795f3b52e078f80bbbdd7202cc1ca",
+     "date": "2026-12-22",
+     "subject": "fftn factorise fix ambiguous precendence - #577"
+    },
+    {
+     "commit": "c2eb84a3b55d258357970955f931d471b3eac914",
+     "date": "2026-12-22",
+     "subject": "fftn factorise do 4 and 2 with loop - #577"
+    },
+    {
+     "commit": "4534975e10dbe8827d167fd6ad2e165957f42c7a",
+     "date": "2026-12-22",
+     "subject": "fftn factorise push 4 as single, not paired 2; zap 2-4 special case - #577"
+    },
+    {
+     "commit": "86a2d053e969cbbfe2888b0b23113fc149427748",
+     "date": "2026-12-22",
+     "subject": "fftn speed up factorise with Eratosthenes-style shortcut - #577"
+    },
+    {
+     "commit": "984e3f03fe3ea4f46a8f11381e6bbbf9890901e0",
+     "date": "2026-12-22",
+     "subject": "fftn factorise avoid maybe accessing `factor` in palindrome-push - #577"
+    },
+    {
+     "commit": "1d041d7ac40d36c90dcd9afd9c569a6d49400b04",
+     "date": "2026-12-21",
+     "subject": "FFT make {,i}fftnd be PP operations - #577"
+    },
+    {
+     "commit": "4ce0f518ee7b9b17bc59bf6fa3d3dc0911d5a710",
+     "date": "2026-12-21",
+     "subject": "fftn generate factors info into blocks - #577"
+    },
+    {
+     "commit": "307aef5aee792b92c6ba6f1d956f41984ee29a13",
+     "date": "2026-12-21",
+     "subject": "fftn avoid overrunning factors buffer - #577"
+    },
+    {
+     "commit": "e83cea6c804a4ab99186830a2ed3818b645b87b3",
+     "date": "2026-12-21",
+     "subject": "fftn only needs one way to specify dims - #577"
+    },
+    {
+     "commit": "0ddb4860b2ff8d1ebedb6a109b8340cdc389a5e1",
+     "date": "2026-12-21",
+     "subject": "FFT remove 2013 warning about direction - #577"
+    },
+    {
+     "commit": "69b58a1fb04006b6e829b8e714eb5b13c633c17b",
+     "date": "2026-12-21",
+     "subject": "fftn eliminate `int` except for counting factors (max 64) - #577"
+    },
+    {
+     "commit": "04d0ac35221c3b36dffe5fbbbda609881761fad7",
+     "date": "2026-12-21",
+     "subject": "fftn rename calc_factor_perms to calc_workspace - #576"
+    },
+    {
+     "commit": "7feb58393aefe515e7bb4ce2f6ed87d8090c41e4",
+     "date": "2026-12-20",
+     "subject": "fftn factorise calculate max_factor and unpaired_factors_product - #576"
+    },
+    {
+     "commit": "727bb2727375c7f4c8eb49b3d2cd7fd07fbcdaf5",
+     "date": "2026-12-20",
+     "subject": "put SECURITY.md in CPAN distro"
+    },
+    {
+     "commit": "f8b562569d0f6bc24484a99625568c7709d2d6df",
+     "date": "2026-12-20",
+     "subject": "tighten MANIFEST.SKIP to MYMETA.* for kwalitee"
+    },
+    {
+     "commit": "64ddfce17e0f7271c3a207ae209086c655789060",
+     "date": "2026-12-20",
+     "subject": "strict+warnings for demos + FFT"
+    },
+    {
+     "commit": "1020ac0c1416209a15065e2ea1ebfd796204a6d2",
+     "date": "2026-12-20",
+     "subject": "fftn move FFT_NFACTOR to fftn.h - #576"
+    },
+    {
+     "commit": "41a94795e061a33840be9a15db926c4ac7d7a710",
+     "date": "2026-12-20",
+     "subject": "fftn call factorise in driver not fftradix - #576"
+    },
+    {
+     "commit": "80ea2b716def0a3e6de37590d483295f28f0ae0e",
+     "date": "2026-12-20",
+     "subject": "fftn combine calc_{dim,factor_perms} - #576"
+    },
+    {
+     "commit": "81f74231192f1eee5f090e2230856e9d33698572",
+     "date": "2026-12-20",
+     "subject": "fftn commit to calculating workspace - #576"
+    },
+    {
+     "commit": "e9d044b8509d7dd4b08dbd0c49d3883b05e3cea4",
+     "date": "2026-12-20",
+     "subject": "fftn checks to stop factorise overflowing square factors - #576"
+    },
+    {
+     "commit": "0489fd6d7ced463de6b443e886e855b58532c059",
+     "date": "2026-12-20",
+     "subject": "fftn error when try factorise < 1 - #576"
+    },
+    {
+     "commit": "7a709cf6c7b36c45bee03873153d2bdef0e6aa9a",
+     "date": "2026-12-20",
+     "subject": "fftn factorise error-check DRY - #576"
+    },
+    {
+     "commit": "d9552b3f87ab0c7e2128e936dd1ec160bae1c446",
+     "date": "2026-12-20",
+     "subject": "test labels"
+    },
+    {
+     "commit": "b7f25a00bb1f5d73ef535729804154249547def2",
+     "date": "2026-12-20",
+     "subject": "fftn factorise to use ptrdiff_t - #576"
+    },
+    {
+     "commit": "0b5be5ee14a94da2aa4f1b1f9a24e1e2449c6e62",
+     "date": "2026-12-19",
+     "subject": "fftn zero-base the rest - #576"
+    },
+    {
+     "commit": "46def283da7711cfa4302ad53b9da4a34bf0c3f3",
+     "date": "2026-12-19",
+     "subject": "fft.t reorder so native complex done separate from re/im - #576"
+    },
+    {
+     "commit": "d40909bf4f8b667bfd72e6f96e64e14ad8df378f",
+     "date": "2026-12-19",
+     "subject": "fftn zero-base the permutation block - #576"
+    },
+    {
+     "commit": "2f7e84ad0d356a91353bb2650256bb97265a31f7",
+     "date": "2026-12-19",
+     "subject": "fftn duplicate shorter index-finding - #576"
+    },
+    {
+     "commit": "b8260ebd1f0d4b8a3e19f61af4b967965c6f927f",
+     "date": "2026-12-19",
+     "subject": "fftn zap pointless var-assign - #576"
+    },
+    {
+     "commit": "01ac7c5e71f913542a4eb143656bc9fb69be9a74",
+     "date": "2026-12-19",
+     "subject": "fftn more renames - #576"
+    },
+    {
+     "commit": "00839f6bac6c4b474d485762b2e671aee6433288",
+     "date": "2026-12-19",
+     "subject": "Slices::rle fix with zeroes(2,0)"
+    },
+    {
+     "commit": "b45377a03e7ddc76776f4493fab949e3dd665072",
+     "date": "2026-12-19",
+     "subject": "Slices::rle fix with empty()"
+    },
+    {
+     "commit": "73a090ac5bd863f1d46eae9637855c9f79d131af",
+     "date": "2026-12-19",
+     "subject": "Slices::rle fix with PDL scalar"
+    },
+    {
+     "commit": "e00b09ee2fd5591880d188ac8cfe981018bc5b70",
+     "date": "2026-12-19",
+     "subject": "Slices::rle fix with Perl scalar"
+    },
+    {
+     "commit": "d9c82c2e79c19d6902c07e3e95fa596ac23c1e08",
+     "date": "2026-12-18",
+     "subject": "fftn more betterer varnames - #576"
+    },
+    {
+     "commit": "2eed64801407c1ab93b69ca25daeb200c800c9dc",
+     "date": "2026-12-17",
+     "subject": "fftn better varname `nsquarefactors` - #576"
+    },
+    {
+     "commit": "f6cf22020b1376d848d12622ee9042f8fe69a589",
+     "date": "2026-12-17",
+     "subject": "fftn clarify that factorise consider 4 \"prime\" - #576"
+    },
+    {
+     "commit": "5a19a226788415a4279a80e4da758bba6ac26179",
+     "date": "2026-12-17",
+     "subject": "fftn move undo 1-based up, tighten index-moving - #576"
+    },
+    {
+     "commit": "29d80a8c0f12adce5624ea889c902a079ccd9f48",
+     "date": "2026-12-17",
+     "subject": "fftn isolate more variables - #576"
+    },
+    {
+     "commit": "cb8ad05395c6a2524f6b2066f48268ce95052d37",
+     "date": "2026-12-17",
+     "subject": "fftn more zero-based indexing for `Tmp` - #576"
+    },
+    {
+     "commit": "ff3ceac5b0bc6e387f523ce6a810b756d9d64298",
+     "date": "2026-12-17",
+     "subject": "fft tests get got/expected right way round, stop mutating test input - #576"
+    },
+    {
+     "commit": "9deeaed35b3085389f022bf6b6a7c25355a06e68",
+     "date": "2026-12-17",
+     "subject": "fftn simplify error messages as caller knows what they called - #576"
+    },
+    {
+     "commit": "04c6834516490d152969f8f60f5fa4e6b8ad2bf2",
+     "date": "2026-12-17",
+     "subject": "error-handling for FFT::factorise - #576"
+    },
+    {
+     "commit": "7285d0116b2c12b0f9a52ea687460fdfc94799ec",
+     "date": "2026-12-17",
+     "subject": "implement FFT::factorise - #576"
+    },
+    {
+     "commit": "fdf4b4338d542f2772c95495938d7c981c99dd2b",
+     "date": "2026-12-17",
+     "subject": "pdlpp_eumm_update_deep remove `-pp-*.h` from PM"
+    },
+    {
+     "commit": "5a3289505029fb3ec46787825b8ab15b98080913",
+     "date": "2026-12-17",
+     "subject": "implement FFT::factors_count - #576"
+    },
+    {
+     "commit": "2634913824c233f671c7397e6625705664c546fe",
+     "date": "2026-12-17",
+     "subject": "fftn use complex.h"
+    },
+    {
+     "commit": "583edb355636316b85d394af7568294bc26d5284",
+     "date": "2026-12-17",
+     "subject": "fftn better varnames"
+    },
+    {
+     "commit": "bec32389cad07c5aee87bf84d619ad6f90a6aa38",
+     "date": "2026-12-17",
+     "subject": "fftn define REAL_SWAP"
+    },
+    {
+     "commit": "1c6de3adebf275593621d15585786a35a2874af5",
+     "date": "2026-12-17",
+     "subject": "fftn some zero-based indexing"
+    },
+    {
+     "commit": "8bb3ec4fda7a035d055b9c399a3fb6671e3d92f0",
+     "date": "2026-12-16",
+     "subject": "fftn move declarations close to where used"
+    },
+    {
+     "commit": "e8677c5b363696dc9a210394dc71044ae2838cee",
+     "date": "2026-12-16",
+     "subject": "fftn extract calc_factor_perms - #576"
+    },
+    {
+     "commit": "841449e0bd90d5900ffed29c8772507003d638f8",
+     "date": "2026-12-16",
+     "subject": "switch i386 job to `i386/perl:stable`"
+    },
+    {
+     "commit": "66c110544c575ceb60a5f184f2c2525d4df62154",
+     "date": "2026-12-16",
+     "subject": "fftn extract calc_dim - #576"
+    },
+    {
+     "commit": "567fad388a65f608bd9bd54494168e42efa52aef",
+     "date": "2026-12-16",
+     "subject": "fftn increase factor limit to 32 - #576"
+    },
+    {
+     "commit": "b2f53ee94f053b383a722f694d5ae89dda9dd859",
+     "date": "2026-12-16",
+     "subject": "fftn factorize more accurate factor-counting - #576"
+    },
+    {
+     "commit": "124602834e129df3d4f2c719663752b677212f88",
+     "date": "2026-12-16",
+     "subject": "fftn test, document factor limit - #576"
+    },
+    {
+     "commit": "e082605cc19031e35b9aad589ab5a003ffcd0471",
+     "date": "2026-12-16",
+     "subject": "fftn bound-check during factorize - #576"
+    },
+    {
+     "commit": "fe51edcbbd79f4051c4c335ffe99a088831b2fac",
+     "date": "2026-12-16",
+     "subject": "fftn return string error or NULL - #576"
+    },
+    {
+     "commit": "698b391f77b584f72df48709f619f0dfd24a345f",
+     "date": "2026-12-16",
+     "subject": "correct FFTN error message stringification - #576"
+    },
+    {
+     "commit": "078e16f0ec237fa47bc5d9c7956094a39e6c8f2e",
+     "date": "2026-12-16",
+     "subject": "fftn.c only define FFTRADIX once, fix stringification - #576"
+    },
+    {
+     "commit": "cd6e541c26085fe2057ccf7049bf01b71556eae4",
+     "date": "2026-12-16",
+     "subject": "glueflex no set `$usage` every run"
+    },
+    {
+     "commit": "97b22b253eeb6b533a0fe6efa5fc1db208567e79",
+     "date": "2026-12-16",
+     "subject": "readflex test on fh, gzip"
+    },
+    {
+     "commit": "e2d8c27a63964b4c6d82249fa061c64f0ccbe5a7",
+     "date": "2026-12-16",
+     "subject": "writeflex fail on inputs before try opening file"
+    },
+    {
+     "commit": "2c7edb0ee7b072d40437eaf2bebba6336f9fe51c",
+     "date": "2026-12-16",
+     "subject": "IO::FITS read/write gzipped files with supplied Perl modules - #496"
+    },
+    {
+     "commit": "8dc24dc9f2ef6f4bda0679a20d22752b05f38d33",
+     "date": "2026-12-15",
+     "subject": "make IO::FITS::rfits trim table fieldnames without AFH - #496"
+    },
+    {
+     "commit": "d8370ee5cbf82ac2cd7b1a42e280b076b7420d8a",
+     "date": "2026-12-14",
+     "subject": "PP to UTF8-encode all file outputs"
+    },
+    {
+     "commit": "71a8df72c412dbf2da0973ddc1a0cae262b03823",
+     "date": "2026-12-11",
+     "subject": "more accurate broadcasting error messages"
+    },
+    {
+     "commit": "8dd7fe51c073e4419748549dddb23b5953657a1b",
+     "date": "2026-12-08",
+     "subject": "Add softmax() to PDL::Primitive"
+    },
+    {
+     "commit": "170ffd698ef368bc89180cdf86794fce4ff9c55c",
+     "date": "2026-12-02",
+     "subject": "add `dTHX` to xforms that use Perl stuff in `Code` - #560"
+    },
+    {
+     "commit": "91c136720822df94036de7b04ac256b97c4e0834",
+     "date": "2026-12-02",
+     "subject": "map OtherPars to stop being `SV*`"
+    },
+    {
+     "commit": "ebe89abfc144d40963986cba31eade05c3f259ee",
+     "date": "2026-12-02",
+     "subject": "rangeb to have OtherPar of `char*` not `SV*` - #560"
+    },
+    {
+     "commit": "b7f17dc8048b03a1f6665d35393dd28f92bb826a",
+     "date": "2026-12-02",
+     "subject": "`PERL_NO_GET_CONTEXT` in pdlcore.h - #560"
+    },
+    {
+     "commit": "33f5b31536aacdc05f1554b4219cac591d940411",
+     "date": "2026-12-01",
+     "subject": "replace some stdio with Perl `warn`"
+    },
+    {
+     "commit": "9386b77a01a9317c3400319e3bdd5fe8f6ebe4bf",
+     "date": "2026-12-01",
+     "subject": "`ANYVAL_FROM_SV` use `warn` not raw stdio"
+    },
+    {
+     "commit": "3753bed9e28692974ab1d7445f6b97dca509ffb6",
+     "date": "2026-12-01",
+     "subject": "`PERL_NO_GET_CONTEXT` in Core.xs - #560"
+    },
+    {
+     "commit": "b1742ed195713225431218ffb12c2184787fcb7c",
+     "date": "2026-12-01",
+     "subject": "extract `pdl__data_heapchange`"
+    },
+    {
+     "commit": "6c82d338cdce3f24bd556095bf32566b1fbdcb9d",
+     "date": "2026-12-01",
+     "subject": "reorder `upd_data` logic to match similar"
+    },
+    {
+     "commit": "a103959577fb82e0e01c6260626929c7b25d81ba",
+     "date": "2026-12-01",
+     "subject": "catch `upd_data` with wrong-size `datasv` sooner"
+    },
+    {
+     "commit": "ce048d36b70309d852969cee5a3a87c23986085b",
+     "date": "2026-12-01",
+     "subject": "name CI jobs for comprehensibility"
+    },
+    {
+     "commit": "ea5ff10dafd07a7b9dad787faa50f5cf30243954",
+     "date": "2026-11-30",
+     "subject": "add, use `PDL_USESTRUCTVALUE2`"
+    },
+    {
+     "commit": "a588da1e58b64764c05a0fa222ff5aa18b4ecb32",
+     "date": "2026-11-30",
+     "subject": "Merge pull request #571 from LLC-Technologies-Collier/fix/doc-search-determinism"
+    },
+    {
+     "commit": "4e933ac791e18e4666bea22140a732023a17b20f",
+     "date": "2026-11-30",
+     "subject": "Fix PDL::Doc::scantree skipping dirs whose parent starts with /PP"
+    },
+    {
+     "commit": "7e1e934ad67e7aaa3b99ac196b77a8f79e1ba36a",
+     "date": "2026-11-30",
+     "subject": "remove PDL.pdl_{barf,warn}NGC - #560"
+    },
+    {
+     "commit": "43ee81537443fc04f23aec6b915e584dfedd7239",
+     "date": "2026-11-28",
+     "subject": "coverage: insert line numbers in remaining `.pd`"
+    },
+    {
+     "commit": "0653395eb9b2b80dca5912e2faf2a494c8e1a637",
+     "date": "2026-11-28",
+     "subject": "coverage: insert line numbers in RunFunc and XS"
+    },
+    {
+     "commit": "b79eeba8e3ca61ad98cd5a1a7e86d2603bf0ba8e",
+     "date": "2026-11-28",
+     "subject": "suppress warnings from new AutoLoader tests"
+    },
+    {
+     "commit": "5578b2546d3414ad7540dc262e2e9616edaa81bb",
+     "date": "2026-11-28",
+     "subject": "fix IO::Misc::wcols wrongly using `sprintf`"
+    },
+    {
+     "commit": "b9006dbaee3163e80a2fdb2868341c4c2d0982fc",
+     "date": "2026-11-28",
+     "subject": "coverage: insert line number in XS preamble"
+    },
+    {
+     "commit": "f949adcac670a7698297002bd3ad83f1209b0965",
+     "date": "2026-11-28",
+     "subject": "coverage: top matter in generated `*.pm` to get `pp_line_numbers`"
+    },
+    {
+     "commit": "5c047836b9234ebc9775fb19501b14abe1f0a18a",
+     "date": "2026-11-28",
+     "subject": "coverage: all `PMCode` to get `pp_line_numbers`"
+    },
+    {
+     "commit": "3162d89c605956c31f87a91b439f614ebdeedb6c",
+     "date": "2026-11-28",
+     "subject": "README: update GHA CI badge"
+    },
+    {
+     "commit": "b09564e3a64e6c9105803d3630015d872360d303",
+     "date": "2026-11-28",
+     "subject": "remove Cirrus badge and config"
+    },
+    {
+     "commit": "b2f5f43eb24abda8a7f88e0a03e0bd6346e0fd74",
+     "date": "2026-11-28",
+     "subject": "Merge pull request #570 from LLC-Technologies-Collier/test/pptest-line-numbers"
+    },
+    {
+     "commit": "20abd165478d8a3541660ee24bf1b5fccdbd5a98",
+     "date": "2026-11-28",
+     "subject": "no hardcode line number"
+    },
+    {
+     "commit": "07b96389f13c4835d2ea311a5babbd16dbb991aa",
+     "date": "2026-11-27",
+     "subject": "Merge pull request #569 from LLC-Technologies-Collier/test/coverage-wave3"
+    },
+    {
+     "commit": "d278e3d62750785fbd5e5828ebd3ae89aee3be1a",
+     "date": "2026-11-27",
+     "subject": "Expand Matrix, DiskCache, Doc, and FlexRaw tests in existing files"
+    },
+    {
+     "commit": "cdf34775bf315da33ada272e3219464b90435611",
+     "date": "2026-11-27",
+     "subject": "Merge pull request #567 from LLC-Technologies-Collier/test/coverage-wave1"
+    },
+    {
+     "commit": "1f5f73ceef29d2b54d19751a65e6da7a05627d23",
+     "date": "2026-11-27",
+     "subject": "Add functional PDL::Core::Dev test and expand t/doc.t"
+    },
+    {
+     "commit": "a00a1cb75e7ec3734895a2e81ff50dacadd25dd8",
+     "date": "2026-11-27",
+     "subject": "Merge pull request #568 from LLC-Technologies-Collier/test/coverage-wave2"
+    },
+    {
+     "commit": "a46bbac11c008efd5c42cf066de977b1f35a932f",
+     "date": "2026-11-27",
+     "subject": "Merge pull request #566 from LLC-Technologies-Collier/test/coverage-improvements"
+    },
+    {
+     "commit": "6472953fb515a58ad047b7e654dbb4e37ce08184",
+     "date": "2026-11-27",
+     "subject": "Use pp_line_numbers and #line in t/01-pptest.t"
+    },
+    {
+     "commit": "c9d251a74ceec20416cbb965d1aabcdd1a1389e7",
+     "date": "2026-11-27",
+     "subject": "Add unit tests for Dbg, Options, Exporter and expand scope.t/autoload.t"
+    },
+    {
+     "commit": "7ca628d7dca463568f63e78fed1b3b45dc0e7419",
+     "date": "2026-11-27",
+     "subject": "Expand PDL::IO::FITS and PDL::IO::Misc tests in t/fits.t and t/io-misc.t"
+    },
+    {
+     "commit": "252d3e620b0e477fff8042f41d1e8750195ee9f1",
+     "date": "2026-11-27",
+     "subject": "add PDL_INCLUDE_DIR to Changes"
+    },
+    {
+     "commit": "0d9f2b71956f3c684927ca17a15b18439dd15284",
+     "date": "2026-11-27",
+     "subject": "Merge pull request #564 from LLC-Technologies-Collier/fix/pdl-h-cpp-compat"
+    },
+    {
+     "commit": "44ba8f56f961447d41ee35b93dfdf5ef8c78ce91",
+     "date": "2026-11-27",
+     "subject": "Add PDL::Core::Dev::PDL_INCLUDE_DIR and use in t/cpp-headers.t"
+    },
+    {
+     "commit": "702a514d10f5eb9868168e2faf385c92ef39df0a",
+     "date": "2026-11-27",
+     "subject": "Apply batched suggestions from code review"
+    },
+    {
+     "commit": "7e926ec1c0da3101eb36b636ef8a24709d485fdb",
+     "date": "2026-11-27",
+     "subject": "Add t/cpp-headers.t C++ header compile test (#563)"
+    },
+    {
+     "commit": "933b52a41b52607442d5aae185f1d833c98e845a",
+     "date": "2026-11-27",
+     "subject": "Make pdl.h, pdlcore.h, and pdlperl.h compile under C++ (#563)"
+    },
+    {
+     "commit": "5dfc06323de26851819569d7f0cacdc495ba52e5",
+     "date": "2026-11-27",
+     "subject": "Fix ANYVAL_TO_CTYPE to forward its target ctype argument"
+    },
+    {
+     "commit": "518d03c68e52961d7d0d9c6552920427afc0af4f",
+     "date": "2026-11-27",
+     "subject": "Update PDL::DeveloperGuide and add AGENTS.md (#393, #433) (#565)"
+    },
+    {
+     "commit": "666631f406aad4da2de09c3e664f6a0c2407fcaa",
+     "date": "2026-11-27",
+     "subject": "Update PDL::DeveloperGuide and add AGENTS.md (#393, #433)"
+    },
+    {
+     "commit": "7ea28eda61cffdb181f53f45ad58b97c1b0b92c8",
+     "date": "2026-11-26",
+     "subject": "switch to `float complex` not `complex float` - #563"
+    },
+    {
+     "commit": "98a095a43456c2bc0c120fe6c4458082c5d182cc",
+     "date": "2026-11-26",
+     "subject": "capture that `pdldoc` bug is fixed in Changes - #106"
+    },
+    {
+     "commit": "3cbfd6dd785cd2f545d43c2d61730d036f42fe09",
+     "date": "2026-11-26",
+     "subject": "add unholy Docker option to fix 32-bit networking"
+    },
+    {
+     "commit": "6f71d71dbe379d90ace6a702c1c8e6aba6b74190",
+     "date": "2026-11-26",
+     "subject": "add `-v` to 32-bit CI"
+    },
+    {
+     "commit": "106ba5e77d0f8d490378b23bea468baeb23fda7c",
+     "date": "2026-11-08",
+     "subject": "modernise README.md reference to IDL"
+    },
+    {
+     "commit": "7d34071e90d2d0087b5b82341150bd49157f4024",
+     "date": "2026-11-08",
+     "subject": "add `CLAUDE.md`"
+    },
+    {
+     "commit": "3e1ec0ecf83ebab84905185763b2d1aabe7037a8",
+     "date": "2026-09-15",
+     "subject": "document new_around_{datasv,pointer}"
+    },
+    {
+     "commit": "b37d8be9794b6d7708fb4d93c9db59c68552ced3",
+     "date": "2026-08-27",
+     "subject": "add CORE21 note to reorder `pdl_error` for better register use @bulk88"
+    },
+    {
+     "commit": "833c0f76a5c1a132a04161a6a238297916ef900f",
+     "date": "2026-08-23",
+     "subject": "pass NULL as do not care about `oldtype`"
+    },
+    {
+     "commit": "642b9d5707cec5fcce92047ee65f2181b03fdf58",
+     "date": "2026-08-23",
+     "subject": "move badflag warning for non-handling to XS wrapper - #560"
+    },
+    {
+     "commit": "5afcbdb1c6dfe9cc9d2db810018f5fcd4e34afdc",
+     "date": "2026-08-23",
+     "subject": "multi-C generate .h declaring RunFunc and extern the vtable - #560"
+    },
+    {
+     "commit": "3e8ecfe6ace4cea70b48778ecc74b3f9d5e0b29b",
+     "date": "2026-08-23",
+     "subject": "capture that rlevec with badflag gives warnings"
+    },
+    {
+     "commit": "48847eebc6cea82a80b12b5e194dd7c29a3ddd6a",
+     "date": "2026-08-23",
+     "subject": "now expand warning to if badflag set and HandleBad not = 1"
+    },
+    {
+     "commit": "eafa07f6ee2afcb80962b694343dce781a92a737",
+     "date": "2026-08-23",
+     "subject": "add HandleBad to functions that are value-agnostic, implied by AffinePriv"
+    },
+    {
+     "commit": "cf4b80cd3248fee8eb2c45d99e97d2d473a933f8",
+     "date": "2026-08-23",
+     "subject": "extract PDL.any_inputs_bad - #560"
+    },
+    {
+     "commit": "fb453df47610729c815922d9b711608177a2eed9",
+     "date": "2026-08-23",
+     "subject": "new PP intermediate RunFuncDecl - #560"
+    },
+    {
+     "commit": "30bc9cd2bc0a7138e4dcabaa3a3b3d1eff5534e7",
+     "date": "2026-08-23",
+     "subject": "pdl__remove_pdl_as_trans_input return error if child not found - #560"
+    },
+    {
+     "commit": "2fbd2efbd07642cb36001d4025ad721931769022",
+     "date": "2026-08-23",
+     "subject": "make PDL.pdl_{barf,warn}NGC - #560"
+    },
+    {
+     "commit": "06bebdf9a0ad5719311d3078939d792c945added",
+     "date": "2026-08-23",
+     "subject": "make PDL.safe_indterm just return relevant value, not barf - #560"
+    },
+    {
+     "commit": "b972ca910b6a6190057608f897a180780facd460",
+     "date": "2026-08-23",
+     "subject": "remove unneeded `#undef CONTEXT`"
+    },
+    {
+     "commit": "ab5cfc81fcf2aaa708ea850e26e75253bee83a0f",
+     "date": "2026-08-21",
+     "subject": "for scripts, no store File as blib layout not like installed - search PATH"
+    },
+    {
+     "commit": "78014e5d09c3605ce2b33020edb6045e74ea4b93",
+     "date": "2026-08-21",
+     "subject": "remove Debian-helping doc stuff from ::Doc"
+    },
+    {
+     "commit": "7c4f625110e01fcbc5225a6444e1f9b8dea020f7",
+     "date": "2026-08-21",
+     "subject": "find_src no stack trace, also check for no File"
+    },
+    {
+     "commit": "8d40151dee858ebc2dd02545921d1e9a5ace0f74",
+     "date": "2026-08-21",
+     "subject": "::Doc::Perldl use find_src not own algorithm"
+    },
+    {
+     "commit": "702eb5d42476a533ef4079c7b76c11d1957dc719",
+     "date": "2026-08-21",
+     "subject": "extract find_src method"
+    },
+    {
+     "commit": "f01062fc081c96eeb53816e5d7fb581421874905",
+     "date": "2026-08-21",
+     "subject": "more graceful message if no find doc file"
+    },
+    {
+     "commit": "e7f1dda81761c70a8dc22d0c2064e81c786c5e33",
+     "date": "2026-08-21",
+     "subject": "no `my $v = x if ...`"
+    },
+    {
+     "commit": "d62df315598bdee2dc234f524498a7b8e7b5c353",
+     "date": "2026-08-21",
+     "subject": "sort matches so subfield reliable"
+    },
+    {
+     "commit": "b22e51030d16fc9ba16f4be3c33a067568e7911f",
+     "date": "2026-08-21",
+     "subject": "no pod2text for feeding to a pod2text"
+    },
+    {
+     "commit": "4bc326e804b0ae817718dd7e1ef9eb8f01481724",
+     "date": "2026-08-20",
+     "subject": "use -f not -e as need file"
+    },
+    {
+     "commit": "a22335a43c7ab5fab07cdee022fcec4f0fac7b60",
+     "date": "2026-08-20",
+     "subject": "make dirname not hoover up extra args"
+    },
+    {
+     "commit": "ae79f86c66b8a4a3f26c95a461eb8e16d00599d4",
+     "date": "2026-08-20",
+     "subject": "simplify subfield select code"
+    },
+    {
+     "commit": "3da303680688d1da4576c01e96793705404ca875",
+     "date": "2026-08-20",
+     "subject": "extract multimatch_header"
+    },
+    {
+     "commit": "24b91c921a87fe22b0022d241bf0837ce4b7300d",
+     "date": "2026-08-20",
+     "subject": "print multi-match header outside loop if needed"
+    },
+    {
+     "commit": "cd140e3db500839035b3feb363354d46d6a02ab8",
+     "date": "2026-08-20",
+     "subject": "only ignore SIGPIPE when opening"
+    },
+    {
+     "commit": "2fed5ba205d4f0351b7546dfaea9ed8df3ebb903",
+     "date": "2026-08-20",
+     "subject": "set SIGPIPE handler to \"IGNORE\" not empty sub"
+    },
+    {
+     "commit": "680840ea4d6939cf842e34cfd8a1bf4e74d78ab7",
+     "date": "2026-08-20",
+     "subject": "simplify by using multi-dep PL_FILES for pdl.h"
+    },
+    {
+     "commit": "138a19b4db9640285446481ce94250d526c91996",
+     "date": "2026-08-20",
+     "subject": "DRY in hdeps"
+    },
+    {
+     "commit": "d9f8ee60a112e6d033a7011683946908eaf6284a",
+     "date": "2026-08-20",
+     "subject": "Index.pod.PL stop excluding non-PDL modules"
+    },
+    {
+     "commit": "1f5a4e498daf49213373841923f5216f8c4945d2",
+     "date": "2026-08-20",
+     "subject": "Index.pod.PL simplify to not be clever and add /PDL"
+    },
+    {
+     "commit": "f3abc1d757ca24939d7361b8d577f7d3e4675aa8",
+     "date": "2026-08-20",
+     "subject": "Index.pod.PL re-run so include self"
+    },
+    {
+     "commit": "ce10083910fcd89885033eac4c6385d1a9fa4e11",
+     "date": "2026-08-20",
+     "subject": "Index.pod.PL extract write_index"
+    },
+    {
+     "commit": "0e712b98fc42456b80646358ed69968554ee462e",
+     "date": "2026-08-20",
+     "subject": "Index.pod to depend on .pd-generated .pm files so they're included"
+    },
+    {
+     "commit": "4cdb45499d92ecd22ec4886b5de755f590a8666b",
+     "date": "2026-08-20",
+     "subject": "zap PDL::Doc::add_module"
+    },
+    {
+     "commit": "0e2ee14c560733cb6b8432f5c2568f94172c2347",
+     "date": "2026-08-20",
+     "subject": "rename ::Doc attribute to Files"
+    },
+    {
+     "commit": "9657ee8191378ffaeb6d4c92f494cba502185cfd",
+     "date": "2026-08-20",
+     "subject": "::Doc new use new_from_hash for DRY, addfiles return object"
+    },
+    {
+     "commit": "d92cbf86390e99884db207228b7381f9e322b738",
+     "date": "2026-08-20",
+     "subject": "capture intermediate value"
+    },
+    {
+     "commit": "810f7caf88aa8380bb02de7e494e292d852f01da",
+     "date": "2026-08-20",
+     "subject": "remove Debian-helping doc stuff from ::Doc::Perldl"
+    },
+    {
+     "commit": "368a455f35c41aa76f00fcfa165cb8a624ec74b3",
+     "date": "2026-08-20",
+     "subject": "fix pdldoc script"
+    },
+    {
+     "commit": "da7e4de59bb6cf7ad4ab038d17a33da07dd0b1a6",
+     "date": "2026-08-20",
+     "subject": "rename PDL::InstallGuide to PDL::Guide::Install, perl 5.16"
+    },
+    {
+     "commit": "8979a2e95a7edf1eea6d5670d7472e07c91c296f",
+     "date": "2026-08-20",
+     "subject": "make i, inf, and nan be constants"
+    },
+    {
+     "commit": "a8e4c23021ac7b13cac1bd112fff317ac361d82d",
+     "date": "2026-08-19",
+     "subject": "label constructor tests better"
+    },
+    {
+     "commit": "c3637fc165e80596f589611c2a39acb59e7f7457",
+     "date": "2026-08-19",
+     "subject": "make zeros be a pdldoc alias"
+    },
+    {
+     "commit": "13edf062da4604c1882c7907e73d1c15c8120c67",
+     "date": "2026-08-19",
+     "subject": "PDL mkgen to use -Ilib to guarantee right Dev.pm"
+    },
+    {
+     "commit": "0cfe36802611e939a0a2359457f22edcbef2eaeb",
+     "date": "2026-08-19",
+     "subject": "clean to remove Index.pod - #559"
+    }
+   ],
+   "head": "59e97874518767a01e70c9418a2c07d36e7ff6ee",
+   "tag": "2.106",
+   "tag_date": "2026-08-18",
+   "url": "https://github.com/PDLPorters/pdl"
+  },
+  "pdl-book": {
+   "commits": [
+    {
+     "commit": "6c37ab5f889ff14b97c36abb46a40eaf5ff4ad85",
+     "date": "2026-11-24",
+     "subject": "Minor Corrections (#5)"
+    },
+    {
+     "commit": "0859cb95e1873708839308a554ef5908fe1eddab",
+     "date": "2024-12-27",
+     "subject": "Gassian -> Gaussian"
+    },
+    {
+     "commit": "c3be749cfb9fd997a166a2b816487f99b30429c5",
+     "date": "2024-12-27",
+     "subject": "normal quoting not `'"
+    },
+    {
+     "commit": "4ff40fec3f8e25455aac511fad47deffb13ce006",
+     "date": "2024-12-27",
+     "subject": "thread -> broadcast"
+    },
+    {
+     "commit": "6850a409429c8b8c7baf73f17af26b31a855d47d",
+     "date": "2024-12-27",
+     "subject": "threadloop -> broadcastloop"
+    },
+    {
+     "commit": "ddbbbf4888a265bd4adebb298f9cf36612abe55a",
+     "date": "2024-12-27",
+     "subject": "(not POSIX) threads -> broadcasts"
+    },
+    {
+     "commit": "31a499ab3b8245164fee9f3123669f33c84e82cc",
+     "date": "2024-12-27",
+     "subject": "threading -> broadcasting"
+    },
+    {
+     "commit": "8b8f6ab4631615b1a0377fef3a6b3114ff05793f",
+     "date": "2024-12-27",
+     "subject": "Threading -> Broadcasting"
+    },
+    {
+     "commit": "4fb9384db27e2a666ed77b5e2d34678d86d064eb",
+     "date": "2024-12-27",
+     "subject": "piddle -> ndarray"
+    },
+    {
+     "commit": "3cdd0b050f63dbf7c8776e74a6a7c7b867a5f323",
+     "date": "2024-12-27",
+     "subject": "Piddle -> NDArray"
+    },
+    {
+     "commit": "0373bab9d171fb9237c506863293c5b05d96856b",
+     "date": "2024-12-26",
+     "subject": "correct description of Perl arrays"
+    },
+    {
+     "commit": "a2dd6c3c17fa385bc7cad029c257f0b9fc3ec88a",
+     "date": "2024-12-01",
+     "subject": "update pdl2 reference to say on CPAN"
+    },
+    {
+     "commit": "a00f39ebf650155e14adf15512d1cbd3ace1dec1",
+     "date": "2024-08-10",
+     "subject": "generate HTML into pdl-www location"
+    },
+    {
+     "commit": "179dcbbbba2739cc650158f03edf1fff104d03de",
+     "date": "2024-08-10",
+     "subject": "rename to README.pod, update to GH"
+    },
+    {
+     "commit": "fa6031e074d6375035c9a34da52f61731cb52f07",
+     "date": "2023-03-03",
+     "subject": "grammar"
+    },
+    {
+     "commit": "02b8f548bfa115234dc7c83c6e4fa9913cb7d599",
+     "date": "2016-07-30",
+     "subject": "Fix matrix multiplication example and exercise answer."
+    },
+    {
+     "commit": "f1ddc2551e80e475bd8b9008c724566acb5b865f",
+     "date": "2015-06-04",
+     "subject": "Add unpdl and reference to PDL::NiceSlice usage in examples"
+    },
+    {
+     "commit": "d9f4ac3dd7b143dc0b223b9a38a5255313a3bb80",
+     "date": "2015-06-04",
+     "subject": "Update make_endpieces.pl for PDL-2.011 release"
+    },
+    {
+     "commit": "5e389ba9f62730e5e711b3f5f8cc6cf912cf3815",
+     "date": "2015-06-04",
+     "subject": "Update sf.net info in 00README.pod"
+    },
+    {
+     "commit": "ed9fcddda85f8b40e3df8b287b42964085faf6f6",
+     "date": "2015-05-27",
+     "subject": "Many changes to make html and pdf images parse and display better."
+    },
+    {
+     "commit": "a9cdd95d38a9b8a0437b1856e180426bec93ca42",
+     "date": "2015-05-27",
+     "subject": "Edit two references to non-existent PDL::Book::Complex."
+    },
+    {
+     "commit": "8588f2b5bbe4853dc3745bfaffd8fee108f66036",
+     "date": "2015-05-26",
+     "subject": "Update make_endpieces.pl for PDL-2.008 in May 2015."
+    },
+    {
+     "commit": "24548b1988d4350bd30958ac92e28ca938744a85",
+     "date": "2015-05-26",
+     "subject": "Some formatting changes and cleanup."
+    },
+    {
+     "commit": "a1584f5bb64bd5c1766f177210aa1fc6effe0578",
+     "date": "2015-04-13",
+     "subject": "Some small corrections and updates."
+    },
+    {
+     "commit": "e5e58cf244b93cb2b400aecd215699bfdd82c1f0",
+     "date": "2015-04-13",
+     "subject": "Add form feeds after some PLplot figs so PDF pagination looks nicer."
+    },
+    {
+     "commit": "399332b75f39edb41c19961e3becfe6a60b80eb6",
+     "date": "2015-04-13",
+     "subject": "PLplot's x24 \"Pace flag\" now actually demonstrates Unicode support."
+    },
+    {
+     "commit": "33313683a7cb4831546f626ee5a270e2acc06af2",
+     "date": "2015-03-23",
+     "subject": "Add instructions to install PDL::Graphics::Simple"
+    },
+    {
+     "commit": "30936443337c13653867f6a9da11f7f6d46f8214",
+     "date": "2015-03-23",
+     "subject": "Quiet the mostly harmless warnings from pod2html for html book"
+    },
+    {
+     "commit": "398b14e61c59bdbb8ae1b1770d6ebc25d46fd4cb",
+     "date": "2015-03-23",
+     "subject": "Add pdfjam instructions to make complete book."
+    },
+    {
+     "commit": "ac2eb75f943f0c4484b23527402c8acba3832dff",
+     "date": "2015-03-23",
+     "subject": "Don't use /usr/bin/perl, use /usr/bin/env perl instead."
+    },
+    {
+     "commit": "2fc2389e67bcf4518035a4f0328d347e788bf99e",
+     "date": "2014-06-06",
+     "subject": "Add blank lines after =for html so that the html rendering works and looks better."
+    },
+    {
+     "commit": "f3a49c779eb9924a7a4526952483e5f00229bdc3",
+     "date": "2014-06-06",
+     "subject": "Add a form feed so each book chapter starts on a new page."
+    },
+    {
+     "commit": "723e83aa63e7b69d0e5605cd3a30b5a817bbe5eb",
+     "date": "2014-06-06",
+     "subject": "Mostly small corrections to eliminate some POD errors."
+    },
+    {
+     "commit": "845b1017da685185acbebe1ef492cdb3ae78b79b",
+     "date": "2013-03-22",
+     "subject": "New FirstSteps.pod with PDL::Graphics::Simple images"
+    },
+    {
+     "commit": "aa2d63ad046cfdb9946e0271e8d2cbbbf4b39110",
+     "date": "2013-03-22",
+     "subject": "Rearrange gray images and work for new imagery"
+    },
+    {
+     "commit": "60e4a5a09c911fed3789ac1f8a9aea57c9b64255",
+     "date": "2013-03-21",
+     "subject": "Rework FirstSteps.pod to use PDL::Graphics::Simple"
+    },
+    {
+     "commit": "b2585c1688544a656e6d965a80d5beceaf15e770",
+     "date": "2013-03-21",
+     "subject": "Change =head1 to =head2 for non-chapter title headings"
+    },
+    {
+     "commit": "0f2fbb5479ea9e414f7524119b1ae934db54cef1",
+     "date": "2013-03-21",
+     "subject": "Add Piddle.pod to the book chapters"
+    },
+    {
+     "commit": "5bc8291b52ed40b23678ac55e172c72b18705d8b",
+     "date": "2013-03-21",
+     "subject": "Move working image/files to work/ sub directories"
+    },
+    {
+     "commit": "9f10b3a6027066f84773b325b9722ca18b937c41",
+     "date": "2013-03-21",
+     "subject": "Move working files in firststeps/ to a work/ subdir therin"
+    },
+    {
+     "commit": "d937b5fcebc7ce228aab3491686faa0661be20cf",
+     "date": "2013-02-25",
+     "subject": "Put title page to ref PDL-2.005 per KGB preference"
+    },
+    {
+     "commit": "90de74e6c468f88f6c0ce28965c993004e1fad9e",
+     "date": "2013-02-24",
+     "subject": "Update cover for PDL 3.000 and March 2013"
+    },
+    {
+     "commit": "b94816eec0506be5c5dcc60139aed50ee85e028c",
+     "date": "2013-02-24",
+     "subject": "Spellcheck and fix some non-ASCII characters"
+    },
+    {
+     "commit": "99decf59646cee1b324603d43eb13b9060900eac",
+     "date": "2012-04-24",
+     "subject": "Merged in some old changes to PP.pod."
+    },
+    {
+     "commit": "8a974e584ba863db80ba0a4e9d14e7ed2317e34c",
+     "date": "2012-04-23",
+     "subject": "Updated PP chapter with threadloop gotchas and /* comments */"
+    },
+    {
+     "commit": "6c54badbb7225db43ee36bbb4e8ad31d7b7c369c",
+     "date": "2012-04-23",
+     "subject": "Fixed pod formatting errors and UTF single-quote error in PP chapter"
+    },
+    {
+     "commit": "2b2a99b796443aadf09c699b9d9177b5fab78237",
+     "date": "2012-02-06",
+     "subject": "Fixed toc generating bug in make*.pl and pod2pdf"
+    },
+    {
+     "commit": "024b2dde6f7201e8950f0465cc79f8099000384f",
+     "date": "2012-02-05",
+     "subject": "Add images to git"
+    },
+    {
+     "commit": "a554255696615af9ad6216e99b3a7d092456954a",
+     "date": "2012-01-29",
+     "subject": "Added better section/subsections to the PP chapter."
+    }
+   ],
+   "head": "6c37ab5f889ff14b97c36abb46a40eaf5ff4ad85",
+   "tag": "PDL_Book_20120205_release",
+   "tag_date": "2012-02-05",
+   "url": "https://github.com/PDLPorters/pdl-book"
+  },
+  "pdl-fftw3": {
+   "commits": [],
+   "head": "eda2ba3f8e26579b08c40c5ecbf19300382430ab",
+   "tag": "0.204",
+   "tag_date": "2026-08-17",
+   "url": "https://github.com/PDLPorters/pdl-fftw3"
+  },
+  "pdl-graphics-plplot": {
+   "commits": [
+    {
+     "commit": "c87404bd2e2966ec7fcd7571991b52044fd771b5",
+     "date": "2026-04-19",
+     "subject": "use loop more, and PDL_IF_BAD"
+    },
+    {
+     "commit": "f1b168453688f035316687514aa002fd58299b26",
+     "date": "2026-04-19",
+     "subject": "adjust GenericTypes and Pars to reduce type-spec in Pars"
+    },
+    {
+     "commit": "e598641d82b1497a899e1441b214fef270c0607e",
+     "date": "2026-04-19",
+     "subject": "add GenericTypes to all remaining pp_def"
+    }
+   ],
+   "head": "c87404bd2e2966ec7fcd7571991b52044fd771b5",
+   "tag": "0.842",
+   "tag_date": "2026-04-19",
+   "url": "https://github.com/PDLPorters/pdl-graphics-plplot"
+  },
+  "pdl-io-hdf5": {
+   "commits": [],
+   "head": "097033da1d01d1740dca4b15ea45b5f3e23af65c",
+   "tag": "0.762",
+   "tag_date": "2025-05-01",
+   "url": "https://github.com/PDLPorters/pdl-io-hdf5"
+  },
+  "pdl-linearalgebra": {
+   "commits": [
+    {
+     "commit": "432302a352080e2878fd8d5c422e38a4616312f8",
+     "date": "2026-12-02",
+     "subject": "add `dTHX` to C-Perl interfaces"
+    },
+    {
+     "commit": "a95480c24f30fe83a44214a9a90df939c0fecbaf",
+     "date": "2026-12-02",
+     "subject": "gitignore `*-pp-*.h`"
+    }
+   ],
+   "head": "432302a352080e2878fd8d5c422e38a4616312f8",
+   "tag": "0.437",
+   "tag_date": "2026-08-17",
+   "url": "https://github.com/PDLPorters/pdl-linearalgebra"
+  },
+  "perl5-PGPLOT": {
+   "commits": [],
+   "head": "471b6bbfe0192e6471910c8c549b969161cb0eb3",
+   "tag": "2.37",
+   "tag_date": "2026-11-06",
+   "url": "https://github.com/PDLPorters/perl5-PGPLOT"
+  }
+ }
+}

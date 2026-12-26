@@ -32708,6 +32708,38 @@
   {
    "file": "lib/PDL/ML/Preprocess.pm",
    "module": "PDL::ML::Preprocess",
+   "name": "t_l2norm",
+   "ref": "",
+   "repo": "PDL-ML-Preprocess",
+   "source": "code"
+  },
+  {
+   "file": "lib/PDL/ML/Preprocess.pm",
+   "module": "PDL::ML::Preprocess",
+   "name": "t_minmax",
+   "ref": "",
+   "repo": "PDL-ML-Preprocess",
+   "source": "code"
+  },
+  {
+   "file": "lib/PDL/ML/Preprocess.pm",
+   "module": "PDL::ML::Preprocess",
+   "name": "t_onehot",
+   "ref": "",
+   "repo": "PDL-ML-Preprocess",
+   "source": "code"
+  },
+  {
+   "file": "lib/PDL/ML/Preprocess.pm",
+   "module": "PDL::ML::Preprocess",
+   "name": "t_standardize",
+   "ref": "",
+   "repo": "PDL-ML-Preprocess",
+   "source": "code"
+  },
+  {
+   "file": "lib/PDL/ML/Preprocess.pm",
+   "module": "PDL::ML::Preprocess",
    "name": "train_test_split",
    "ref": "",
    "repo": "PDL-ML-Preprocess",
@@ -33337,7 +33369,7 @@
    "file": "lib/PDL/ML/Serve/Schema.pm",
    "module": "PDL::ML::Serve::Schema",
    "name": "max_depth",
-   "ref": "",
+   "ref": "Compiles and normalizes a schema hashref.",
    "repo": "PDL-ML-Serve",
    "source": "pdldoc-noref"
   },
@@ -33623,6 +33655,22 @@
    "ref": "Returns the sorted list of installed backend names (for example 'pdl', and 'opencv' when PDL::ML::Vision::OpenCV from PDL::OpenCV is installed).",
    "repo": "PDL-ML-Vision",
    "source": "pdldoc-noref"
+  },
+  {
+   "file": "lib/PDL/ML/Vision.pm",
+   "module": "PDL::ML::Vision",
+   "name": "imread",
+   "ref": "",
+   "repo": "PDL-ML-Vision",
+   "source": "code"
+  },
+  {
+   "file": "lib/PDL/ML/Vision.pm",
+   "module": "PDL::ML::Vision",
+   "name": "imwrite",
+   "ref": "",
+   "repo": "PDL-ML-Vision",
+   "source": "code"
   },
   {
    "file": "lib/PDL/ML/Vision.pm",
@@ -37475,10 +37523,10 @@
   {
    "file": "MPI.pm",
    "module": "PDL::Parallel::MPI",
-   "name": "get_status",
-   "ref": "",
+   "name": "in_mpi",
+   "ref": "Utility function for a script to detect whether it being run by /mpirun.",
    "repo": "PDL-Parallel-MPI",
-   "source": "code"
+   "source": "pod"
   },
   {
    "file": "MPI.pm",
@@ -37487,14 +37535,6 @@
    "ref": "Typically one would invoke a mpi program using mpirun, which comes with your mpi compiler.",
    "repo": "PDL-Parallel-MPI",
    "source": "pod"
-  },
-  {
-   "file": "MPI.pm",
-   "module": "PDL::Parallel::MPI",
-   "name": "print_status",
-   "ref": "",
-   "repo": "PDL-Parallel-MPI",
-   "source": "code"
   },
   {
    "file": "MPI.pm",
@@ -37524,7 +37564,15 @@
    "file": "MPI.pm",
    "module": "PDL::Parallel::MPI",
    "name": "scatter",
-   "ref": "Takes a piddle and splits its data onto all of the processors.",
+   "ref": "Takes an ndarray and splits its data onto all of the processors.",
+   "repo": "PDL-Parallel-MPI",
+   "source": "pod"
+  },
+  {
+   "file": "MPI.pm",
+   "module": "PDL::Parallel::MPI",
+   "name": "status2hash",
+   "ref": "status2hash returns a hashref which contains the status of the passed-in status list, as returned by MPI_Recv, request_wait, and all after the first retval of request_test.",
    "repo": "PDL-Parallel-MPI",
    "source": "pod"
   },
@@ -42492,7 +42540,7 @@
    "source": "code"
   }
  ],
- "generated": "2026-12-25T22:54:02Z",
+ "generated": "2026-12-26T22:57:08Z",
  "pdl_version": "2.106",
  "repositories": {
   "Alien-Arrow": {
@@ -42659,8 +42707,8 @@
    "pd_files": 0
   },
   "Alien-libonnxruntime": {
-   "commit": "1f7b785cdddd30195fd0fbf536975283c9209a5b",
-   "date": "2026-12-24",
+   "commit": "93eba663b8c51891442767f01e9541685f40528d",
+   "date": "2026-12-25",
    "functions": {
     "code": 1
    },
@@ -42900,7 +42948,7 @@
    "pd_files": 2
   },
   "PDL-IO-Arrow": {
-   "commit": "0caf6a22089e919c4cc26a9fedcc94a63bf3d0da",
+   "commit": "cfd50f723173a1257a1cb63d73c6f92cc0ad0cc5",
    "date": "2026-12-25",
    "functions": {
     "code": 9,
@@ -42935,8 +42983,8 @@
    "pd_files": 0
   },
   "PDL-IO-DuckDB": {
-   "commit": "a0881fca54d9be339551d24dcb8dd0d1b1a49814",
-   "date": "2026-12-24",
+   "commit": "bc8c2f41e7c11f91903bb71523a8607afc282f98",
+   "date": "2026-12-25",
    "functions": {
     "pdldoc": 3
    },
@@ -43063,8 +43111,8 @@
    "pd_files": 0
   },
   "PDL-ML": {
-   "commit": "d52171445f8a2d31584c61035ab38619e0d86430",
-   "date": "2026-12-24",
+   "commit": "9cbcf1d0c486d2b844b036a325edbe42bf69dd20",
+   "date": "2026-12-25",
    "functions": {
     "code": 22,
     "pdldoc-noref": 5
@@ -43081,8 +43129,8 @@
    "pd_files": 0
   },
   "PDL-ML-A2A": {
-   "commit": "a8eecdffb556f2acccbc9e72c5138ce62f3073d9",
-   "date": "2026-12-24",
+   "commit": "7bdb0253c7ed53e9350d67f593d98e1f27b824c6",
+   "date": "2026-12-25",
    "functions": {
     "code": 18
    },
@@ -43195,8 +43243,8 @@
    "pd_files": 0
   },
   "PDL-ML-Gateway": {
-   "commit": "7661362ec3f5adc479109d8ba07157117fa949de",
-   "date": "2026-12-24",
+   "commit": "61c0a147ef2c2c4d2840b323930a9f6b609dc9ba",
+   "date": "2026-12-25",
    "functions": {
     "code": 12,
     "pdldoc-noref": 10
@@ -43215,8 +43263,8 @@
    "pd_files": 0
   },
   "PDL-ML-Hub": {
-   "commit": "522ab7f2225d998e363333809b0e53a01676f805",
-   "date": "2026-12-24",
+   "commit": "929658264dd9c4dc5d2ad20f2efbfb5985e0bda7",
+   "date": "2026-12-25",
    "functions": {
     "code": 7
    },
@@ -43226,8 +43274,8 @@
    "pd_files": 0
   },
   "PDL-ML-MCP": {
-   "commit": "1a60673905d29cc21ad41b901fdf3bc081896e84",
-   "date": "2026-12-24",
+   "commit": "ffc8e82e52601e2a1063d6cdf5570516a2e8afcb",
+   "date": "2026-12-25",
    "functions": {
     "code": 16
    },
@@ -43248,8 +43296,8 @@
    "pd_files": 0
   },
   "PDL-ML-NDArray": {
-   "commit": "de7532f206d772f617d7c02ad47a8b0574ee5828",
-   "date": "2026-12-24",
+   "commit": "f51f68aa4f9dd3ae5c10d07df20624dfc51d5c45",
+   "date": "2026-12-26",
    "functions": {
     "code": 66
    },
@@ -43259,10 +43307,10 @@
    "pd_files": 0
   },
   "PDL-ML-Preprocess": {
-   "commit": "17a742aed95975c8652b4e4825f1ba08c981a38c",
-   "date": "2026-12-24",
+   "commit": "e7391066c6d7ddcc42060ed35bd81fc631bd30d7",
+   "date": "2026-12-25",
    "functions": {
-    "code": 7
+    "code": 11
    },
    "hook": "pdldoc_add",
    "issue_notify": false,
@@ -43270,8 +43318,8 @@
    "pd_files": 0
   },
   "PDL-ML-Quantize": {
-   "commit": "642071799c8baf483cc8ef8b9868ac49bdab05ac",
-   "date": "2026-12-24",
+   "commit": "04bed5cce8d3c72da5dc90988b0335375dd6eeee",
+   "date": "2026-12-25",
    "functions": {
     "code": 33
    },
@@ -43338,8 +43386,8 @@
    "pd_files": 0
   },
   "PDL-ML-Vector-FAISS": {
-   "commit": "1948b4bfd5b36ab1eed55f669d25823733a78879",
-   "date": "2026-12-24",
+   "commit": "48da4d19d10d2a978facb3c137260538993e3e38",
+   "date": "2026-12-25",
    "functions": {
     "code": 4,
     "pdldoc": 2
@@ -43350,10 +43398,10 @@
    "pd_files": 0
   },
   "PDL-ML-Vision": {
-   "commit": "70ba7cac2997fe8d9fe6063cde6365ec40837917",
-   "date": "2026-12-24",
+   "commit": "70767716d13649454361bb784d45dff5c5bab008",
+   "date": "2026-12-25",
    "functions": {
-    "code": 16,
+    "code": 18,
     "pdldoc-noref": 5
    },
    "hook": "pdldoc_add",
@@ -43435,11 +43483,10 @@
    "pd_files": 0
   },
   "PDL-Parallel-MPI": {
-   "commit": "12d7405994ceda79b191ccb6651aadca700525c5",
-   "date": "2026-12-25",
+   "commit": "514a4997d11f310ae4ac2ae7efbb77daf38dfa06",
+   "date": "2026-12-26",
    "functions": {
-    "code": 2,
-    "pod": 9
+    "pod": 11
    },
    "hook": "",
    "issue_notify": false,
@@ -43553,8 +43600,8 @@
    "pd_files": 0
   },
   "pdl": {
-   "commit": "23ae6b6803d356a4b6c5e14711282322464684ee",
-   "date": "2026-12-23",
+   "commit": "59e97874518767a01e70c9418a2c07d36e7ff6ee",
+   "date": "2026-12-26",
    "functions": {
     "code": 293,
     "pdldoc": 658,
