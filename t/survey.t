@@ -119,21 +119,30 @@ ok -s "$dir/REPORT.md", 'report written';
 
 # Commits after the latest tag, on made-up repositories
 SKIP: {
-  skip 'no git', 13 if system('git --version >/dev/null 2>&1') != 0;
+  skip 'no git', 20 if system('git --version >/dev/null 2>&1') != 0;
   local @ENV{qw(GIT_CONFIG_GLOBAL GIT_CONFIG_NOSYSTEM GIT_AUTHOR_NAME GIT_AUTHOR_EMAIL GIT_COMMITTER_NAME GIT_COMMITTER_EMAIL)} =
     ('/dev/null', 1, ('t', 't@example.com') x 2);
   my $git = sub { my $repo = shift; system('git', "--git-dir=$dir/h/$repo.git", @_) == 0 or die "git @_ failed" };
-  my $commit = sub { my ($repo, $subject, $day, $branch) = @_;
+  my $pipe = sub { my ($repo, $in, @args) = @_;    # what a git command makes of a text
+    put('in', $in);
+    chomp(my $out = qx{git --git-dir="$dir/h/$repo.git" @args < "$dir/in"});
+    $out };
+  my (%tree, $n);
+  my $commit = sub { my ($repo, $subject, $day, $branch, $file, $second) = @_;
     local @ENV{qw(GIT_AUTHOR_DATE GIT_COMMITTER_DATE)} = ("2026-01-${day}T12:00:00Z") x 2;
     my $at = "refs/heads/" . ($branch // 'main');
-    my $dot = "$dir/h/$repo.git";
-    chomp(my $tree = qx{git --git-dir="$dot" hash-object -t tree -w /dev/null});
-    chomp(my $parent = qx{git --git-dir="$dot" rev-parse -q --verify $at});
-    open my $p, '-|', 'git', "--git-dir=$dot", 'commit-tree', $tree, ($parent ? ('-p', $parent) : ()), '-m', $subject or die $!;
+    my $top = $tree{$repo} //= {};
+    if (length($file //= 'lib.pm')) {
+      my $blob = $pipe->($repo, ++$n, qw(hash-object -w --stdin));
+      $top->{ $file =~ s{/.*}{}r } = $file =~ m{/(.*)} ? '040000 tree ' . $pipe->($repo, "100644 blob $blob\t$1\n", 'mktree') : "100644 blob $blob";
+    }
+    my $tree = $pipe->($repo, join('', map "$top->{$_}\t$_\n", sort keys %$top), 'mktree');
+    chomp(my $parent = qx{git --git-dir="$dir/h/$repo.git" rev-parse -q --verify $at});
+    open my $p, '-|', 'git', "--git-dir=$dir/h/$repo.git", 'commit-tree', $tree, (map +('-p', $_), grep length, $parent, $second // ()), '-m', $subject or die $!;
     chomp(my $id = <$p>); close $p;
     $git->($repo, 'update-ref', $at, $id) };
   make_path("$dir/h");
-  for (qw(Ahead Even Untagged)) {
+  for (qw(Ahead Even Untagged Site)) {
     system('git', 'init', '-q', '--bare', "$dir/h/$_.git") == 0 or die 'git init failed';
     $git->($_, qw(symbolic-ref HEAD refs/heads/main));
     $commit->($_, 'first', '01');
@@ -147,25 +156,36 @@ SKIP: {
   $commit->('Ahead', 'elsewhere', '10', 'side');
   $git->('Ahead', qw(tag 0.9 side));
   $git->('Even', qw(tag release/1.0 main));
-  put('list3.tsv', join '', map("Org/$_\tactive\n", qw(Ahead Even Untagged Missing)), "Org/Old\tarchived\n");
+  $commit->('Even', 'CI only', '03', 'main', '.github/ci.yml');
+  $commit->('Even', 'no file', '04', 'main', '');
+  $commit->('Even', 'a merge', '05', 'main', '', 'release/1.0');
+  $commit->('Untagged', 'build file', '02', 'main', 'Makefile.PL');
+  $commit->('Untagged', 'CI only', '03', 'main', '.travis.yml');
+  put('list3.tsv', join '', map("Org/$_\tactive\n", qw(Ahead Even Untagged Site Missing)), "Org/Old\tarchived\n");
   my $said = qx{"$^X" "$FindBin::Bin/../tools/count_commits_after_tag.pl" "$dir/h" "$dir/list3.tsv" 2>&1 >"$dir/tags.json"};
   is $said, "no history: Missing\n", 'count runs, and names the repository without a history';
   open $fh, '<', "$dir/tags.json" or die $!;
   my $t = decode_json(do { local $/; <$fh> })->{repositories};
-  is_deeply [sort keys %$t], [qw(Ahead Even Missing Untagged)], 'only the active repositories';
+  is_deeply [sort keys %$t], [qw(Ahead Even Missing Site Untagged)], 'only the active repositories';
   is $t->{Ahead}{tag}, '0.2', 'latest tag of the default branch, not of another one';
   is $t->{Ahead}{tag_date}, '2026-01-02', 'its date';
-  is @{ $t->{Ahead}{commits} }, 7, 'commits after it';
+  is $t->{Ahead}{count}, 7, 'commits after it';
   is $t->{Ahead}{commits}[0]{subject}, 'a | b <c> d_e', 'newest first';
-  is_deeply $t->{Even}{commits}, [], 'none after the tag';
+  is $t->{Even}{count}, 0, 'none that count after the tag';
+  is_deeply [map $_->{skipped}, @{ $t->{Even}{commits} }], [qw(merge empty ci)], 'and why';
   ok !exists $t->{Untagged}{tag}, 'no tag';
+  is $t->{Untagged}{count}, 2, 'all commits count then, the first one too, but not the CI one';
+  ok $t->{Untagged}{distribution} && !$t->{Site}{distribution}, 'distribution or not';
   $summary = qx{"$^X" "$FindBin::Bin/../tools/write_report.pl" "$dir/out2.json" "$dir/list2.tsv" "$dir/tags.json" 2>&1 >"$dir/REPORT.md"};
-  like $summary, qr/^ +1 repositories with some\n +1 with none\n +1 without a tag\n +1 not readable$/m, 'summary: tags';
+  like $summary, qr/^ +1 repositories with some\n +1 without a tag, all commits counted\n +1 with none\n +1 not readable$/m, 'summary: tags';
   open $fh, '<', "$dir/REPORT.md" or die $!;
   my $report = do { local $/; <$fh> };
-  like $report, qr{^\| \[Ahead\]\(https://github.com/Org/Ahead\) \| 0\.2 \| 2026-01-02 \| \[7\]\(\S+/compare/0\.2\.\.\.HEAD\) \|}m, 'row of the table';
+  like $report, qr{^\| \[Ahead\]\(https://github.com/Org/Ahead\) \| 2026-01-09 \| 0\.2 \| 2026-01-02 \| \[7\]\(\S+/compare/0\.2\.\.\.HEAD\) \| 0 \|}m, 'row of the table';
+  like $report, qr{^\| \[Untagged\]\(\S+\) \| 2026-01-02 \| none \| - \| \[2\]\(https://github.com/Org/Untagged/commits/HEAD\) \| 1 \| build file<br>first \|$}m, 'row without a tag';
   like $report, qr{a \\\| b &lt;c> d\\_e<br>change 8<br>change 7<br>change 6<br>change 5<br>and 2 more \|$}m, 'subjects, escaped and cut';
-  like $report, qr/^No commits after the latest tag \(1\): Even release\/1\.0$/m, 'repositories with none';
-  like $report, qr/^No tag .*: Untagged$/m, 'repositories without a tag';
+  like $report, qr/^Nothing to count after the latest tag \(1\): Even release\/1\.0 \(3 not counted\)$/m, 'repositories with none';
+  like $report, qr/\[Ahead\].*\[Untagged\]/s, 'latest commits first';
+  like $report, qr/^## Commits after.*^## Function documentation.*^## No pdldoc hook/ms, 'commits before the documentation';
+  like $report, qr/^No tag, and no .* \(1\): Site$/m, 'repositories that hold no distribution';
 }
 done_testing;
