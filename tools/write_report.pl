@@ -19,6 +19,12 @@ my $j = decode_json(slurp($json));
 binmode STDOUT, ':encoding(UTF-8)';
 my $R = $j->{repositories};
 my @note = map { /^#\s*(.*)/ ? $1 : () } split /\n/, slurp($list);
+# Not expected to have functions in pdldoc, so left out of the lists about it.
+my %NO_DOCS = (
+  'PDL-Filter'  => 'unfinished code',
+  'PDL-Perldl2' => 'a shell',
+  'PDLx-FFI'    => 'a stub',
+);
 my @src = qw(pdldoc pdldoc-noref pod code);
 my %n; $n{ $_->{source} }++ for @{ $j->{functions} };
 sub n { my ($r, @s) = @_; my $t = 0; $t += $R->{$r}{functions}{$_} // 0 for @s; $t }
@@ -30,6 +36,8 @@ sub section { my ($title, $text, @names) = @_;
 my @all  = sort { lc $a cmp lc $b } keys %$R;
 my @dist = grep !/^Alien-/ && ($R->{$_}{modules} || $R->{$_}{pd_files}), @all;
 my @pdl  = grep $_ eq 'pdl' || /^(?:PDL|pdl)/ || $_ eq 'perl5-PGPLOT', @dist;
+my @left = grep $NO_DOCS{$_}, @pdl, grep /^PDLx-/, @all;
+@pdl = grep !$NO_DOCS{$_}, @pdl;
 
 print "# Survey of the PDLPorters repositories\n\n";
 print "Made ", substr($j->{generated}, 0, 10), " by `run_survey.sh` with PDL $j->{pdl_version}. It reads the default branch of each repository on GitHub, not the releases on CPAN.",
@@ -81,10 +89,11 @@ my %mean = (
 print "| $_ | ", $n{$_} // 0, " | $mean{$_} |\n" for @src;
 print "| total | ", scalar @{ $j->{functions} }, " | |\n\n";
 
+print 'Not in the first three lists: ', join(', ', map "$_ ($NO_DOCS{$_})", sort keys %{{ map +($_ => 1), @left }}), ".\n\n" if @left;
 section('No pdldoc hook', 'No `pdlpp_postamble` or `pdldoc_add` in the build files, so installing them adds nothing to pdldoc.', grep !$R->{$_}{hook}, @pdl);
 section('Hook present, no function listed', 'pdldoc reads `=head2` under `=head1 FUNCTIONS`, `METHODS`, `CONSTRUCTORS` or `OPERATORS`, and found none.',
   grep $R->{$_}{hook} && !n($_, qw(pdldoc pdldoc-noref)) && !$R->{$_}{pd_failed}, @pdl);
-section('Functions listed, none with a description', 'No `=for ref` line.',
+section('Functions listed, none with a description', 'None of the functions that pdldoc lists has a `=for ref`. pdldoc does not read a `=for ref` that is under any other `=head1` than those four.',
   grep n($_, 'pdldoc-noref') && !n($_, 'pdldoc'), @pdl);
 my @odd = grep $R->{$_}{odd_names}, @all;
 section('Odd names', 'PDL::Doc splits `=head2 f($x, $y)` at the comma before it removes the parentheses, so `$y)` becomes another name of `f`. These are left out of the JSON.',

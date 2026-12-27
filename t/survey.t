@@ -116,6 +116,14 @@ is $?, 0, 'report runs';
 like $summary, qr/^1 repositories surveyed, of 1 active \(left out: 1 archived, 1 other\)$/m, 'summary: repositories';
 like $summary, qr/^${\scalar keys %f} functions$/m, 'summary: functions';
 ok -s "$dir/REPORT.md", 'report written';
+{
+  my $copy = decode_json(do { open my $in, '<', "$dir/out2.json" or die $!; local $/; <$in> });
+  $copy->{repositories}{$_} = { %{ $copy->{repositories}{'PDL-Toy'} }, hook => '' } for qw(PDL-Perldl2 PDL-Bare);
+  put('out3.json', JSON::PP->new->utf8->encode($copy));
+  my $out = qx{"$^X" "$FindBin::Bin/../tools/write_report.pl" "$dir/out3.json" "$dir/list2.tsv" 2>/dev/null};
+  like $out, qr/^Not in the first three lists: PDL-Perldl2 \(a shell\)\.$/m, 'a shell is not expected to have functions';
+  like $out, qr/^## No pdldoc hook \(1\)\n\n.*\n\nPDL-Bare$/m, 'and is not in the lists';
+}
 
 # Commits after the latest tag, on made-up repositories
 SKIP: {
