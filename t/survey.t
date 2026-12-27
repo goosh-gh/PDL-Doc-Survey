@@ -188,4 +188,33 @@ SKIP: {
   like $report, qr/^## Commits after.*^## Function documentation.*^## No pdldoc hook/ms, 'commits before the documentation';
   like $report, qr/^No tag, and no .* \(1\): Site$/m, 'repositories that hold no distribution';
 }
+
+{    # list_open_issues.pl, with a curl that gives made-up answers
+  my $item = sub {
+    my ($repo, $number, $title, $updated, %more) = @_;
+    return { repository_url => "https://api.github.com/repos/Org/$repo", number => $number, title => $title,
+      html_url => "https://github.com/Org/$repo/$number", user => { login => 'someone' }, comments => 0,
+      created_at => '2026-01-01T00:00:00Z', updated_at => "${updated}T00:00:00Z", %more };
+  };
+  put('answer.issue.1', encode_json({ total_count => 3, items => [ $item->('Quiet', 1, 'a_b and `c_d` <e>', '2026-01-02'), $item->('Busy', 7, 'seven', '2026-01-03') ] }));
+  put('answer.issue.2', encode_json({ total_count => 3, items => [ $item->('Busy', 5, 'five', '2026-01-04', comments => 1) ] }));
+  put('answer.pull-request.1', encode_json({ total_count => 1, items => [ $item->('Busy', 9, 'nine', '2026-01-05', draft => JSON::PP::true, comments => 2) ] }));
+  put('bin/curl', <<"E9");
+#!$^X
+my (\$kind, \$page) = \$ARGV[-1] =~ /is:open\\+is:([a-z-]+)&.*&page=(\\d+)\$/ or die "url: \$ARGV[-1]";
+open my \$fh, '<', "$dir/answer.\$kind.\$page" or die "\$!";
+print while <\$fh>;
+E9
+  chmod 0755, "$dir/bin/curl";
+  local $ENV{PATH} = "$dir/bin:$ENV{PATH}";
+  my $list = qx{"$^X" "$FindBin::Bin/../tools/list_open_issues.pl" Org 2>&1};
+  like $list, qr/: 3 issues and 1 pull requests in 2 repositories\.$/m, 'open issues: totals, from two pages';
+  like $list, qr{^\| \[Busy\]\(\S+\) \| \[2\]\(\S+/issues\) \| \[1\]\(\S+/pulls\) \| 2026-01-05 \|\n\| \[Quiet\]}m, 'numbers, latest activity first';
+  like $list, qr{^- \[9\]\(\S+\) nine \[draft\] \(someone, opened 2026-01-01, updated 2026-01-05, 2 comments\)$}m, 'a pull request';
+  like $list, qr/\[5\].*, 1 comment\)\n- \[7\]/, 'issues, latest first';
+  like $list, qr/a\\_b and `c_d` \\<e\\>/, 'title escaped outside code';
+  put('answer.issue.1', '{"message":"API rate limit exceeded"}');
+  $list = qx{"$^X" "$FindBin::Bin/../tools/list_open_issues.pl" Org 2>&1};
+  is $list, "GitHub gave no list of open issues: API rate limit exceeded\n", 'and an error is reported';
+}
 done_testing;
