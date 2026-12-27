@@ -30270,137 +30270,190 @@
    "file": "lib/PDL/ML/DataLoader.pm",
    "module": "PDL::ML::DataLoader",
    "name": "new",
-   "ref": "",
+   "ref": "Make a mini-batch iterator over a dataset.",
    "repo": "PDL-ML-Dataset",
-   "source": "code"
+   "source": "pdldoc",
+   "usage": "my $loader = PDL::ML::DataLoader->new(\n        dataset    => $dataset,\n        batch_size => 32,\n        shuffle    => 1,\n        seed       => 42,\n        drop_last  => 1,\n    );"
   },
   {
    "file": "lib/PDL/ML/DataLoader.pm",
    "module": "PDL::ML::DataLoader",
    "name": "next_batch",
-   "ref": "",
+   "ref": "Return the next batch, or undef at the end.",
    "repo": "PDL-ML-Dataset",
-   "source": "code"
+   "source": "pdldoc",
+   "usage": "while (my $batch = $loader->next_batch) { ... }"
   },
   {
    "file": "lib/PDL/ML/DataLoader.pm",
    "module": "PDL::ML::DataLoader",
    "name": "reset",
-   "ref": "",
+   "ref": "Go back to the start of the dataset.",
    "repo": "PDL-ML-Dataset",
-   "source": "code"
+   "source": "pdldoc",
+   "usage": "$loader->reset;"
+  },
+  {
+   "file": "lib/PDL/ML/Dataset.pm",
+   "module": "PDL::ML::Dataset",
+   "name": "class_weights",
+   "ref": "Compute balanced inverse-frequency class weights for imbalanced labels.",
+   "repo": "PDL-ML-Dataset",
+   "source": "pdldoc",
+   "usage": "my $weights = class_weights($y);"
   },
   {
    "file": "lib/PDL/ML/Dataset.pm",
    "module": "PDL::ML::Dataset",
    "name": "filter",
-   "ref": "",
+   "ref": "Keep only the items for which a coderef returns true.",
    "repo": "PDL-ML-Dataset",
-   "source": "code"
+   "source": "pdldoc",
+   "usage": "my $not_empty = $ds->filter(sub { length $_[0]->{text} });"
   },
   {
    "file": "lib/PDL/ML/Dataset.pm",
    "module": "PDL::ML::Dataset",
    "name": "from_array",
-   "ref": "",
+   "ref": "Make a dataset from an arrayref of items.",
    "repo": "PDL-ML-Dataset",
-   "source": "code"
+   "source": "pdldoc",
+   "usage": "my $ds = PDL::ML::Dataset->from_array([ { x => 1 }, { x => 2 } ]);"
   },
   {
    "file": "lib/PDL/ML/Dataset.pm",
    "module": "PDL::ML::Dataset",
    "name": "from_dataframe",
-   "ref": "",
+   "ref": "Make a dataset from the rows of a PDL::ML::DataFrame.",
    "repo": "PDL-ML-Dataset",
-   "source": "code"
+   "source": "pdldoc",
+   "usage": "my $ds = PDL::ML::Dataset->from_dataframe($df);"
   },
   {
    "file": "lib/PDL/ML/Dataset.pm",
    "module": "PDL::ML::Dataset",
    "name": "from_format",
-   "ref": "",
+   "ref": "Make a dataset with the loader registered for a format.",
    "repo": "PDL-ML-Dataset",
-   "source": "code"
+   "source": "pdldoc",
+   "usage": "my $ds = PDL::ML::Dataset->from_format('jsonl', $file);"
   },
   {
    "file": "lib/PDL/ML/Dataset.pm",
    "module": "PDL::ML::Dataset",
    "name": "from_jsonl",
-   "ref": "",
+   "ref": "Make a dataset from files with one JSON value per line.",
    "repo": "PDL-ML-Dataset",
-   "source": "code"
+   "source": "pdldoc",
+   "usage": "my $ds = PDL::ML::Dataset->from_jsonl($file);\n    my $ds = PDL::ML::Dataset->from_jsonl([ 'shard0.jsonl', 'shard1.jsonl' ]);"
   },
   {
    "file": "lib/PDL/ML/Dataset.pm",
    "module": "PDL::ML::Dataset",
    "name": "from_parquet",
-   "ref": "",
+   "ref": "Make a dataset from the rows of Parquet files.",
    "repo": "PDL-ML-Dataset",
-   "source": "code"
+   "source": "pdldoc",
+   "usage": "my $ds = PDL::ML::Dataset->from_parquet(\\@files, columns => [ 'text' ], batch_size => 4096);"
   },
   {
    "file": "lib/PDL/ML/Dataset.pm",
    "module": "PDL::ML::Dataset",
    "name": "from_rows",
-   "ref": "",
+   "ref": "Make a dataset from an arrayref of items, like from_array.",
    "repo": "PDL-ML-Dataset",
-   "source": "code"
+   "source": "pdldoc",
+   "usage": "my $ds = PDL::ML::Dataset->from_rows(\\@rows);"
+  },
+  {
+   "file": "lib/PDL/ML/Dataset.pm",
+   "module": "PDL::ML::Dataset",
+   "name": "group_split",
+   "ref": "Generate group-aware K-fold splits keeping all samples of each group together.",
+   "repo": "PDL-ML-Dataset",
+   "source": "pdldoc",
+   "usage": "my $folds = group_split($X, $y, $groups, n_splits => 5, seed => 42);"
   },
   {
    "file": "lib/PDL/ML/Dataset.pm",
    "module": "PDL::ML::Dataset",
    "name": "iter",
-   "ref": "",
+   "ref": "Return an iterator over the items.",
    "repo": "PDL-ML-Dataset",
-   "source": "code"
+   "source": "pdldoc",
+   "usage": "my $next = $ds->iter;\n    while (defined(my $item = $next->())) { ... }"
   },
   {
    "file": "lib/PDL/ML/Dataset.pm",
    "module": "PDL::ML::Dataset",
    "name": "map",
-   "ref": "",
+   "ref": "Change every item with a coderef.",
    "repo": "PDL-ML-Dataset",
-   "source": "code"
+   "source": "pdldoc",
+   "usage": "my $lengths = $ds->map(sub { length $_[0]->{text} });"
   },
   {
    "file": "lib/PDL/ML/Dataset.pm",
    "module": "PDL::ML::Dataset",
    "name": "register_loader",
-   "ref": "",
+   "ref": "Add a format for from_format.",
    "repo": "PDL-ML-Dataset",
-   "source": "code"
+   "source": "pdldoc",
+   "usage": "PDL::ML::Dataset->register_loader(csv => sub { my ($class, @args) = @_; ... });"
   },
   {
    "file": "lib/PDL/ML/Dataset.pm",
    "module": "PDL::ML::Dataset",
    "name": "shuffle",
-   "ref": "",
+   "ref": "Put the items in random order, using limited memory.",
    "repo": "PDL-ML-Dataset",
-   "source": "code"
+   "source": "pdldoc",
+   "usage": "my $shuffled = $ds->shuffle(buffer_size => 1024, seed => 42);"
   },
   {
    "file": "lib/PDL/ML/Dataset.pm",
    "module": "PDL::ML::Dataset",
    "name": "skip",
-   "ref": "",
+   "ref": "Leave out the first items.",
    "repo": "PDL-ML-Dataset",
-   "source": "code"
+   "source": "pdldoc",
+   "usage": "my $rest = $ds->skip(100);"
+  },
+  {
+   "file": "lib/PDL/ML/Dataset.pm",
+   "module": "PDL::ML::Dataset",
+   "name": "stratified_split",
+   "ref": "Split sample indices into stratified train/test or train/val/test subsets.",
+   "repo": "PDL-ML-Dataset",
+   "source": "pdldoc",
+   "usage": "my ($train, $test)       = stratified_split($X, $y, test_size => 0.2, seed => 42);\n    my ($train, $val, $test) = stratified_split($X, $y, test_size => 0.2, val_size => 0.1, seed => 42);"
   },
   {
    "file": "lib/PDL/ML/Dataset.pm",
    "module": "PDL::ML::Dataset",
    "name": "take",
-   "ref": "",
+   "ref": "Keep only the first items.",
    "repo": "PDL-ML-Dataset",
-   "source": "code"
+   "source": "pdldoc",
+   "usage": "my $first = $ds->take(100);"
+  },
+  {
+   "file": "lib/PDL/ML/Dataset.pm",
+   "module": "PDL::ML::Dataset",
+   "name": "time_series_split",
+   "ref": "Generate chronological expanding- or rolling-window cross-validation folds.",
+   "repo": "PDL-ML-Dataset",
+   "source": "pdldoc",
+   "usage": "my $folds = time_series_split($X, $y, n_splits => 5, gap => 0, max_train_size => undef);"
   },
   {
    "file": "lib/PDL/ML/Dataset.pm",
    "module": "PDL::ML::Dataset",
    "name": "to_array",
-   "ref": "",
+   "ref": "Read all the items into an arrayref.",
    "repo": "PDL-ML-Dataset",
-   "source": "code"
+   "source": "pdldoc",
+   "usage": "my $items = $ds->to_array;"
   },
   {
    "file": "lib/PDL/ML/Engine/LibTorch.pm",
@@ -31169,9 +31222,10 @@
    "file": "lib/PDL/ML/Engine/ONNX.pm",
    "module": "PDL::ML::Engine::ONNX",
    "name": "available_devices",
-   "ref": "",
+   "ref": "List the devices that ONNX Runtime was built for.",
    "repo": "PDL-ML-Engine-ONNX",
-   "source": "code"
+   "source": "pdldoc",
+   "usage": "my @devices = PDL::ML::Engine::ONNX->available_devices;"
   },
   {
    "file": "lib/PDL/ML/Engine/ONNX.pm",
@@ -31186,41 +31240,64 @@
    "file": "lib/PDL/ML/Engine/ONNX.pm",
    "module": "PDL::ML::Engine::ONNX",
    "name": "backend_version",
-   "ref": "",
+   "ref": "Return the version of ONNX Runtime, as \"onnx_version\" does.",
    "repo": "PDL-ML-Engine-ONNX",
-   "source": "code"
+   "source": "pdldoc",
+   "usage": "my $version = PDL::ML::Engine::ONNX->backend_version;"
   },
   {
    "file": "lib/PDL/ML/Engine/ONNX.pm",
    "module": "PDL::ML::Engine::ONNX",
    "name": "device",
-   "ref": "",
+   "ref": "Return the name of the device that was chosen when the model was loaded.",
    "repo": "PDL-ML-Engine-ONNX",
-   "source": "code"
+   "source": "pdldoc",
+   "usage": "my $device = $eng->device;"
+  },
+  {
+   "file": "lib/PDL/ML/Engine/ONNX.pm",
+   "module": "PDL::ML::Engine::ONNX",
+   "name": "device_used",
+   "ref": "Return the execution device actually used by the session, or \"undef\" if unknown.",
+   "repo": "PDL-ML-Engine-ONNX",
+   "source": "pdldoc",
+   "usage": "my $used = $eng->device_used;\n    my $used = $sess->device_used;"
   },
   {
    "file": "lib/PDL/ML/Engine/ONNX.pm",
    "module": "PDL::ML::Engine::ONNX",
    "name": "engine_name",
-   "ref": "",
+   "ref": "Return the name of this engine, \"onnx\".",
    "repo": "PDL-ML-Engine-ONNX",
-   "source": "code"
+   "source": "pdldoc",
+   "usage": "my $name = PDL::ML::Engine::ONNX->engine_name;"
+  },
+  {
+   "file": "lib/PDL/ML/Engine/ONNX.pm",
+   "module": "PDL::ML::Engine::ONNX",
+   "name": "input_names",
+   "ref": "List the names of the inputs of a session.",
+   "repo": "PDL-ML-Engine-ONNX",
+   "source": "pdldoc",
+   "usage": "my @names = $sess->input_names;"
   },
   {
    "file": "lib/PDL/ML/Engine/ONNX.pm",
    "module": "PDL::ML::Engine::ONNX",
    "name": "inputs",
-   "ref": "",
+   "ref": "Describe the inputs of the model.",
    "repo": "PDL-ML-Engine-ONNX",
-   "source": "code"
+   "source": "pdldoc",
+   "usage": "for my $input (@{ $eng->inputs }) {\n        print \"$input->{name}: $input->{type} (@{ $input->{dims} })\\n\";\n    }"
   },
   {
    "file": "lib/PDL/ML/Engine/ONNX.pm",
    "module": "PDL::ML::Engine::ONNX",
    "name": "integer_type",
-   "ref": "",
+   "ref": "Return the PDL type that this engine prefers for integers, \"longlong\".",
    "repo": "PDL-ML-Engine-ONNX",
-   "source": "code"
+   "source": "pdldoc",
+   "usage": "my $type = PDL::ML::Engine::ONNX->integer_type;"
   },
   {
    "file": "lib/PDL/ML/Engine/ONNX.pm",
@@ -31229,7 +31306,7 @@
    "ref": "Load an \".onnx\" model file into a \"PDL::ML::Engine::ONNX\" runner object.",
    "repo": "PDL-ML-Engine-ONNX",
    "source": "pdldoc",
-   "usage": "my $eng = PDL::ML::Engine::ONNX->load(\n        $path,\n        device  => 'auto', # 'auto', 'cpu', 'cuda', 'coreml'\n        threads => 0,\n        coreml  => {\n            model_format  => 'MLProgram', # or 'NeuralNetwork'\n            compute_units => 'ALL',       # or 'CPUAndGPU', 'CPUAndNeuralEngine', 'CPUOnly'\n        },\n    );"
+   "usage": "my $eng = PDL::ML::Engine::ONNX->load(\n        $path,\n        device  => 'auto', # 'auto', 'cpu', 'cuda', 'coreml', 'metal', 'mps'\n        threads => 0,\n        coreml  => {\n            model_format  => 'MLProgram', # or 'NeuralNetwork'\n            compute_units => 'ALL',       # or 'CPUAndGPU', 'CPUAndNeuralEngine', 'CPUOnly'\n        },\n    );"
   },
   {
    "file": "lib/PDL/ML/Engine/ONNX.pm",
@@ -31252,34 +31329,47 @@
   {
    "file": "lib/PDL/ML/Engine/ONNX.pm",
    "module": "PDL::ML::Engine::ONNX",
-   "name": "outputs",
-   "ref": "",
+   "name": "output_names",
+   "ref": "List the names of the outputs of a session.",
    "repo": "PDL-ML-Engine-ONNX",
-   "source": "code"
+   "source": "pdldoc",
+   "usage": "my @names = $sess->output_names;"
+  },
+  {
+   "file": "lib/PDL/ML/Engine/ONNX.pm",
+   "module": "PDL::ML::Engine::ONNX",
+   "name": "outputs",
+   "ref": "Describe the outputs of the model.",
+   "repo": "PDL-ML-Engine-ONNX",
+   "source": "pdldoc",
+   "usage": "my $outputs = $eng->outputs;"
   },
   {
    "file": "lib/PDL/ML/Engine/ONNX.pm",
    "module": "PDL::ML::Engine::ONNX",
    "name": "predict",
-   "ref": "",
+   "ref": "Run a model that has a single input.",
    "repo": "PDL-ML-Engine-ONNX",
-   "source": "code"
+   "source": "pdldoc",
+   "usage": "my $output  = $eng->predict($input);\n    my @outputs = $eng->predict($input);\n    $eng->predict($input, $buffer);"
   },
   {
    "file": "lib/PDL/ML/Engine/ONNX.pm",
    "module": "PDL::ML::Engine::ONNX",
    "name": "run",
-   "ref": "",
+   "ref": "Run the model on named inputs.",
    "repo": "PDL-ML-Engine-ONNX",
-   "source": "code"
+   "source": "pdldoc",
+   "usage": "my $outputs = $eng->run({ $name => $input, ... });"
   },
   {
    "file": "lib/PDL/ML/Engine/ONNX.pm",
    "module": "PDL::ML::Engine::ONNX",
    "name": "run_dlpack",
-   "ref": "",
+   "ref": "Run the model on DLPack capsules.",
    "repo": "PDL-ML-Engine-ONNX",
-   "source": "code"
+   "source": "pdldoc",
+   "usage": "my $capsules = $eng->run_dlpack({ $name => $capsule, ... });"
   },
   {
    "file": "lib/PDL/ML/Engine/TensorRT.pm",
@@ -31695,183 +31785,361 @@
    "file": "lib/PDL/ML/Gateway.pm",
    "module": "PDL::ML::Gateway",
    "name": "add_node",
-   "ref": "",
+   "ref": "Add an inference server.",
    "repo": "PDL-ML-Gateway",
-   "source": "code"
+   "source": "pdldoc",
+   "usage": "my $node = $gw->add_node(name => 'big', url => 'http://big:8000',\n      models => ['coder'], ctx_tokens => 131072);"
+  },
+  {
+   "file": "lib/PDL/ML/Gateway.pm",
+   "module": "PDL::ML::Gateway",
+   "name": "add_virtual_model",
+   "ref": "Define a model name that the gateway maps to a real model for each request.",
+   "repo": "PDL-ML-Gateway",
+   "source": "pdldoc",
+   "usage": "$gw->add_virtual_model(name => 'auto', default => 'agent',\n      routes => { code => 'coder', light => 'fast' });"
+  },
+  {
+   "file": "lib/PDL/ML/Gateway.pm",
+   "module": "PDL::ML::Gateway",
+   "name": "authenticate",
+   "ref": "Check a client's API key.",
+   "repo": "PDL-ML-Gateway",
+   "source": "pdldoc",
+   "usage": "my ($ok, $key) = $gw->authenticate($authorization, $x_goog_api_key);"
   },
   {
    "file": "lib/PDL/ML/Gateway.pm",
    "module": "PDL::ML::Gateway",
    "name": "build_mojo_app",
-   "ref": "",
+   "ref": "Build the Mojolicious application that serves the proxy.",
    "repo": "PDL-ML-Gateway",
-   "source": "code"
+   "source": "pdldoc",
+   "usage": "my $app = $gw->build_mojo_app(health_interval => 15);"
+  },
+  {
+   "file": "lib/PDL/ML/Gateway.pm",
+   "module": "PDL::ML::Gateway",
+   "name": "check_budget",
+   "ref": "Test whether a model may be used under the daily budget.",
+   "repo": "PDL-ML-Gateway",
+   "source": "pdldoc",
+   "usage": "my $ok = $gw->check_budget($model, $now);"
+  },
+  {
+   "file": "lib/PDL/ML/Gateway.pm",
+   "module": "PDL::ML::Gateway",
+   "name": "check_rate_limit",
+   "ref": "Count a request against a client's rate limit.",
+   "repo": "PDL-ML-Gateway",
+   "source": "pdldoc",
+   "usage": "my $ok = $gw->check_rate_limit($key, $now);"
+  },
+  {
+   "file": "lib/PDL/ML/Gateway.pm",
+   "module": "PDL::ML::Gateway",
+   "name": "estimate_cost_usd",
+   "ref": "Estimate the cost of a request in US dollars.",
+   "repo": "PDL-ML-Gateway",
+   "source": "pdldoc",
+   "usage": "my $usd = $gw->estimate_cost_usd($usage, $node, $prompt_chars);"
+  },
+  {
+   "file": "lib/PDL/ML/Gateway.pm",
+   "module": "PDL::ML::Gateway",
+   "name": "estimate_prompt_chars",
+   "ref": "Count the characters of message text in a request.",
+   "repo": "PDL-ML-Gateway",
+   "source": "pdldoc",
+   "usage": "my $chars = $gw->estimate_prompt_chars($body);"
+  },
+  {
+   "file": "lib/PDL/ML/Gateway.pm",
+   "module": "PDL::ML::Gateway",
+   "name": "estimate_request_tokens",
+   "ref": "Estimate the prompt tokens of a request, including its tool definitions.",
+   "repo": "PDL-ML-Gateway",
+   "source": "pdldoc",
+   "usage": "my $tokens = $gw->estimate_request_tokens($body, $chars_per_token);"
   },
   {
    "file": "lib/PDL/ML/Gateway.pm",
    "module": "PDL::ML::Gateway",
    "name": "list_models",
-   "ref": "",
+   "ref": "List the available models in the format of the OpenAI \"/v1/models\" endpoint.",
    "repo": "PDL-ML-Gateway",
-   "source": "code"
+   "source": "pdldoc",
+   "usage": "my $list = $gw->list_models;\n    print \"$_->{id}\\n\" for @{ $list->{data} };"
   },
   {
    "file": "lib/PDL/ML/Gateway.pm",
    "module": "PDL::ML::Gateway",
    "name": "new",
-   "ref": "",
+   "ref": "Create a gateway.",
    "repo": "PDL-ML-Gateway",
-   "source": "code"
+   "source": "pdldoc",
+   "usage": "my $gw = PDL::ML::Gateway->new(api_keys => ['secret'], %options);"
   },
   {
    "file": "lib/PDL/ML/Gateway.pm",
    "module": "PDL::ML::Gateway",
    "name": "nodes",
-   "ref": "",
+   "ref": "List all nodes, healthy or not.",
    "repo": "PDL-ML-Gateway",
-   "source": "code"
+   "source": "pdldoc",
+   "usage": "my @nodes = $gw->nodes;\n    my $count = $gw->nodes;"
+  },
+  {
+   "file": "lib/PDL/ML/Gateway.pm",
+   "module": "PDL::ML::Gateway",
+   "name": "probe_health_all",
+   "ref": "Start a health check of every node.",
+   "repo": "PDL-ML-Gateway",
+   "source": "pdldoc",
+   "usage": "$gw->probe_health_all($ua);"
+  },
+  {
+   "file": "lib/PDL/ML/Gateway.pm",
+   "module": "PDL::ML::Gateway",
+   "name": "prometheus_metrics",
+   "ref": "Report node counts, spend, and request counts in Prometheus text format.",
+   "repo": "PDL-ML-Gateway",
+   "source": "pdldoc",
+   "usage": "print $gw->prometheus_metrics;"
+  },
+  {
+   "file": "lib/PDL/ML/Gateway.pm",
+   "module": "PDL::ML::Gateway",
+   "name": "record_spend",
+   "ref": "Add to the day's spend.",
+   "repo": "PDL-ML-Gateway",
+   "source": "pdldoc",
+   "usage": "my $total = $gw->record_spend($usd, $now);"
+  },
+  {
+   "file": "lib/PDL/ML/Gateway.pm",
+   "module": "PDL::ML::Gateway",
+   "name": "resolve_route",
+   "ref": "Choose the node for a request, escalating if needed.",
+   "repo": "PDL-ML-Gateway",
+   "source": "pdldoc",
+   "usage": "my ($node, $escalated, $reason) = $gw->resolve_route(\n      model => $model, body => $body);"
+  },
+  {
+   "file": "lib/PDL/ML/Gateway.pm",
+   "module": "PDL::ML::Gateway",
+   "name": "resolve_virtual_model",
+   "ref": "Pick the real model for a request to a virtual one.",
+   "repo": "PDL-ML-Gateway",
+   "source": "pdldoc",
+   "usage": "my ($model, $reason, $min_ctx) = $gw->resolve_virtual_model(\n      model => 'auto', body => $body, token => $client_key,\n      sticky_key => $session_id);"
+  },
+  {
+   "file": "lib/PDL/ML/Gateway.pm",
+   "module": "PDL::ML::Gateway",
+   "name": "resolve_virtual_model_ex",
+   "ref": "Pick the real model and optional shadow target for a request to a virtual model.",
+   "repo": "PDL-ML-Gateway",
+   "source": "pdldoc",
+   "usage": "my $res = $gw->resolve_virtual_model_ex(\n      model => 'auto', body => $body, token => $client_key,\n      sticky_key => $session_id);"
   },
   {
    "file": "lib/PDL/ML/Gateway.pm",
    "module": "PDL::ML::Gateway",
    "name": "select_node",
-   "ref": "",
+   "ref": "Find the best healthy node for a request.",
    "repo": "PDL-ML-Gateway",
-   "source": "code"
+   "source": "pdldoc",
+   "usage": "my $node = $gw->select_node(model => 'coder');"
   },
   {
    "file": "lib/PDL/ML/Gateway.pm",
    "module": "PDL::ML::Gateway",
    "name": "select_nodes",
-   "ref": "",
+   "ref": "Find the healthy nodes that can serve a request, best first.",
    "repo": "PDL-ML-Gateway",
-   "source": "code"
+   "source": "pdldoc",
+   "usage": "my @nodes = $gw->select_nodes(model => 'coder', min_ctx => 8000);"
+  },
+  {
+   "file": "lib/PDL/ML/Gateway.pm",
+   "module": "PDL::ML::Gateway",
+   "name": "trim_messages_for_retry",
+   "ref": "Copy a chat request with the older messages removed.",
+   "repo": "PDL-ML-Gateway",
+   "source": "pdldoc",
+   "usage": "my $shorter = $gw->trim_messages_for_retry($request, $keep);"
   },
   {
    "file": "lib/PDL/ML/Gateway/Cascade.pm",
    "module": "PDL::ML::Gateway::Cascade",
    "name": "execute",
-   "ref": "",
+   "ref": "Pass a request to each tier in order and return the first result.",
    "repo": "PDL-ML-Gateway",
-   "source": "code"
+   "source": "pdldoc",
+   "usage": "my ($result, $name) = $cascade->execute($request);"
   },
   {
    "file": "lib/PDL/ML/Gateway/Cascade.pm",
    "module": "PDL::ML::Gateway::Cascade",
    "name": "new",
-   "ref": "",
+   "ref": "Create a cascade from a list of tiers.",
    "repo": "PDL-ML-Gateway",
-   "source": "code"
+   "source": "pdldoc",
+   "usage": "my $cascade = PDL::ML::Gateway::Cascade->new(tiers => [\n      { name => 'local', call => sub { my ($request) = @_; ... } },\n      { name => 'cloud', call => sub { my ($request) = @_; ... } },\n    ]);"
   },
   {
    "file": "lib/PDL/ML/Gateway/Client.pm",
    "module": "PDL::ML::Gateway::Client",
    "name": "chat",
-   "ref": "Sends a chat request.",
+   "ref": "Send a chat request and return the reply.",
    "repo": "PDL-ML-Gateway",
-   "signature": "%args",
-   "source": "pdldoc-noref"
+   "source": "pdldoc",
+   "usage": "my $reply = $client->chat(model => $model, prompt => 'Hello');\n    my $reply = $client->chat(model => $model, messages => \\@messages,\n      temperature => 0, max_tokens => 200, structured => 1);\n    print $reply->{content};"
   },
   {
    "file": "lib/PDL/ML/Gateway/Client.pm",
    "module": "PDL::ML::Gateway::Client",
    "name": "embed",
-   "ref": "Sends an embedding request, returning a PDL float ndarray by default.",
+   "ref": "Compute embedding vectors for text.",
    "repo": "PDL-ML-Gateway",
-   "signature": "%args",
-   "source": "pdldoc-noref"
+   "source": "pdldoc",
+   "usage": "my $vector  = $client->embed(model => $model, input => 'some text');\n    my $vectors = $client->embed(model => $model, input => \\@texts);"
   },
   {
    "file": "lib/PDL/ML/Gateway/Client.pm",
    "module": "PDL::ML::Gateway::Client",
    "name": "extract_json",
-   "ref": "Strips markdown code fences (including ```json and unlabeled fences) or surrounding prose and decodes the JSON payload safely from Perl character strings.",
+   "ref": "Decode the JSON in a model's reply.",
    "repo": "PDL-ML-Gateway",
-   "signature": "$text",
-   "source": "pdldoc-noref"
+   "source": "pdldoc",
+   "usage": "my $data = $client->extract_json($text);"
   },
   {
    "file": "lib/PDL/ML/Gateway/Client.pm",
    "module": "PDL::ML::Gateway::Client",
    "name": "is_retryable",
-   "ref": "Overridable predicate returning true when an HTTP response status is listed in C<retry_config->{retry_on}>.",
+   "ref": "Test whether a failed request should be sent again.",
    "repo": "PDL-ML-Gateway",
-   "signature": "$res_or_err",
-   "source": "pdldoc-noref"
+   "source": "pdldoc",
+   "usage": "my $retry = $client->is_retryable($res);"
   },
   {
    "file": "lib/PDL/ML/Gateway/Client.pm",
    "module": "PDL::ML::Gateway::Client",
    "name": "new",
-   "ref": "Constructs a client.",
+   "ref": "Create a client for a gateway or for one server.",
    "repo": "PDL-ML-Gateway",
-   "signature": "%args",
-   "source": "pdldoc-noref"
+   "source": "pdldoc",
+   "usage": "my $client = PDL::ML::Gateway::Client->new(gateway => $gw);\n    my $client = PDL::ML::Gateway::Client->new(\n      url => 'http://127.0.0.1:11434', provider => 'ollama');"
   },
   {
    "file": "lib/PDL/ML/Gateway/Client.pm",
    "module": "PDL::ML::Gateway::Client",
    "name": "prompt_cache_key",
-   "ref": "Returns a deterministic SHA-256 hex digest over canonical JSON of the response-shaping request fields (excluding credentials and callbacks).",
+   "ref": "Compute the cache key for a request.",
    "repo": "PDL-ML-Gateway",
-   "source": "pdldoc-noref"
+   "source": "pdldoc",
+   "usage": "my $key = $client->prompt_cache_key($model, $prompt, \\%options);"
   },
   {
    "file": "lib/PDL/ML/Gateway/Client.pm",
    "module": "PDL::ML::Gateway::Client",
    "name": "read_cache",
-   "ref": "Overridable cache hooks.",
+   "ref": "Fetch a reply from the cache.",
    "repo": "PDL-ML-Gateway",
-   "source": "pdldoc-noref"
+   "source": "pdldoc",
+   "usage": "my $reply = $client->read_cache($key);"
   },
   {
    "file": "lib/PDL/ML/Gateway/Client.pm",
    "module": "PDL::ML::Gateway::Client",
    "name": "retry_config",
-   "ref": "Returns the retry configuration hashref.",
+   "ref": "Return the retry settings, with defaults filled in.",
    "repo": "PDL-ML-Gateway",
-   "source": "pdldoc-noref"
+   "source": "pdldoc",
+   "usage": "my $config = $client->retry_config;"
   },
   {
    "file": "lib/PDL/ML/Gateway/Client.pm",
    "module": "PDL::ML::Gateway::Client",
    "name": "send_request",
-   "ref": "Overridable transport entry point returning a hashref { status, headers, content, success }.",
+   "ref": "Send one HTTP request.",
    "repo": "PDL-ML-Gateway",
-   "source": "pdldoc-noref"
+   "source": "pdldoc",
+   "usage": "my $res = $client->send_request($method, $url, $headers, $body);"
   },
   {
    "file": "lib/PDL/ML/Gateway/Client.pm",
    "module": "PDL::ML::Gateway::Client",
    "name": "validate_response",
-   "ref": "Overridable response validator.",
+   "ref": "Check data with the \"schema_validator\".",
    "repo": "PDL-ML-Gateway",
-   "signature": "$data",
-   "source": "pdldoc-noref"
+   "source": "pdldoc",
+   "usage": "$client->validate_response($data);"
   },
   {
    "file": "lib/PDL/ML/Gateway/Client.pm",
    "module": "PDL::ML::Gateway::Client",
    "name": "write_cache",
-   "ref": "",
+   "ref": "Store a reply in the cache.",
    "repo": "PDL-ML-Gateway",
-   "source": "code"
+   "source": "pdldoc",
+   "usage": "$client->write_cache($key, $reply);"
+  },
+  {
+   "file": "lib/PDL/ML/Gateway/GeminiAdapter.pm",
+   "module": "PDL::ML::Gateway::GeminiAdapter",
+   "name": "gemini_to_openai_request",
+   "ref": "Convert a Gemini \"generateContent\" request to an OpenAI chat request.",
+   "repo": "PDL-ML-Gateway",
+   "source": "pdldoc",
+   "usage": "my $request = $adapter->gemini_to_openai_request($gemini, $model, $stream);"
+  },
+  {
+   "file": "lib/PDL/ML/Gateway/GeminiAdapter.pm",
+   "module": "PDL::ML::Gateway::GeminiAdapter",
+   "name": "new",
+   "ref": "Create an adapter.",
+   "repo": "PDL-ML-Gateway",
+   "source": "pdldoc",
+   "usage": "my $adapter = PDL::ML::Gateway::GeminiAdapter->new;"
+  },
+  {
+   "file": "lib/PDL/ML/Gateway/GeminiAdapter.pm",
+   "module": "PDL::ML::Gateway::GeminiAdapter",
+   "name": "openai_chunk_to_gemini_chunk",
+   "ref": "Convert one chunk of a streamed OpenAI chat reply to a Gemini chunk.",
+   "repo": "PDL-ML-Gateway",
+   "source": "pdldoc",
+   "usage": "my $gemini = $adapter->openai_chunk_to_gemini_chunk($chunk);"
+  },
+  {
+   "file": "lib/PDL/ML/Gateway/GeminiAdapter.pm",
+   "module": "PDL::ML::Gateway::GeminiAdapter",
+   "name": "openai_to_gemini_response",
+   "ref": "Convert an OpenAI chat or text completion to a Gemini response.",
+   "repo": "PDL-ML-Gateway",
+   "source": "pdldoc",
+   "usage": "my $gemini = $adapter->openai_to_gemini_response($openai);"
   },
   {
    "file": "lib/PDL/ML/Gateway/Router/Heuristic.pm",
    "module": "PDL::ML::Gateway::Router::Heuristic",
    "name": "new",
-   "ref": "",
+   "ref": "Create a router.",
    "repo": "PDL-ML-Gateway",
-   "source": "code"
+   "source": "pdldoc",
+   "usage": "my $router = PDL::ML::Gateway::Router::Heuristic->new(\n      default_route => 'general',\n      rules         => [ { route => 'sql', pattern => qr/\\bselect\\b/i } ],\n    );"
   },
   {
    "file": "lib/PDL/ML/Gateway/Router/Heuristic.pm",
    "module": "PDL::ML::Gateway::Router::Heuristic",
    "name": "route",
-   "ref": "",
+   "ref": "Return the route for a prompt, and the reason for it.",
    "repo": "PDL-ML-Gateway",
-   "source": "code"
+   "source": "pdldoc",
+   "usage": "my ($route, $reason) = $router->route($prompt);"
   },
   {
    "file": "lib/PDL/ML/Hub.pm",
@@ -42540,7 +42808,7 @@
    "source": "code"
   }
  ],
- "generated": "2026-12-26T22:57:08Z",
+ "generated": "2026-12-27T00:41:46Z",
  "pdl_version": "2.106",
  "repositories": {
   "Alien-Arrow": {
@@ -43067,8 +43335,8 @@
    "pd_files": 1
   },
   "PDL-IO-ONNX": {
-   "commit": "e1b7596f68783e3432da4b553119d57a8b7adcf6",
-   "date": "2026-12-24",
+   "commit": "2508f3a9296f71436bfaf4770a293e2951d05f4b",
+   "date": "2026-12-26",
    "functions": {
     "code": 2
    },
@@ -43151,13 +43419,13 @@
    "pd_files": 0
   },
   "PDL-ML-Dataset": {
-   "commit": "190da02ac71119fa390b4a57269c398702b43b5a",
-   "date": "2026-12-24",
+   "commit": "0c28dcd6ef3e96e78af6bfe917891c01089d070d",
+   "date": "2026-12-26",
    "functions": {
-    "code": 17
+    "pdldoc": 21
    },
    "hook": "pdldoc_add",
-   "issue_notify": false,
+   "issue_notify": true,
    "modules": 2,
    "pd_files": 0
   },
@@ -43196,14 +43464,13 @@
    "pd_files": 0
   },
   "PDL-ML-Engine-ONNX": {
-   "commit": "13f99bed69f62bed4b2fc650b1bf8bfc868714f2",
-   "date": "2026-12-24",
+   "commit": "7d4d74c2e90635884a987bcc51d00b686dfb5d64",
+   "date": "2026-12-26",
    "functions": {
-    "code": 10,
-    "pdldoc": 4
+    "pdldoc": 17
    },
-   "hook": "",
-   "issue_notify": false,
+   "hook": "pdldoc_add",
+   "issue_notify": true,
    "modules": 1,
    "pd_files": 0
   },
@@ -43243,23 +43510,14 @@
    "pd_files": 0
   },
   "PDL-ML-Gateway": {
-   "commit": "61c0a147ef2c2c4d2840b323930a9f6b609dc9ba",
-   "date": "2026-12-25",
+   "commit": "1556a25d02a6d3174c85eaf5f70f711274a8b842",
+   "date": "2026-12-26",
    "functions": {
-    "code": 12,
-    "pdldoc-noref": 10
+    "pdldoc": 40
    },
    "hook": "pdldoc_add",
-   "issue_notify": false,
-   "modules": 4,
-   "odd_names": [
-    "$body)",
-    "$headers",
-    "$opts)",
-    "$payload)",
-    "$prompt",
-    "$url"
-   ],
+   "issue_notify": true,
+   "modules": 5,
    "pd_files": 0
   },
   "PDL-ML-Hub": {
@@ -43600,8 +43858,8 @@
    "pd_files": 0
   },
   "pdl": {
-   "commit": "59e97874518767a01e70c9418a2c07d36e7ff6ee",
-   "date": "2026-12-26",
+   "commit": "8bea62f3d0db01188dd1bee67abd9c3f1eebfe4c",
+   "date": "2026-12-27",
    "functions": {
     "code": 293,
     "pdldoc": 658,
