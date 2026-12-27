@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27T07:23:46Z",
+ "generated": "2026-12-27T08:31:27Z",
  "repositories": {
   ".github": {
    "commits": [
@@ -213,115 +213,12 @@
    "url": "https://github.com/PDLPorters/Alien-LibTorch"
   },
   "Alien-LiteRT": {
-   "commits": [
-    {
-     "commit": "ef7b6368e8b8756ff5490673ffaf3bb07e30cd5f",
-     "date": "2026-12-24",
-     "subject": "release: v0.015"
-    },
-    {
-     "commit": "58ffe78b363a714831fb8b6575abd3276f0d34d9",
-     "date": "2026-12-24",
-     "subject": "docs: update copyright notice to Google LLC and contributors"
-    },
-    {
-     "commit": "4ebb4f4250774124969ec6b11cf582e6f86656f4",
-     "date": "2026-12-24",
-     "subject": "fix(alienfile): use no_chdir => 1 in File::Find staging callbacks"
-    },
-    {
-     "commit": "c86085d36fec3a1098f8eb3caa436f824c0752c4",
-     "date": "2026-12-24",
-     "subject": "fix(windows): build static libs (-DBUILD_SHARED_LIBS=OFF) on MSWin32 to avoid abseil Win32Waiter DLL-export error"
-    },
-    {
-     "commit": "199e07dde1b433ac4f8af0ad58b211fc9a5a7950",
-     "date": "2026-12-24",
-     "subject": "fix(windows): strip MSVC /flag args from gemmlowp flags.make for MinGW GCC"
-    },
-    {
-     "commit": "15f9531a62d6f5c76fab901851e79b2409a15bf9",
-     "date": "2026-12-24",
-     "subject": "fix(windows): define max() macro for MinGW cpuinfo build in share {}"
-    },
-    {
-     "commit": "1e191e7bbbf96ed0b143cb009e8000e52679656d",
-     "date": "2026-12-23",
-     "subject": "fix(windows): guard MinGW abseil time_zone_lookup & update Changes"
-    },
-    {
-     "commit": "ece96ff1a4cc541e74239879a874933fb2a09d9c",
-     "date": "2026-12-23",
-     "subject": "fix(alienfile): cap CMake --parallel jobs to avoid OOM on smokers (#5)"
-    },
-    {
-     "commit": "5419a49a81fd5ce1e9c2c570fe043f2d0b751ff8",
-     "date": "2026-12-23",
-     "skipped": "ci",
-     "subject": "ci(windows): run windows-ci in cjacgoog/pdl-ml-ci-windows:5.42-pdl-base"
-    },
-    {
-     "commit": "28d6f2fea264790aaf57a19d1ba860be379cc244",
-     "date": "2026-12-22",
-     "skipped": "ci",
-     "subject": "ci(win32): use cached Strawberry Perl 5.42.3.2 PDL edition"
-    },
-    {
-     "commit": "837d0947b0db5bccd3e5c7f5661a48ab724f9c1c",
-     "date": "2026-12-22",
-     "skipped": "ci",
-     "subject": "ci(win32): add windows-latest Strawberry Perl job"
-    },
-    {
-     "commit": "9dfdc1ddf01cca3fafb831f7e01d5fe54bb8de6d",
-     "date": "2026-12-22",
-     "skipped": "ci",
-     "subject": "ci: add GitHub Actions syntax and POD workflow"
-    },
-    {
-     "commit": "bd30eed076d85c04195ca0e532d53544aae47e24",
-     "date": "2026-12-22",
-     "subject": "docs/build(win32): add MSWin32 build support, README instructions, and CI workflow"
-    },
-    {
-     "commit": "370df407fbb4306bf4c6e4b9333a1f917a2c95fb",
-     "date": "2026-12-22",
-     "subject": "chore: apply PDLPorters review hygiene (tests, pdldoc_add, ndarray wording, CI)"
-    },
-    {
-     "commit": "31086a21f843bd5b196fe4dd2ebeac33a33633fb",
-     "date": "2026-12-11",
-     "subject": "chore: bump version and Changes for release (sync galp 3b6402f5)"
-    },
-    {
-     "commit": "f57669b3fd8553d785dafee78f7c38a57baa007a",
-     "date": "2026-12-10",
-     "subject": "sync: ingest galp PR #71 cross-distro fixes (7a0f89b3)"
-    },
-    {
-     "commit": "fc98abe6382dc2becf3a5b3070a33f31bb01c06b",
-     "date": "2026-12-10",
-     "subject": "sync: ingest galp PR #69 review & audit fixes (37f85c13)"
-    },
-    {
-     "commit": "34b1548e1b1e0feb1a1e3c41ef02c856bc30a4f8",
-     "date": "2026-12-10",
-     "subject": "fix: address PR #66 review feedback and trim doc filler"
-    },
-    {
-     "commit": "a6653405043e69f41ac19723079297bd21dec236",
-     "date": "2026-12-09",
-     "subject": "Sync Wave 1 RFC v6 updates from galp/PDL"
-    },
-    {
-     "commit": "ae276b58d219e7d81c3fd13722412b3b8eba234e",
-     "date": "2026-12-01",
-     "subject": "Initial commit"
-    }
-   ],
-   "count": 16,
+   "commits": [],
+   "count": 0,
    "distribution": true,
    "head": "ef7b6368e8b8756ff5490673ffaf3bb07e30cd5f",
+   "tag": "0.015",
+   "tag_date": "2026-12-27",
    "url": "https://github.com/PDLPorters/Alien-LiteRT"
   },
   "Alien-MLPack": {
@@ -451,67 +348,12 @@
    "url": "https://github.com/PDLPorters/Alien-TensorRT"
   },
   "Alien-TensorRT-EdgeLLM": {
-   "commits": [
-    {
-     "commit": "e711b4362e32b38bbefa46534a8e4c23e12ea00e",
-     "date": "2026-12-24",
-     "subject": "release: v0.015"
-    },
-    {
-     "commit": "0f59beb80b143f7436b59298b90fb9c4a0c1a10c",
-     "date": "2026-12-23",
-     "subject": "docs(Changes): add unreleased {{$NEXT}} entries"
-    },
-    {
-     "commit": "dacd9acddc5eb8e4edfbb2b1daac7509af243f93",
-     "date": "2026-12-23",
-     "subject": "fix(alienfile): cap CMake --parallel jobs (ALIEN_BUILD_JOBS / AUTOMATED_TESTING)"
-    },
-    {
-     "commit": "dfb633fcba6c9890cb15c5e29b3533e27d361129",
-     "date": "2026-12-23",
-     "subject": "feat(alienfile): add GitHub share fetch and CMake build for TensorRT-Edge-LLM"
-    },
-    {
-     "commit": "c727e70a7189be9fc77baeb1faf6747f15296dd0",
-     "date": "2026-12-22",
-     "skipped": "ci",
-     "subject": "ci: add GitHub Actions syntax and POD workflow"
-    },
-    {
-     "commit": "17b8926af0e1d5e2eaf4775292a75eef3e5bd159",
-     "date": "2026-12-22",
-     "subject": "chore: apply PDLPorters review hygiene (tests, pdldoc_add, ndarray wording, CI)"
-    },
-    {
-     "commit": "ada27b3dcb4ea87e5113258d4e2d1c54e2e1417e",
-     "date": "2026-12-11",
-     "subject": "chore: bump version and Changes for release (sync galp 3b6402f5)"
-    },
-    {
-     "commit": "1cfe5633b5dc5e7e957e498b51bb95da04627a89",
-     "date": "2026-12-10",
-     "subject": "sync: ingest galp PR #69 review & audit fixes (37f85c13)"
-    },
-    {
-     "commit": "527b6c596453ef05f3c315f1edd973fd3bb4d3ec",
-     "date": "2026-12-10",
-     "subject": "fix: address PR #66 review feedback and trim doc filler"
-    },
-    {
-     "commit": "0da29d2855aae4729fece01d11c3e27e637e6930",
-     "date": "2026-12-09",
-     "subject": "Sync Wave 1 RFC v6 updates from galp/PDL"
-    },
-    {
-     "commit": "9bb5ead49dc875fe28bedbfda44cba85eb6e1056",
-     "date": "2026-12-01",
-     "subject": "Initial commit"
-    }
-   ],
-   "count": 10,
+   "commits": [],
+   "count": 0,
    "distribution": true,
    "head": "e711b4362e32b38bbefa46534a8e4c23e12ea00e",
+   "tag": "0.015",
+   "tag_date": "2026-12-27",
    "url": "https://github.com/PDLPorters/Alien-TensorRT-EdgeLLM"
   },
   "Alien-XGBoost": {
@@ -586,121 +428,22 @@
      "date": "2026-12-22",
      "skipped": "ci",
      "subject": "ci: verify downstream AI::XGBoost compatibility"
-    },
-    {
-     "commit": "34eb2df086f2d52ef96b28aa2ba5b372517a1caf",
-     "date": "2026-12-22",
-     "subject": "feat: modernize Alien::XGBoost 0.051 on Alien::Build::MM with co-maint attribution"
     }
    ],
-   "count": 8,
+   "count": 7,
    "distribution": true,
    "head": "0d0ecc39f87ea919e14057f75a075b887701e054",
-   "tag": "v0.05",
-   "tag_date": "2017-09-10",
+   "tag": "0.051",
+   "tag_date": "2026-12-27",
    "url": "https://github.com/PDLPorters/Alien-XGBoost"
   },
   "Alien-libggml": {
-   "commits": [
-    {
-     "commit": "2cf8c7ea924742fdbcc2e2f4373e77f5030dbef7",
-     "date": "2026-12-24",
-     "subject": "release: v0.005"
-    },
-    {
-     "commit": "c33b71b7628eb46324b161ab28efef974d310b5d",
-     "date": "2026-12-23",
-     "subject": "docs(Changes): add unreleased {{$NEXT}} entries"
-    },
-    {
-     "commit": "5984337ce9bce1c185ac28bfd8d53d30e49f0e31",
-     "date": "2026-12-22",
-     "subject": "chore: apply PDLPorters review hygiene (tests, pdldoc_add, ndarray wording, CI)"
-    },
-    {
-     "commit": "c6aef4d2a2f396734391cba0492e362e157b758e",
-     "date": "2026-12-11",
-     "subject": "chore: bump version and Changes for release (sync galp 3b6402f5)"
-    },
-    {
-     "commit": "c648460daa4315a8a60561bd173384baa26be111",
-     "date": "2026-12-10",
-     "subject": "sync: ingest galp PR #71 cross-distro fixes (7a0f89b3)"
-    },
-    {
-     "commit": "ce59963a3aa944bccbb6b99f46cf1fb8578b626f",
-     "date": "2026-12-10",
-     "subject": "fix: address PR #66 review feedback and trim doc filler"
-    },
-    {
-     "commit": "d3b7306fae40fc8a88af6b578857fd242aee6068",
-     "date": "2026-12-08",
-     "skipped": "ci",
-     "subject": "Simplify dist-perl-deps-configure expression in ci.yml"
-    },
-    {
-     "commit": "a07c7c5a16a7988b84728843dd3d5ea6a590c0a4",
-     "date": "2026-12-08",
-     "skipped": "merge",
-     "subject": "Merge branch 'chore/sync-galp-bump'"
-    },
-    {
-     "commit": "4307237dda31bf336b625e60d2a75c14bea231be",
-     "date": "2026-12-08",
-     "subject": "Only require Alien::cmake3 for share builds (fixes Windows system CI)"
-    },
-    {
-     "commit": "e95ceacda07222309653940b90162822851e76a7",
-     "date": "2026-12-08",
-     "subject": "Rename Alien::GGML to Alien::libggml and update metadata"
-    },
-    {
-     "commit": "d33c3d0322f9382ac3ffc484d5b20d900ce74023",
-     "date": "2026-12-07",
-     "skipped": "merge",
-     "subject": "Merge pull request #2 from LLC-Technologies-Collier/chore/sync-galp-bump"
-    },
-    {
-     "commit": "6186c6a705bdf5b8a5405d027ae3836da2864675",
-     "date": "2026-12-07",
-     "subject": "docs(ci): sync README.md and maint/verify-readme/Dockerfile.debian (libcrypt-dev / cppguess)"
-    },
-    {
-     "commit": "dcccf55e1bba723b657dd75001286e5b1cf4a47b",
-     "date": "2026-12-07",
-     "subject": "chore: sync updates and bump version to 0.003 from google-auth-library-perl"
-    },
-    {
-     "commit": "e55eea5102560fada3b241ffef53c2aecf28ed58",
-     "date": "2026-11-30",
-     "skipped": "merge",
-     "subject": "Merge pull request #1 from LLC-Technologies-Collier/feat/alien-ggml-initial"
-    },
-    {
-     "commit": "5e3a8ecbedbbd4cd049dbb0742457f3b72086477",
-     "date": "2026-11-30",
-     "skipped": "ci",
-     "subject": "ci: use PDLPorters/devops install-dep-ggml action"
-    },
-    {
-     "commit": "2f1be17c727bcea90bee3287e9852cf96f68cc75",
-     "date": "2026-11-25",
-     "subject": "ci: add PDL satellite GHA workflow and hooks"
-    },
-    {
-     "commit": "26f28cb0e472da74378c33f4477b04d2a6e52a31",
-     "date": "2026-11-25",
-     "subject": "feat: add Alien::GGML Alien::Build distribution"
-    },
-    {
-     "commit": "e8b1e9cac3be13a6a15ff5526cee65758cfb8abf",
-     "date": "2026-11-24",
-     "subject": "chore: initial README for Alien-GGML"
-    }
-   ],
-   "count": 13,
+   "commits": [],
+   "count": 0,
    "distribution": true,
    "head": "2cf8c7ea924742fdbcc2e2f4373e77f5030dbef7",
+   "tag": "0.005",
+   "tag_date": "2026-12-27",
    "url": "https://github.com/PDLPorters/Alien-libggml"
   },
   "Alien-libonnxruntime": {
@@ -744,89 +487,13 @@
      "commit": "598690cd26f8f727fccf5fc4a5ddbb33d94643e1",
      "date": "2026-12-24",
      "subject": "chore: apply PDLPorters review hygiene (tests, pdldoc_add, ndarray wording, CI)"
-    },
-    {
-     "commit": "ceb90f25ce1bf7eb0d5e6e81c520e2de47968939",
-     "date": "2026-12-21",
-     "subject": "chore: bump version to 0.016 and update Changes"
-    },
-    {
-     "commit": "1662744eb3932e8a589cc0fb2d676a2512351d93",
-     "date": "2026-12-21",
-     "subject": "Support ONNXRUNTIME_ROOT and fix macOS share install (issue #5)"
-    },
-    {
-     "commit": "63239ca08f879fbf8167a33be7c2a616ba1e1d4c",
-     "date": "2026-12-11",
-     "subject": "chore: bump version and Changes for release (sync galp 3b6402f5)"
-    },
-    {
-     "commit": "e50ff7fe6ef165fd772d9f4f1888ef745fc536f4",
-     "date": "2026-12-10",
-     "subject": "sync: ingest galp PR #69 review & audit fixes (37f85c13)"
-    },
-    {
-     "commit": "8dc8233420bebbdf0667607d66a13bd233ed91e9",
-     "date": "2026-12-10",
-     "subject": "alienfile: replace PkgConfig gather_share hook and set download_detail"
-    },
-    {
-     "commit": "052703a5c75ecb8b62a3887aa6d823bcae8a04d0",
-     "date": "2026-12-10",
-     "skipped": "ci",
-     "subject": "ci: skip install-dep-onnxruntime on Windows to test NuGet share install"
-    },
-    {
-     "commit": "125de9823f911fe193336f84339d129aa1c2b821",
-     "date": "2026-12-10",
-     "subject": "alienfile: use PkgConfig + multi-arch NuGet share strategy from Alien::onnxruntime"
-    },
-    {
-     "commit": "38a6a96af98b6eb5f74d0785f6222003f0a199f8",
-     "date": "2026-12-10",
-     "subject": "fix: address PR #66 review feedback and trim doc filler"
-    },
-    {
-     "commit": "520756f7b3ff5cfc0946c4b6ba30af7bdf058e11",
-     "date": "2026-12-09",
-     "subject": "Rename Alien::ONNXRuntime to Alien::libonnxruntime (0.014)"
-    },
-    {
-     "commit": "97ce6eb83318022e2278dc617154b7c470cd4ca2",
-     "date": "2026-12-09",
-     "subject": "Sync Wave 1 RFC v6 updates from galp/PDL"
-    },
-    {
-     "commit": "899b2775ce69ebd5d96c2e82441a9a1eb1318865",
-     "date": "2026-12-07",
-     "skipped": "merge",
-     "subject": "Merge pull request #3 from LLC-Technologies-Collier/chore/sync-galp-bump"
-    },
-    {
-     "commit": "80523f8573987e0ef0d3ac9cf4f7fe98befa3ca1",
-     "date": "2026-12-07",
-     "subject": "chore: sync updates and bump version to 0.012 from google-auth-library-perl"
-    },
-    {
-     "commit": "b9afb2077757905838cad17af357d5e6a38df280",
-     "date": "2026-11-30",
-     "skipped": "merge",
-     "subject": "Merge pull request #1 from PDLPorters/feat/initial-alien"
-    },
-    {
-     "commit": "1341b9ddec32796beec58f01e49b5885985760cf",
-     "date": "2026-11-30",
-     "subject": "Initial Alien-ONNXRuntime distribution with Alien::Build and Inline support"
-    },
-    {
-     "commit": "a6cc0c9f28c3d72fca55acef43315fda8cc01def",
-     "date": "2026-11-30",
-     "subject": "Initial commit"
     }
    ],
-   "count": 20,
+   "count": 8,
    "distribution": true,
    "head": "93eba663b8c51891442767f01e9541685f40528d",
+   "tag": "0.016",
+   "tag_date": "2026-12-27",
    "url": "https://github.com/PDLPorters/Alien-libonnxruntime"
   },
   "App-Prima-REPL": {
@@ -2089,137 +1756,13 @@
      "commit": "beef43c3d7f896939fa3342b5a10561979c69669",
      "date": "2026-12-24",
      "subject": "chore: apply PDLPorters review hygiene (tests, pdldoc_add, ndarray wording, CI)"
-    },
-    {
-     "commit": "83837ae63f4116396fe5734d69b7b49c5a406528",
-     "date": "2026-12-21",
-     "subject": "chore: bump version to 0.017 and update Changes"
-    },
-    {
-     "commit": "1be18db7a98196dfa3718c812e00cbc257c0a6e9",
-     "date": "2026-12-21",
-     "subject": "chore: add missing files to MANIFEST"
-    },
-    {
-     "commit": "505a740b81e2d3843a2622751b485ad76c982d72",
-     "date": "2026-12-20",
-     "subject": "build: remove PDL_USE_SYSTEM_LIBS override from Makefile.PL"
-    },
-    {
-     "commit": "b759395a4f3bd9949a4ea0e63a7dca64b3fc99f9",
-     "date": "2026-12-11",
-     "subject": "chore: bump version and Changes for release (sync galp 3b6402f5)"
-    },
-    {
-     "commit": "91664cf38f62632f166823cd12f2ffdc7bd07086",
-     "date": "2026-12-10",
-     "subject": "sync: ingest galp PR #71 cross-distro fixes (7a0f89b3)"
-    },
-    {
-     "commit": "3a17571abfba289af3bea80b685611047e7b04ff",
-     "date": "2026-12-10",
-     "subject": "sync: ingest galp PR #69 review & audit fixes (37f85c13)"
-    },
-    {
-     "commit": "a503288a6621a9bb66e9234dd63d9e7479be06d5",
-     "date": "2026-12-10",
-     "subject": "fix: address PR #66 review feedback and trim doc filler"
-    },
-    {
-     "commit": "22faa21ff7481efafd68ec35bf7b2c6ce3775d52",
-     "date": "2026-12-07",
-     "skipped": "merge",
-     "subject": "Merge pull request #4 from LLC-Technologies-Collier/chore/sync-galp-bump"
-    },
-    {
-     "commit": "a22555d723685026856f037df29f039344561f0c",
-     "date": "2026-12-07",
-     "subject": "docs(ci): sync README.md and maint/verify-readme/Dockerfile.debian (libcrypt-dev / cppguess)"
-    },
-    {
-     "commit": "fe57c65521c109856042839d80bc0604f693128a",
-     "date": "2026-12-07",
-     "subject": "chore: sync updates and bump version to 0.014 from google-auth-library-perl"
-    },
-    {
-     "commit": "414e1c9b1cf7f086f0cc938fa51dcb1077be92ce",
-     "date": "2026-12-06",
-     "skipped": "merge",
-     "subject": "Merge pull request #3 from LLC-Technologies-Collier/ci/debian-armhf"
-    },
-    {
-     "commit": "4be417b1343a098e57593e7e9406cb0b41429a31",
-     "date": "2026-12-06",
-     "skipped": "ci",
-     "subject": "ci: add blocking Debian sid (amd64, arm64) build & test jobs"
-    },
-    {
-     "commit": "f874eaeaec35afb79e2e25428125ada6a289a3a4",
-     "date": "2026-12-06",
-     "skipped": "merge",
-     "subject": "Merge pull request #2 from LLC-Technologies-Collier/feat/pkg-config-fallback"
-    },
-    {
-     "commit": "8b0df1d9899cff40c63066054eda1bbf45e4e481",
-     "date": "2026-12-06",
-     "subject": "Prefer system pkg-config before Alien::* and exit 0 (NA) if unavailable (0.013)"
-    },
-    {
-     "commit": "a69ca27d55cc6d32e8c535aa227f477741aca777",
-     "date": "2026-12-01",
-     "skipped": "merge",
-     "subject": "Merge pull request #1 from LLC-Technologies-Collier/chore/pdl562-hardening"
-    },
-    {
-     "commit": "30bd6d70b98b554f4aa473ead5e4b82e69e3e2de",
-     "date": "2026-12-01",
-     "subject": "Bump version to 0.012"
-    },
-    {
-     "commit": "32178a3b8917291405d47656adb25e9b5b5cf9ce",
-     "date": "2026-12-01",
-     "subject": "Security hardening: bounds/null/overflow/validation checks"
-    },
-    {
-     "commit": "920048a9862f37fef600e565a343cac5e06bc0f1",
-     "date": "2026-12-01",
-     "subject": "build: use Alien::* for native library flags in Makefile.PL and CI"
-    },
-    {
-     "commit": "faa27a31354046ab2e98b7fed12a674a6c0e0a26",
-     "date": "2026-11-30",
-     "skipped": "ci",
-     "subject": "ci: use PDLPorters/devops install-dep-* action"
-    },
-    {
-     "commit": "d43f68a2d195301c84f56880ee6318b192ff6033",
-     "date": "2026-11-25",
-     "subject": "docs: add Copyright 2026 Google LLC notice"
-    },
-    {
-     "commit": "8152f391fb6ec0a71c698aef6af8918dfdcec48f",
-     "date": "2026-11-25",
-     "subject": "ci: add PDL satellite GHA workflow and hooks"
-    },
-    {
-     "commit": "b0e67ae7f88a24eca80716d2a558a344d24b7060",
-     "date": "2026-11-25",
-     "subject": "build: harden Makefile.PL and native dep checks"
-    },
-    {
-     "commit": "449cffd841e01f7380d8111b2dc480ed5792b0fa",
-     "date": "2026-11-24",
-     "subject": "chore(pdl): bump all 12 PDL ML/IO distributions to 3-decimal version 0.011"
-    },
-    {
-     "commit": "cca8c2ce411506267337b213333a2b3263b1c7f9",
-     "date": "2026-11-24",
-     "subject": "refactor(pdl): rename to PDL::ML::*/PDL::IO::* hierarchy, use XSMULTI, hard-depend ExtUtils::CppGuess, add TYPES POD"
     }
    ],
-   "count": 26,
+   "count": 8,
    "distribution": true,
    "head": "8ef4cc32e4e0636b67b0e5084744b4e22a358a6e",
+   "tag": "0.017",
+   "tag_date": "2026-12-27",
    "url": "https://github.com/PDLPorters/PDL-IO-DuckDB"
   },
   "PDL-IO-ENVI": {
@@ -2264,99 +1807,13 @@
      "date": "2026-12-25",
      "skipped": "ci",
      "subject": "ci: add issue-notify workflow"
-    },
-    {
-     "commit": "8b84244aaeb1f590de47ec4450879d43d3e01754",
-     "date": "2026-12-24",
-     "subject": "release: v0.016"
-    },
-    {
-     "commit": "f8bd24f926fbca55f41a8389e12c11232fa02a42",
-     "date": "2026-12-23",
-     "subject": "docs(Changes): add unreleased {{$NEXT}} entries"
-    },
-    {
-     "commit": "6a392466f07756c2eba60df4b3ea4caf89439360",
-     "date": "2026-12-22",
-     "subject": "chore: apply PDLPorters review hygiene (tests, pdldoc_add, ndarray wording, CI)"
-    },
-    {
-     "commit": "2873b2818ba6257d5839b2f9d9b15e74cd7e1fd7",
-     "date": "2026-12-11",
-     "subject": "chore: bump version and Changes for release (sync galp 3b6402f5)"
-    },
-    {
-     "commit": "8c31d6ed5b0773fbf9b4ed2fe58e6a5a06baff1c",
-     "date": "2026-12-10",
-     "subject": "fix: address PR #66 review feedback and trim doc filler"
-    },
-    {
-     "commit": "e0001e6b3614efbb08001c3311ea5e51f8fb789c",
-     "date": "2026-12-09",
-     "skipped": "ci",
-     "subject": "Fix CI workflow (setup-perl / docker-verify COPY . .)"
-    },
-    {
-     "commit": "0981a82d9e5a8b454581701623d1fbc2379e0327",
-     "date": "2026-12-09",
-     "subject": "Sync Wave 1 RFC v6 updates from galp/PDL"
-    },
-    {
-     "commit": "9f9e1f85da704b301402d6295edf95644f2ce702",
-     "date": "2026-12-07",
-     "skipped": "merge",
-     "subject": "Merge pull request #2 from LLC-Technologies-Collier/chore/sync-galp-bump"
-    },
-    {
-     "commit": "fb8ccf41641bb83aa49ddf806bd81aabe2366e1a",
-     "date": "2026-12-07",
-     "subject": "chore: sync updates and bump version to 0.013 from google-auth-library-perl"
-    },
-    {
-     "commit": "43c331e3a84b974aedd7cafda7e2d9b9a87a1b51",
-     "date": "2026-11-30",
-     "skipped": "merge",
-     "subject": "Merge pull request #1 from LLC-Technologies-Collier/chore/pdl562-hardening"
-    },
-    {
-     "commit": "1f89c6306473fe95c75edf9f7bd5df81d1c1ff5d",
-     "date": "2026-11-30",
-     "subject": "chore: update Changes for 0.011 CPAN release"
-    },
-    {
-     "commit": "a9b6374e5e2af00dd79a582f172b3eec2fd529cb",
-     "date": "2026-11-25",
-     "subject": "ci: add PDL satellite GHA workflow and hooks"
-    },
-    {
-     "commit": "673881e4d37c158dc6a9c53165f12fc854b98fa7",
-     "date": "2026-11-25",
-     "subject": "test: add negative and edge-case tests"
-    },
-    {
-     "commit": "dcda0841d5b696daefb4054a3acb639ce5f4f655",
-     "date": "2026-11-25",
-     "subject": "docs: add =head1 TYPES POD, Changes, and 0.011 bump"
-    },
-    {
-     "commit": "2e08abedce999088f87543facfe39d2978d428b7",
-     "date": "2026-11-25",
-     "subject": "build: harden Makefile.PL and native dep checks"
-    },
-    {
-     "commit": "cc1fa4c55f253c890b10ab96fed9f9f8461bb954",
-     "date": "2026-11-24",
-     "subject": "chore(pdl): bump all 12 PDL ML/IO distributions to 3-decimal version 0.011"
-    },
-    {
-     "commit": "07018e6a867492561935d646c90e91fcfc664fd3",
-     "date": "2026-11-24",
-     "subject": "feat(pdl): add Safetensors, GGUF, ML-Preprocess, ML-Metrics, Tokenizers, SentencePiece, and Llama"
     }
    ],
-   "count": 15,
+   "count": 1,
    "distribution": true,
    "head": "71be928be17751f37ba1cc610473a7d5a1e3aaec",
+   "tag": "0.016",
+   "tag_date": "2026-12-27",
    "url": "https://github.com/PDLPorters/PDL-IO-GGUF"
   },
   "PDL-IO-HDF": {
@@ -2397,102 +1854,13 @@
      "commit": "bbb3bba7d5fa66278668819007c5fd042e1778db",
      "date": "2026-12-24",
      "subject": "docs: update copyright notice to Google LLC and contributors"
-    },
-    {
-     "commit": "e1b7596f68783e3432da4b553119d57a8b7adcf6",
-     "date": "2026-12-24",
-     "subject": "release: v0.016"
-    },
-    {
-     "commit": "d777c62d80e49ad9ce185408f0c84ca912c573ad",
-     "date": "2026-12-23",
-     "subject": "docs(Changes): add unreleased {{$NEXT}} entries"
-    },
-    {
-     "commit": "6288e24b569244b7bed1c9c20a2b9dd88762434f",
-     "date": "2026-12-23",
-     "skipped": "ci",
-     "subject": "ci(windows): run windows-ci in cjacgoog/pdl-ml-ci-windows:5.42-pdl"
-    },
-    {
-     "commit": "8cfe78fb9e983f42a34ed007d2b6d93f1bf7757c",
-     "date": "2026-12-22",
-     "skipped": "ci",
-     "subject": "ci(win32): use cached Strawberry Perl 5.42.3.2 PDL edition"
-    },
-    {
-     "commit": "698ff6249d6a56e88bada2ac4f611ec059ee341a",
-     "date": "2026-12-22",
-     "skipped": "ci",
-     "subject": "ci(win32): add windows-latest Strawberry Perl job"
-    },
-    {
-     "commit": "dfcb6544a059b95d7a00f7fb63aed47c977ab39d",
-     "date": "2026-12-22",
-     "subject": "chore: apply PDLPorters review hygiene (tests, pdldoc_add, ndarray wording, CI)"
-    },
-    {
-     "commit": "2c892bb035476c954451ef8b1d4f9f8c814ba119",
-     "date": "2026-12-11",
-     "subject": "chore: bump version and Changes for release (sync galp 3b6402f5)"
-    },
-    {
-     "commit": "4406da33bd34829700d9d05e3cbb5bdac2a222e1",
-     "date": "2026-12-10",
-     "subject": "fix: address PR #66 review feedback and trim doc filler"
-    },
-    {
-     "commit": "bc59870c939532f9203421953f29cac44425f0d2",
-     "date": "2026-12-09",
-     "skipped": "ci",
-     "subject": "Fix CI workflow (setup-perl / docker-verify COPY . .)"
-    },
-    {
-     "commit": "0ab03a984e55bcb12b74ca57f8e210c61f9f4d25",
-     "date": "2026-12-09",
-     "subject": "Sync Wave 1 RFC v6 updates from galp/PDL"
-    },
-    {
-     "commit": "2d3ed0384ecde31b95cb1c659cc83aa1575eb887",
-     "date": "2026-12-07",
-     "skipped": "merge",
-     "subject": "Merge pull request #2 from LLC-Technologies-Collier/chore/sync-galp-bump"
-    },
-    {
-     "commit": "1aa0b94820f39baeb1ce4766519f3084feea75d4",
-     "date": "2026-12-07",
-     "subject": "chore: sync updates and bump version to 0.013 from google-auth-library-perl"
-    },
-    {
-     "commit": "09b832ae5a2a0f80a783e5c708cffc3fdc69ac12",
-     "date": "2026-12-01",
-     "skipped": "merge",
-     "subject": "Merge pull request #1 from PDLPorters/feat/initial"
-    },
-    {
-     "commit": "bb187648bf15abdd1fda5add64222501d9544d06",
-     "date": "2026-12-01",
-     "subject": "Bump version to 0.012"
-    },
-    {
-     "commit": "f7e44b4fd34007b23d957cdc531bc1ffecd38b3d",
-     "date": "2026-12-01",
-     "subject": "Implement ONNX protobuf graph reader/writer with PDL tensor round-trips"
-    },
-    {
-     "commit": "c2902dcd65e8a09db5c9a7d9acfe0064264ec5a5",
-     "date": "2026-12-01",
-     "subject": "Initial PDL-IO-ONNX distribution scaffold"
-    },
-    {
-     "commit": "22992239c634912a6fe0359f82e21c9e1c41b515",
-     "date": "2026-12-01",
-     "subject": "Initial commit"
     }
    ],
-   "count": 13,
+   "count": 2,
    "distribution": true,
    "head": "2508f3a9296f71436bfaf4770a293e2951d05f4b",
+   "tag": "0.016",
+   "tag_date": "2026-12-27",
    "url": "https://github.com/PDLPorters/PDL-IO-ONNX"
   },
   "PDL-IO-Protobuf": {
@@ -2512,129 +1880,13 @@
      "commit": "8b6e839ce5e7afd81fa0a1ff7b8bf1c0f1d56354",
      "date": "2026-12-24",
      "subject": "docs: update copyright notice to Google LLC and contributors"
-    },
-    {
-     "commit": "b5115686dbb6f5401822505f79b897453b3b00c3",
-     "date": "2026-12-24",
-     "subject": "release: v0.016"
-    },
-    {
-     "commit": "5c969e91c4632a1f2235505db19b0ffaa2126c8e",
-     "date": "2026-12-23",
-     "subject": "docs(Changes): add unreleased {{$NEXT}} entries"
-    },
-    {
-     "commit": "8d4ddf680d5ebbb9c4cf879820c56b2f7f602374",
-     "date": "2026-12-23",
-     "skipped": "ci",
-     "subject": "ci(windows): install Protobuf configure dep before cpanm --installdeps"
-    },
-    {
-     "commit": "4d6021ee4a765d4143d238f6cddafa0621b0e78d",
-     "date": "2026-12-23",
-     "skipped": "ci",
-     "subject": "ci(windows): run windows-ci in cjacgoog/pdl-ml-ci-windows:5.42-pdl"
-    },
-    {
-     "commit": "144545158e63935e1e8739ef7e9b301e8209247a",
-     "date": "2026-12-23",
-     "skipped": "ci",
-     "subject": "ci: guard build-status IRC notification to PDLPorters"
-    },
-    {
-     "commit": "c9351b5abbfa37ef159a2531e4b688f9f00b4546",
-     "date": "2026-12-22",
-     "skipped": "ci",
-     "subject": "ci(win32): use cached Strawberry Perl 5.42.3.2 PDL edition"
-    },
-    {
-     "commit": "93626a82854700182e7d3a22634eddf2bf2d1b3c",
-     "date": "2026-12-22",
-     "skipped": "ci",
-     "subject": "ci(win32): add windows-latest Strawberry Perl job"
-    },
-    {
-     "commit": "6cc01ac293b94587f29d0d6e39e43a8aa46732dd",
-     "date": "2026-12-22",
-     "subject": "chore: apply PDLPorters review hygiene (tests, pdldoc_add, ndarray wording, CI)"
-    },
-    {
-     "commit": "ed9d753575d26595e353e8ad47ef9fa87f250cbc",
-     "date": "2026-12-11",
-     "subject": "chore: bump version and Changes for release (sync galp 3b6402f5)"
-    },
-    {
-     "commit": "952f22c50ef43e44ec7b5c983c118443975ca29e",
-     "date": "2026-12-10",
-     "subject": "sync: ingest galp PR #69 review & audit fixes (37f85c13)"
-    },
-    {
-     "commit": "8ba686fe5868f3ec45567cbaaabc0f81c6ff9902",
-     "date": "2026-12-10",
-     "subject": "fix: address PR #66 review feedback and trim doc filler"
-    },
-    {
-     "commit": "4668f5496b303a5b410e88d3b8c430d68126d83c",
-     "date": "2026-12-09",
-     "skipped": "ci",
-     "subject": "Fix CI workflow (setup-perl / docker-verify COPY . .)"
-    },
-    {
-     "commit": "078b35930fba6eaf990d83d580582fb3a8826441",
-     "date": "2026-12-09",
-     "subject": "Sync Wave 1 RFC v6 updates from galp/PDL"
-    },
-    {
-     "commit": "c8734b6b960aaff40707d7c7b3678af32ba4a7e8",
-     "date": "2026-12-07",
-     "skipped": "merge",
-     "subject": "Merge pull request #2 from LLC-Technologies-Collier/chore/sync-galp-bump"
-    },
-    {
-     "commit": "fb93af8aadd01d7ce7e5648f1ede75de259cff57",
-     "date": "2026-12-07",
-     "subject": "chore: sync updates and bump version to 0.014 from google-auth-library-perl"
-    },
-    {
-     "commit": "c423312728acb64bc6c84a0d9734398c55123c03",
-     "date": "2026-12-01",
-     "skipped": "merge",
-     "subject": "Merge pull request #1 from LLC-Technologies-Collier/chore/pdl562-hardening"
-    },
-    {
-     "commit": "47891a13709f2ee137994cf6e2624781970d52eb",
-     "date": "2026-12-01",
-     "subject": "Bump version to 0.012"
-    },
-    {
-     "commit": "30270ef1e650df1d59b3954990af7b5b06dd0be7",
-     "date": "2026-11-25",
-     "subject": "ci: add PDL satellite GHA workflow and hooks"
-    },
-    {
-     "commit": "1aac50283fec8309eb60b391e4bfb5b777cf6e15",
-     "date": "2026-11-25",
-     "subject": "docs: add =head1 TYPES POD, Changes, and 0.011 bump"
-    },
-    {
-     "commit": "2648afc81173985a1d90b268466fec6951166d36",
-     "date": "2026-11-25",
-     "subject": "build: harden Makefile.PL and native dep checks"
-    },
-    {
-     "commit": "7e5f4ec99a7f7e84edc36eb43876334f07976f8e",
-     "date": "2026-11-24",
-     "subject": "fix(pdl): use PDL::Type->new and PDL::Core::pdl in PDL::IO::Protobuf"
-    },
-    {
-     "commit": "98aea40009f32cec5b63b48b20bfa463894ba550",
-     "date": "2026-11-23",
-     "subject": "feat(pdl): add PDL::IO::Protobuf distribution"
     }
    ],
-   "count": 16,
+   "count": 2,
    "distribution": true,
    "head": "d8d256209ef0e08ce01242848b931b955921d684",
+   "tag": "0.016",
+   "tag_date": "2026-12-27",
    "url": "https://github.com/PDLPorters/PDL-IO-Protobuf"
   },
   "PDL-IO-Safetensors": {
@@ -2644,129 +1896,13 @@
      "date": "2026-12-23",
      "skipped": "merge",
      "subject": "Merge pull request #5 from LLC-Technologies-Collier/release/v0.018"
-    },
-    {
-     "commit": "2927f9d69b9d73d6f2cec69a232da62fbdc4cfe9",
-     "date": "2026-12-24",
-     "subject": "docs(Changes): add unreleased {{$NEXT}} entries"
-    },
-    {
-     "commit": "66c1ec7cc5833dadda2f0cb6d58338b2b59a9318",
-     "date": "2026-12-24",
-     "subject": "release: v0.018"
-    },
-    {
-     "commit": "f3cae15278ed8a8e7ab7089708c88fabcf516d22",
-     "date": "2026-12-24",
-     "subject": "chore: apply PDLPorters review hygiene (tests, pdldoc_add, ndarray wording, CI)"
-    },
-    {
-     "commit": "d9119c16c4afe531dab289f38ce115d564b93c60",
-     "date": "2026-12-21",
-     "subject": "chore: bump version to 0.017 and update Changes"
-    },
-    {
-     "commit": "7b4e7f22d0530fe199e51cc23ee17211c8dd71b3",
-     "date": "2026-12-21",
-     "subject": "chore: add missing files to MANIFEST"
-    },
-    {
-     "commit": "722c8db2402df0bd17ce6136ae7582bfd840aae0",
-     "date": "2026-12-20",
-     "subject": "feat: wire hdr->{logical_dtype} in rsafetensors, dtypes map in wsafetensors, and reject PDL_IND"
-    },
-    {
-     "commit": "2df8077ac6ee5358fa74cb1e4a0fda09bcc80f6b",
-     "date": "2026-12-20",
-     "subject": "feat: add low-precision logical_dtype map and upcast_float option to rsafetensors"
-    },
-    {
-     "commit": "e7d8df604b9e941c32ba82517978814540274694",
-     "date": "2026-12-11",
-     "subject": "chore: bump version and Changes for release (sync galp 3b6402f5)"
-    },
-    {
-     "commit": "64dcbedb188dd2230c3c9359e29a0e760b26c1b2",
-     "date": "2026-12-10",
-     "subject": "fix: address PR #66 review feedback and trim doc filler"
-    },
-    {
-     "commit": "e4ce453eebdd561e9a4cbcd630e9839bcd1d630a",
-     "date": "2026-12-09",
-     "skipped": "ci",
-     "subject": "Fix CI workflow (setup-perl / docker-verify COPY . .)"
-    },
-    {
-     "commit": "0e27930344ea28076cade1bd2432e6c509a7e0df",
-     "date": "2026-12-09",
-     "subject": "Sync Wave 1 RFC v6 updates from galp/PDL"
-    },
-    {
-     "commit": "bf232ba39adcfeae11ec89dfc18b70aced13705f",
-     "date": "2026-12-07",
-     "skipped": "merge",
-     "subject": "Merge pull request #2 from LLC-Technologies-Collier/chore/sync-galp-bump"
-    },
-    {
-     "commit": "318bd92501753c10ad011a3639a2b4c277a6e11d",
-     "date": "2026-12-07",
-     "subject": "chore: sync updates and bump version to 0.013 from google-auth-library-perl"
-    },
-    {
-     "commit": "bbaa0f85c2fc8b92678fae85223836937fcd2a7d",
-     "date": "2026-12-01",
-     "skipped": "merge",
-     "subject": "Merge pull request #1 from LLC-Technologies-Collier/chore/pdl562-hardening"
-    },
-    {
-     "commit": "f61d2d9a0ecaee69bd729a2e5c237316895be5ae",
-     "date": "2026-12-01",
-     "subject": "Bump version to 0.012"
-    },
-    {
-     "commit": "8c677d602f5fcbc38c313540fe02ded4bb9c6f5a",
-     "date": "2026-12-01",
-     "subject": "Security hardening: bounds/null/overflow/validation checks"
-    },
-    {
-     "commit": "41a379cf04bc25a83bfa377ce713a6ec164c4678",
-     "date": "2026-11-30",
-     "subject": "docs: avoid leading-dot line wrap in DESCRIPTION for Debian/lintian"
-    },
-    {
-     "commit": "8cf05ce5bded5cb3e375c6a4f5cf5b0539265e62",
-     "date": "2026-11-25",
-     "subject": "ci: add PDL satellite GHA workflow and hooks"
-    },
-    {
-     "commit": "3bf48e1d92474e6aee3b444094513e160851aac8",
-     "date": "2026-11-25",
-     "subject": "test: add negative and edge-case tests"
-    },
-    {
-     "commit": "e92405ae9850c9ed19548fbddbd5779f722e659f",
-     "date": "2026-11-25",
-     "subject": "docs: add =head1 TYPES POD, Changes, and 0.011 bump"
-    },
-    {
-     "commit": "2cbeb15bb6ea3bc24eb3d6f94587b9e107f06dad",
-     "date": "2026-11-25",
-     "subject": "build: harden Makefile.PL and native dep checks"
-    },
-    {
-     "commit": "dae1dd24a1617c012acfcb28e8568daafc7d05d2",
-     "date": "2026-11-24",
-     "subject": "chore(pdl): bump all 12 PDL ML/IO distributions to 3-decimal version 0.011"
-    },
-    {
-     "commit": "d9a5e6a328cd6718b6b3b3b2723111120407cf98",
-     "date": "2026-11-24",
-     "subject": "feat(pdl): add Safetensors, GGUF, ML-Preprocess, ML-Metrics, Tokenizers, SentencePiece, and Llama"
     }
    ],
-   "count": 20,
+   "count": 0,
    "distribution": true,
    "head": "befceb49ec5c243ae0a3c7b3be048347b3d4625a",
+   "tag": "0.018",
+   "tag_date": "2026-12-27",
    "url": "https://github.com/PDLPorters/PDL-IO-Safetensors"
   },
   "PDL-ML": {
@@ -2811,192 +1947,13 @@
      "commit": "501257b2725b87c692d5ccf8452bf5bad1331c1e",
      "date": "2026-12-24",
      "subject": "docs: add DESIGN DISCUSSION section pointing to GitHub Discussions"
-    },
-    {
-     "commit": "d52171445f8a2d31584c61035ab38619e0d86430",
-     "date": "2026-12-24",
-     "subject": "release: v0.006"
-    },
-    {
-     "commit": "70befee12639ec754a0bee2e4f36ad4778d2729e",
-     "date": "2026-12-24",
-     "subject": "docs: replace 'facade' with 'interface' across README, POD, and tests"
-    },
-    {
-     "commit": "2cf9503c2a66bd1c5ddf5a6902c3ecb31b3f6a07",
-     "date": "2026-12-24",
-     "subject": "docs: update copyright notice to Google LLC and contributors"
-    },
-    {
-     "commit": "3fedd65ffb8f4c2b4d7d150fc0c229f2cbff4e27",
-     "date": "2026-12-24",
-     "subject": "maint: add reproducible benchmark scripts"
-    },
-    {
-     "commit": "92e273be37dfad62693c34185d8ba2da7375eb32",
-     "date": "2026-12-24",
-     "subject": "docs: publish public-safe pdl-ecosystem skill"
-    },
-    {
-     "commit": "71c447978efc754428c523f9099f88054bcff665",
-     "date": "2026-12-24",
-     "subject": "release: v0.005"
-    },
-    {
-     "commit": "7116759c934d34dc08b66fbd0db6a748489e117f",
-     "date": "2026-12-24",
-     "subject": "docs(Changes): add unreleased {{$NEXT}} entries"
-    },
-    {
-     "commit": "24180d94f7c2f37f8958f84dbd26eeabf1b04705",
-     "date": "2026-12-24",
-     "subject": "ci(windows): place C:\\msys64\\usr\\bin after System32 in PATH for native tar.exe"
-    },
-    {
-     "commit": "bdcde73e0f9cf71f4a4e06b21bd2c2e03b259df5",
-     "date": "2026-12-24",
-     "subject": "ci(windows): add git+OpenMP to base image and sync MSYS2 runtime DLLs in full image"
-    },
-    {
-     "commit": "0d85f9e3de5a6a98229020e20b76f580b0a02a89",
-     "date": "2026-12-24",
-     "subject": "ci(windows): base 5.42-pdl on Docker Hub and pre-install Alien::* wrappers"
-    },
-    {
-     "commit": "84ce73e53ce59597ca18fee8b241599be3a00c34",
-     "date": "2026-12-24",
-     "subject": "chore(maint): add Fedora Rawhide downstream step to release-dist.pl"
-    },
-    {
-     "commit": "6f211739ead6e56b03c83ba3aa7d94ad9e2ce65c",
-     "date": "2026-12-24",
-     "skipped": "ci",
-     "subject": "ci(windows): pull cjacgoog/pdl-ml-ci-windows:5.42-pdl-base from Docker Hub"
-    },
-    {
-     "commit": "1148a87ac5f5d29eec9b427db6cf944d3cc93bf5",
-     "date": "2026-12-24",
-     "subject": "chore(maint): add reusable release-dist.pl with CI and disttest gates"
-    },
-    {
-     "commit": "ffa7e1b27a162ba7be3ed3eb2698052fa7e98847",
-     "date": "2026-12-24",
-     "skipped": "ci",
-     "subject": "ci(windows): invoke docker run directly on windows-2022 runner"
-    },
-    {
-     "commit": "32a458e799931d92e8fb4ea0b74c482915047f3f",
-     "date": "2026-12-24",
-     "skipped": "ci",
-     "subject": "ci(windows): run windows-ci inside pdl-ml-ci-windows:5.42-pdl-base container"
-    },
-    {
-     "commit": "afb96b6e3a3f520ab004c8e4e158785b8ff91e98",
-     "date": "2026-12-24",
-     "subject": "ci(windows): add 5.42-pdl-base Dockerfile and layer 5.42-pdl on top"
-    },
-    {
-     "commit": "5e25f3cc384f9a56ac7e70fb2093874012038906",
-     "date": "2026-12-24",
-     "subject": "ci(win32): fix Strawberry Perl 5.42.3.2 PDL release tag (SP_54232_64bit)"
-    },
-    {
-     "commit": "f96b90da6e177fe96b03e4a8297c667704e88339",
-     "date": "2026-12-24",
-     "subject": "ci(win32): fix Strawberry Perl 5.42.3.2 PDL release tag (SP_54232_64bit)"
-    },
-    {
-     "commit": "0be317f1e76c58575451c6d23ffda1bcba25ca48",
-     "date": "2026-12-24",
-     "subject": "ci(win32): add pre-baked Strawberry Perl PDL + SDKs Windows container image"
-    },
-    {
-     "commit": "44dc27707a1a6b50cf39e00f5fe93aa85af3f25c",
-     "date": "2026-12-24",
-     "skipped": "ci",
-     "subject": "ci(win32): use cached Strawberry Perl 5.42.3.2 PDL edition"
-    },
-    {
-     "commit": "2d69ce3bd6d0c2a03ada080ae35647986665d796",
-     "date": "2026-12-24",
-     "skipped": "ci",
-     "subject": "ci(win32): add windows-latest Strawberry Perl job"
-    },
-    {
-     "commit": "b0af5691b40cc9981ccb1cc4c74a0708b9ef8dd4",
-     "date": "2026-12-24",
-     "subject": "docs: remove stale PDL_USE_SYSTEM_LIBS mention from README"
-    },
-    {
-     "commit": "a0ba6d366c08efd1fb61374484e4ae32986104b4",
-     "date": "2026-12-21",
-     "subject": "chore: bump version to 0.005 and update Changes"
-    },
-    {
-     "commit": "f60118a7c71a0509bf07fad84e0b932ffbd0cc85",
-     "date": "2026-12-20",
-     "subject": "ci: add maint/verify-readme Dockerfiles for debian, rocky, and ubuntu"
-    },
-    {
-     "commit": "24a8a92e66f380be86541397fbb63fb6eef8e69d",
-     "date": "2026-12-20",
-     "subject": "feat: add is_ndarray_backend_compliant and is_checkpoint_compatible to Test::PDL::ML"
-    },
-    {
-     "commit": "15ab4f9941e2af7127ff5ef2ed3ebfd4e5536e37",
-     "date": "2026-12-19",
-     "subject": "chore: sync PR #95 release updates from google-auth-library-perl"
-    },
-    {
-     "commit": "98005199d9544ca3f0314f0b94e30e4374ce2173",
-     "date": "2026-12-11",
-     "subject": "chore: bump version and Changes for release (sync galp 3b6402f5)"
-    },
-    {
-     "commit": "76a556626c461051f398e857a11523193f8ac462",
-     "date": "2026-12-10",
-     "subject": "sync: ingest galp PR #71 cross-distro fixes (7a0f89b3)"
-    },
-    {
-     "commit": "b20445398636cca017251eed69cbbf7939684552",
-     "date": "2026-12-10",
-     "subject": "fix: address PR #66 review feedback and trim doc filler"
-    },
-    {
-     "commit": "ce729648e1f84ad5cb323cf352dc59bf9dda2d74",
-     "date": "2026-12-09",
-     "skipped": "ci",
-     "subject": "Fix CI workflow (setup-perl / docker-verify COPY . .)"
-    },
-    {
-     "commit": "b71e3cba971096e4595f42c27aaf57b5398d168f",
-     "date": "2026-12-09",
-     "subject": "Sync Wave 1 RFC v6 updates from galp/PDL"
-    },
-    {
-     "commit": "63dde6d04ed691c88fe25ab2e1f766dcf10f8419",
-     "date": "2026-12-08",
-     "subject": "Add pre-commit and pre-push hooks and skip dot-git in MANIFEST.SKIP"
-    },
-    {
-     "commit": "ec29e51433a1c93cb32f7fc135b3a2844f12b9a3",
-     "date": "2026-12-08",
-     "subject": "Register PDL::ML docs with pdldoc via PDL::Core::Dev::pdldoc_add"
-    },
-    {
-     "commit": "a58596cc3fdf80f088509c7c99c7e11f9a1f8293",
-     "date": "2026-12-08",
-     "subject": "Support npu and npu:N device specifiers in PDL::ML"
-    },
-    {
-     "commit": "b22a93e16ab1fdc61745e4c4778a318c595b9c97",
-     "date": "2026-12-08",
-     "subject": "Initial PDL-ML 0.001 distribution"
     }
    ],
-   "count": 36,
+   "count": 7,
    "distribution": true,
    "head": "9bfc7ab50a7abb6597e0edd06c52562a374731f6",
+   "tag": "0.006",
+   "tag_date": "2026-12-27",
    "url": "https://github.com/PDLPorters/PDL-ML"
   },
   "PDL-ML-A2A": {
@@ -3010,36 +1967,13 @@
      "commit": "537840b2848c5e5d6ee9dda2c4d2b16258e73166",
      "date": "2026-12-24",
      "subject": "ci: add Perl::Critic, LICENSE, and C/XS static analysis + ASan/UBSan checks"
-    },
-    {
-     "commit": "a8eecdffb556f2acccbc9e72c5138ce62f3073d9",
-     "date": "2026-12-24",
-     "subject": "release: v0.002"
-    },
-    {
-     "commit": "8bdea1be2a76e3c89d2cd2c94e125a8a01bbd54d",
-     "date": "2026-12-23",
-     "subject": "docs(Changes): add unreleased {{$NEXT}} entries"
-    },
-    {
-     "commit": "b40167d4eac9906b2f21797a11750df6f8543134",
-     "date": "2026-12-22",
-     "subject": "chore: apply PDLPorters review hygiene (tests, pdldoc_add, ndarray wording, CI)"
-    },
-    {
-     "commit": "c9a667f6cf1fe3cfd540baf8604d306ff9a282ad",
-     "date": "2026-12-19",
-     "subject": "Initial PDL-ML-A2A 0.001 release from google-auth-library-perl"
-    },
-    {
-     "commit": "42d881f4f82dd57595d7e259e8b2f5fe29e457b0",
-     "date": "2026-12-12",
-     "subject": "Initial commit"
     }
    ],
-   "count": 7,
+   "count": 2,
    "distribution": true,
    "head": "7bdb0253c7ed53e9350d67f593d98e1f27b824c6",
+   "tag": "0.002",
+   "tag_date": "2026-12-27",
    "url": "https://github.com/PDLPorters/PDL-ML-A2A"
   },
   "PDL-ML-Agent": {
@@ -3075,31 +2009,13 @@
      "commit": "4b10020ca520ddf503d4f01d76b9beac8b03d6d4",
      "date": "2026-12-22",
      "subject": "chore: apply PDLPorters review hygiene (tests, pdldoc_add, ndarray wording, CI)"
-    },
-    {
-     "commit": "d8f12bef040ed87103754060a810b7d3d9b8ec27",
-     "date": "2026-12-21",
-     "subject": "chore: bump version to 0.002 and update Changes"
-    },
-    {
-     "commit": "e48b1832c7ff0c514853898740a18922c28a30a9",
-     "date": "2026-12-19",
-     "subject": "fix(windows): portable path separators, symlink skip, and stdio child script"
-    },
-    {
-     "commit": "a072901c118a296789adf3bde84d064080589766",
-     "date": "2026-12-19",
-     "subject": "Initial PDL-ML-Agent 0.001 release from google-auth-library-perl"
-    },
-    {
-     "commit": "5190ae9e1fadfacb66275a8a0c4d3bc77bb99b83",
-     "date": "2026-12-12",
-     "subject": "Initial commit"
     }
    ],
-   "count": 8,
+   "count": 4,
    "distribution": true,
    "head": "62002c1a3ce836502e3b9da33f35c95c27c06588",
+   "tag": "0.002",
+   "tag_date": "2026-12-27",
    "url": "https://github.com/PDLPorters/PDL-ML-Agent"
   },
   "PDL-ML-Dataset": {
@@ -3125,36 +2041,13 @@
      "date": "2026-12-25",
      "skipped": "ci",
      "subject": "ci: add issue-notify workflow"
-    },
-    {
-     "commit": "190da02ac71119fa390b4a57269c398702b43b5a",
-     "date": "2026-12-24",
-     "subject": "release: v0.002"
-    },
-    {
-     "commit": "c244182d3dc62bafa5a0db153c06fed34cb30df0",
-     "date": "2026-12-23",
-     "subject": "docs(Changes): add unreleased {{$NEXT}} entries"
-    },
-    {
-     "commit": "3557480a4ecb4a16d32d60b3263b663135d96d2b",
-     "date": "2026-12-22",
-     "subject": "chore: apply PDLPorters review hygiene (tests, pdldoc_add, ndarray wording, CI)"
-    },
-    {
-     "commit": "d0807cb06861a45b9ec736219c8e19ad38b4e790",
-     "date": "2026-12-19",
-     "subject": "Initial PDL-ML-Dataset 0.001 release from google-auth-library-perl"
-    },
-    {
-     "commit": "c147fda5dfccf29227a0f78f5343b8196e4f30e4",
-     "date": "2026-12-12",
-     "subject": "Initial commit"
     }
    ],
-   "count": 7,
+   "count": 2,
    "distribution": true,
    "head": "0c28dcd6ef3e96e78af6bfe917891c01089d070d",
+   "tag": "0.002",
+   "tag_date": "2026-12-27",
    "url": "https://github.com/PDLPorters/PDL-ML-Dataset"
   },
   "PDL-ML-Engine-LibTorch": {
@@ -3179,245 +2072,22 @@
      "commit": "bb42a5b3c262e637155af05b36de68dc74c0f8f3",
      "date": "2026-12-24",
      "subject": "docs: update copyright notice to Google LLC and contributors"
-    },
-    {
-     "commit": "fca51c28b1a74413923bf9536a395a3676f95b15",
-     "date": "2026-12-24",
-     "subject": "release: v0.017"
-    },
-    {
-     "commit": "982700308ee286a2b4b5d427cc233a44c6043781",
-     "date": "2026-12-23",
-     "subject": "docs(Changes): add unreleased {{$NEXT}} entries"
-    },
-    {
-     "commit": "9ee280378150ebb7eb71f073de97b71b8bf5ef8b",
-     "date": "2026-12-23",
-     "skipped": "ci",
-     "subject": "ci(windows): install PDL::ML for t/02-compliance.t"
-    },
-    {
-     "commit": "9bbc17c8388f77713be9a13543e29a1c2101774d",
-     "date": "2026-12-23",
-     "skipped": "ci",
-     "subject": "ci(windows): install Alien::LibTorch configure dep before cpanm --installdeps"
-    },
-    {
-     "commit": "b499668e5d8281dd5ac910cd0861a78a5346df9c",
-     "date": "2026-12-23",
-     "skipped": "ci",
-     "subject": "ci(windows): run windows-ci in cjacgoog/pdl-ml-ci-windows:5.42-pdl"
-    },
-    {
-     "commit": "4e8d220dc111c346b3f817eed7655eebceda1633",
-     "date": "2026-12-22",
-     "skipped": "ci",
-     "subject": "ci(win32): use cached Strawberry Perl 5.42.3.2 PDL edition"
-    },
-    {
-     "commit": "93cccae729438e3238ff04d78ccff5a41a17d3a4",
-     "date": "2026-12-22",
-     "skipped": "ci",
-     "subject": "ci: fix workflow configure deps, optional xt guard, and fork irc-notify"
-    },
-    {
-     "commit": "7a9d19d4807d934c7e7256ee040281476065fcf7",
-     "date": "2026-12-22",
-     "subject": "feat(win32): MSVC extern \"C\" bridge DLL, docs, and CI workflow"
-    },
-    {
-     "commit": "c8a0af5f885054fc332393441f766008eadff586",
-     "date": "2026-12-22",
-     "subject": "Accept device => 'mps' in load()"
-    },
-    {
-     "commit": "f4d5389effb61b94912fdd6bb21728fbe29acf9c",
-     "date": "2026-12-22",
-     "subject": "Fix dtype codes in run() after the bridge enum change"
-    },
-    {
-     "commit": "89d8a92c3f7a1e3c9175683136430914b7dce9b4",
-     "date": "2026-12-22",
-     "subject": "chore: apply PDLPorters review hygiene (tests, pdldoc_add, ndarray wording, CI)"
-    },
-    {
-     "commit": "21a546fd1d15e7992c6219ef23f827e631109514",
-     "date": "2026-12-21",
-     "subject": "chore: add missing files to MANIFEST"
-    },
-    {
-     "commit": "e03285ed70384ae183502f73ee57e0d583f89ea4",
-     "date": "2026-12-20",
-     "subject": "Wire Tensor::to_dtype() to native LibTorch .to(ScalarType)"
-    },
-    {
-     "commit": "167e6d7373c40a53bb890c671ddbc9ebd2ec65f2",
-     "date": "2026-12-20",
-     "subject": "docs: document matched CUDA LibTorch build, --no-as-needed, and LD_LIBRARY_PATH"
-    },
-    {
-     "commit": "a1789c50ee5dce742a65a9c1b0f4225445a98c8e",
-     "date": "2026-12-20",
-     "subject": "build: link -ltorch_cuda with --no-as-needed when libtorch_cuda is present"
-    },
-    {
-     "commit": "21113552cabff931258eeffa098b42d3c3b2881d",
-     "date": "2026-12-20",
-     "subject": "fix: guard pdl_torch_has_cuda/has_mps against LibTorch 2.12 c10::Error"
-    },
-    {
-     "commit": "d069713227e42b01ec5445acbfcab71e2b86b1f5",
-     "date": "2026-12-20",
-     "subject": "fix: align C++ libtorch_bridge.cc dtype enum with PDL-ordered 0..9 enum"
-    },
-    {
-     "commit": "504fa108d4c4519aad6ed00324a4d56cd6c09652",
-     "date": "2026-12-20",
-     "subject": "feat: add PDL-ordered dtypes, PDL_IND rejection, to_dtype, LoRA save/load, and NDArray backend"
-    },
-    {
-     "commit": "5e29c1839408e918f20dc974668280dca89ba455",
-     "date": "2026-12-19",
-     "skipped": "ci",
-     "subject": "ci: add PDL::ML to dist-perl-deps-configure for Test::PDL::ML"
-    },
-    {
-     "commit": "abda66e7eb5483e93bdcd397ffdbab66baac4172",
-     "date": "2026-12-19",
-     "skipped": "ci",
-     "subject": "ci: add PDL to dist-perl-deps-configure"
-    },
-    {
-     "commit": "e08944c6ecef8e06a786b9620549788207c205f3",
-     "date": "2026-12-19",
-     "skipped": "empty",
-     "subject": "ci: trigger fork GHA workflow"
-    },
-    {
-     "commit": "f0413f1a7e0f15d3bb21562a662723c96520715f",
-     "date": "2026-12-19",
-     "subject": "chore: sync PR #95 release updates from google-auth-library-perl"
-    },
-    {
-     "commit": "7e6acb175ae17563a59c2aad0e2f587aa43b79cf",
-     "date": "2026-12-11",
-     "subject": "chore: bump version and Changes for release (sync galp 3b6402f5)"
-    },
-    {
-     "commit": "495b99a055076a277f7223d62adb7d42a667e5cb",
-     "date": "2026-12-10",
-     "subject": "sync: ingest galp PR #71 cross-distro fixes (7a0f89b3)"
-    },
-    {
-     "commit": "0b217dbed0cfc1182b4784bef5afeb66eb0d5670",
-     "date": "2026-12-10",
-     "subject": "sync: ingest galp PR #69 review & audit fixes (37f85c13)"
-    },
-    {
-     "commit": "e33498ba9a55ae707971f4dc57af6ad8afe4bc41",
-     "date": "2026-12-10",
-     "subject": "fix: address PR #66 review feedback and trim doc filler"
-    },
-    {
-     "commit": "2bb173809b3c0375d1fa0d13888b95b54d5c8e87",
-     "date": "2026-12-09",
-     "subject": "Sync Wave 1 RFC v6 updates from galp/PDL"
-    },
-    {
-     "commit": "e14152ac358cbf8caf71fda4e87cdd0452929eec",
-     "date": "2026-12-01",
-     "skipped": "merge",
-     "subject": "Merge pull request #1 from PDLPorters/feat/initial"
-    },
-    {
-     "commit": "8d5a3b5fe3c4a8fb3057ae7c91869f056b9935fd",
-     "date": "2026-12-01",
-     "subject": "Bump version to 0.012"
-    },
-    {
-     "commit": "754712f39be4d03e147c7d734d7cced1bca0b71e",
-     "date": "2026-12-01",
-     "skipped": "ci",
-     "subject": "CI: add ExtUtils::CppGuess and Alien::LibTorch to dist-perl-deps-configure"
-    },
-    {
-     "commit": "09e3054b71b184356652fad39ce0e51608bd3f37",
-     "date": "2026-12-01",
-     "subject": "Implement C++/XS bindings and PDL tensor bridge"
-    },
-    {
-     "commit": "0f5216c575392a01f32100b31cb6565f30747094",
-     "date": "2026-12-01",
-     "subject": "Initial PDL-ML-Engine-LibTorch distribution scaffold"
-    },
-    {
-     "commit": "74cc14dc17d76638ba74c1cb749b814000edaf37",
-     "date": "2026-12-01",
-     "subject": "Initial commit"
     }
    ],
-   "count": 26,
+   "count": 3,
    "distribution": true,
    "head": "80843d19c6daaa0acf7ef932e8a0857039dd9702",
+   "tag": "0.017",
+   "tag_date": "2026-12-27",
    "url": "https://github.com/PDLPorters/PDL-ML-Engine-LibTorch"
   },
   "PDL-ML-Engine-LiteRT": {
-   "commits": [
-    {
-     "commit": "1f53b2671c7b72d555c531847eb69e08a80cfded",
-     "date": "2026-12-11",
-     "subject": "chore: bump version and Changes for release (sync galp 3b6402f5)"
-    },
-    {
-     "commit": "620460d61ed11ec7d35b46e3b393104dfea40b43",
-     "date": "2026-12-10",
-     "subject": "sync: ingest galp PR #69 review & audit fixes (37f85c13)"
-    },
-    {
-     "commit": "fb22bce3aea3a8bcfa60b3f692fdb55031be6c61",
-     "date": "2026-12-10",
-     "subject": "fix: address PR #66 review feedback and trim doc filler"
-    },
-    {
-     "commit": "b7a5efaa21c70be2be9c0a69cbc0d483e070a187",
-     "date": "2026-12-09",
-     "subject": "Sync Wave 1 RFC v6 updates from galp/PDL"
-    },
-    {
-     "commit": "52e46a1a0815a07c4e2cb2a6af3341641a9b67ab",
-     "date": "2026-12-01",
-     "skipped": "merge",
-     "subject": "Merge pull request #1 from PDLPorters/feat/initial"
-    },
-    {
-     "commit": "752fc220eb6219644dd899608ec4e4e1697d0ec9",
-     "date": "2026-12-01",
-     "subject": "Bump version to 0.012"
-    },
-    {
-     "commit": "84c028e4bafbf8b99d2fa4d4f4f4049e4f8b1dab",
-     "date": "2026-12-01",
-     "subject": "Security hardening: bounds/null/overflow/validation checks"
-    },
-    {
-     "commit": "dc517c6c0150b5fc486bc546a5b85ef6eb2cba01",
-     "date": "2026-12-01",
-     "subject": "Implement C++/XS bindings and PDL tensor bridge"
-    },
-    {
-     "commit": "d3debc53da110dc29c83faff5e8741a83f1774c2",
-     "date": "2026-12-01",
-     "subject": "Initial PDL-ML-Engine-LiteRT distribution scaffold"
-    },
-    {
-     "commit": "973ad19f975e06a16f1e0024356405a59b81be54",
-     "date": "2026-12-01",
-     "subject": "Initial commit"
-    }
-   ],
-   "count": 9,
+   "commits": [],
+   "count": 0,
    "distribution": true,
    "head": "1f53b2671c7b72d555c531847eb69e08a80cfded",
+   "tag": "0.015",
+   "tag_date": "2026-12-27",
    "url": "https://github.com/PDLPorters/PDL-ML-Engine-LiteRT"
   },
   "PDL-ML-Engine-MLPack": {
@@ -3498,152 +2168,13 @@
      "commit": "9935f6c47d68fd85199bdd78221e09398497fb56",
      "date": "2026-12-24",
      "subject": "chore: apply PDLPorters review hygiene (tests, pdldoc_add, ndarray wording, CI)"
-    },
-    {
-     "commit": "4a89726959eef63af9dc31bb50af11798233c6fa",
-     "date": "2026-12-21",
-     "subject": "chore: bump version to 0.018 and update Changes"
-    },
-    {
-     "commit": "cc49634432f9b01040c77ab15c4277bfbff0ebf3",
-     "date": "2026-12-21",
-     "subject": "chore: add missing files to MANIFEST"
-    },
-    {
-     "commit": "976be5f2cdd85d3d38ebd705cea9968ec84eb451",
-     "date": "2026-12-20",
-     "subject": "build: remove PDL_USE_SYSTEM_LIBS override from Makefile.PL"
-    },
-    {
-     "commit": "9abf94b5270422efc03c04628f49dc3833b87862",
-     "date": "2026-12-11",
-     "subject": "chore: bump version and Changes for release (sync galp 3b6402f5)"
-    },
-    {
-     "commit": "bb6f6f0849990b9d43976e66d7038cd40b9fb625",
-     "date": "2026-12-10",
-     "subject": "fix(MLPack): omit read-only Intercept() assignment on MLPack < 4.0"
-    },
-    {
-     "commit": "a4b4770466e7344aa9670b9c40134a0a0c1b0b33",
-     "date": "2026-12-10",
-     "subject": "fix(MLPack): use Armadillo binary serialization for MLPack < 4.0 (Ubuntu 22.04)"
-    },
-    {
-     "commit": "1bec4d0bc6fa03cd177fd1603c6f794e3e977a0e",
-     "date": "2026-12-10",
-     "subject": "sync: ingest galp PR #71 cross-distro fixes (7a0f89b3)"
-    },
-    {
-     "commit": "1a19eaec37f79017e7d561f93ce7da46d0f86fe1",
-     "date": "2026-12-10",
-     "subject": "sync: ingest galp PR #69 review & audit fixes (37f85c13)"
-    },
-    {
-     "commit": "a083563a6a759f9c44d92deabdea0d62e046463f",
-     "date": "2026-12-10",
-     "subject": "fix: address PR #66 review feedback and trim doc filler"
-    },
-    {
-     "commit": "0151d46e1ca3bbc2b95cd7d5f9ca55f7b8e44321",
-     "date": "2026-12-07",
-     "skipped": "merge",
-     "subject": "Merge pull request #4 from LLC-Technologies-Collier/chore/sync-galp-bump"
-    },
-    {
-     "commit": "9f3fc31a708f75a94ebc456040d920fa684f657c",
-     "date": "2026-12-07",
-     "subject": "docs(ci): sync README.md and maint/verify-readme/Dockerfile.debian (libcrypt-dev / cppguess)"
-    },
-    {
-     "commit": "4f6bd0906e24f646990916bd53d46141817bd029",
-     "date": "2026-12-07",
-     "subject": "chore: sync updates and bump version to 0.015 from google-auth-library-perl"
-    },
-    {
-     "commit": "505b3d94ddb5a94944dabad84c90ab9589ba9d65",
-     "date": "2026-12-06",
-     "skipped": "merge",
-     "subject": "Merge pull request #3 from LLC-Technologies-Collier/ci/debian-armhf"
-    },
-    {
-     "commit": "561f9a666138a6e6b4f28be77ffb67019cee6180",
-     "date": "2026-12-06",
-     "skipped": "ci",
-     "subject": "ci: add blocking Debian sid (amd64, arm64) and trixie/forky/sid (armhf) CI jobs"
-    },
-    {
-     "commit": "094694f97a49273146dfd3c0c14a604d3c83a3a1",
-     "date": "2026-12-06",
-     "subject": "fix: guard stripped dr_mp3.h via __has_include for Debian sid mlpack 4.8"
-    },
-    {
-     "commit": "7df09c15f52b287b2560b51e2ef1913c7964e7fb",
-     "date": "2026-12-06",
-     "skipped": "merge",
-     "subject": "Merge pull request #2 from LLC-Technologies-Collier/feat/pkg-config-fallback"
-    },
-    {
-     "commit": "94e2c1b7a52e8e46b7490ab23caf388c0d6314aa",
-     "date": "2026-12-06",
-     "subject": "Prefer system pkg-config before Alien::* and exit 0 (NA) if unavailable (0.013)"
-    },
-    {
-     "commit": "fb3c144c00b99ddcdd31a5f7878d676941e49b06",
-     "date": "2026-12-01",
-     "skipped": "merge",
-     "subject": "Merge pull request #1 from LLC-Technologies-Collier/chore/pdl562-hardening"
-    },
-    {
-     "commit": "9c156df84564335f036fa9229d4ef9930dcda19f",
-     "date": "2026-12-01",
-     "subject": "Bump version to 0.012"
-    },
-    {
-     "commit": "5cbfcb41e0939bf6a7594b300e962f4eea4dc6ae",
-     "date": "2026-12-01",
-     "subject": "Security hardening: bounds/null/overflow/validation checks"
-    },
-    {
-     "commit": "8c38fbb1d63d276de88842b65bd01cd19c427bc4",
-     "date": "2026-12-01",
-     "subject": "build: use Alien::* for native library flags in Makefile.PL and CI"
-    },
-    {
-     "commit": "f04f0cd1bb5f37d52d7507f41e3a4c67d23ae95b",
-     "date": "2026-11-30",
-     "skipped": "ci",
-     "subject": "ci: use PDLPorters/devops install-dep-* action"
-    },
-    {
-     "commit": "ad30b5201bacf73ef22b81b6ccf7d90b65b2d63b",
-     "date": "2026-11-25",
-     "subject": "docs: add Copyright 2026 Google LLC notice"
-    },
-    {
-     "commit": "e1e747e57b169103515038f4f518c19e6fc8b570",
-     "date": "2026-11-25",
-     "subject": "ci: add PDL satellite GHA workflow and hooks"
-    },
-    {
-     "commit": "88af28c311ad496a0f6d89ea62a699c57dbbace3",
-     "date": "2026-11-25",
-     "subject": "build: harden Makefile.PL and native dep checks"
-    },
-    {
-     "commit": "e85e56ed69381d0eabbf9c345d29509898ad08b5",
-     "date": "2026-11-24",
-     "subject": "chore(pdl): bump all 12 PDL ML/IO distributions to 3-decimal version 0.011"
-    },
-    {
-     "commit": "48ec78de64d0d7975bd1643c8b643c308b2d38c5",
-     "date": "2026-11-24",
-     "subject": "refactor(pdl): rename to PDL::ML::*/PDL::IO::* hierarchy, use XSMULTI, hard-depend ExtUtils::CppGuess, add TYPES POD"
     }
    ],
-   "count": 28,
+   "count": 7,
    "distribution": true,
    "head": "900129c9d95eda7728761544e6779ce4ba336d63",
+   "tag": "0.018",
+   "tag_date": "2026-12-27",
    "url": "https://github.com/PDLPorters/PDL-ML-Engine-MLPack"
   },
   "PDL-ML-Engine-ONNX": {
@@ -3739,418 +2270,40 @@
      "commit": "15aa987cb7f95d92bd7ca828744d4f5f47c442f2",
      "date": "2026-12-22",
      "subject": "CoreML EP: use the string-option API only on ONNX Runtime 1.21+"
-    },
-    {
-     "commit": "7f08f5bd59aba682fdb3e21d4ce9ee5ffd464da9",
-     "date": "2026-12-21",
-     "subject": "chore: bump version to 0.018 and update Changes"
-    },
-    {
-     "commit": "a6050c7a3f7d04fdbb2a3eadc058acbe36d21347",
-     "date": "2026-12-21",
-     "subject": "feat: expose CoreML EP options via SessionOptionsAppendExecutionProvider"
-    },
-    {
-     "commit": "1b1589a719ec35cdc74f4d4c401dd4e22316b72b",
-     "date": "2026-12-21",
-     "subject": "feat: add run_dlpack() to PDL::ML::Engine::ONNX"
-    },
-    {
-     "commit": "491bc7f9a80f0fa29290109a6478f82003905a1c",
-     "date": "2026-12-21",
-     "skipped": "merge",
-     "subject": "Merge pull request #6 from goosh-gh/coreml-mlprogram"
-    },
-    {
-     "commit": "15f216f267e9e9aa63e67f14447e3be60a7f96aa",
-     "date": "2026-12-21",
-     "subject": "CoreML EP: use the ML Program model format"
-    },
-    {
-     "commit": "5e18bda8571e618b0d0d4ecce91cbc605dc6eb7a",
-     "date": "2026-12-11",
-     "subject": "chore: bump version and Changes for release (sync galp 3b6402f5)"
-    },
-    {
-     "commit": "42212f37d00b1f3211be5d89a4a2a983006c007f",
-     "date": "2026-12-10",
-     "subject": "sync: ingest galp PR #69 review & audit fixes (37f85c13)"
-    },
-    {
-     "commit": "0a1b05b3935622978b0f3a1f7ec5ffdf7bed765a",
-     "date": "2026-12-10",
-     "subject": "fix: address PR #66 review feedback and trim doc filler"
-    },
-    {
-     "commit": "c6920460cbb1b74e9348efb9d5a4ec07b505c35d",
-     "date": "2026-12-09",
-     "subject": "Depend on Alien::libonnxruntime >= 0.014 (0.016)"
-    },
-    {
-     "commit": "39916f8cd80a47713c2763eb84718e7189a6de53",
-     "date": "2026-12-07",
-     "skipped": "merge",
-     "subject": "Merge pull request #3 from LLC-Technologies-Collier/chore/release-0.014"
-    },
-    {
-     "commit": "d4dd139cc439c40fd6b1dfaa531771a5d707eda4",
-     "date": "2026-12-08",
-     "subject": "chore: release 0.014 (re-release with META.yml/META.json)"
-    },
-    {
-     "commit": "8b5213a38e4d2d42bbe03066ce9625efee54d111",
-     "date": "2026-12-07",
-     "skipped": "merge",
-     "subject": "Merge pull request #2 from LLC-Technologies-Collier/chore/sync-galp-bump"
-    },
-    {
-     "commit": "d1c37d4163b2dc09fc43075a75a9b39b1925ac1a",
-     "date": "2026-12-07",
-     "subject": "docs(ci): sync README.md and maint/verify-readme/Dockerfile.debian (libcrypt-dev / cppguess)"
-    },
-    {
-     "commit": "34cf9410c17496a2c4ae665e135f1c08a55d8198",
-     "date": "2026-12-07",
-     "subject": "chore: sync updates and bump version to 0.013 from google-auth-library-perl"
-    },
-    {
-     "commit": "1edc93b0afb64ff4702483d6043aa492bd70c97d",
-     "date": "2026-12-01",
-     "skipped": "merge",
-     "subject": "Merge pull request #1 from LLC-Technologies-Collier/chore/pdl562-hardening"
-    },
-    {
-     "commit": "a188a24df6f4efa0b340e2dc506ecf3177abd8eb",
-     "date": "2026-12-01",
-     "subject": "Bump version to 0.012"
-    },
-    {
-     "commit": "b08736a4c2bc7ea15fbdb4f6b51f489d22a5dcfd",
-     "date": "2026-12-01",
-     "subject": "build: use Alien::* for native library flags in Makefile.PL and CI"
-    },
-    {
-     "commit": "898ca4fd327a3931c5c2234d00b74327b6953eb3",
-     "date": "2026-11-30",
-     "skipped": "ci",
-     "subject": "ci: use PDLPorters/devops install-dep-* action"
-    },
-    {
-     "commit": "4af5fcab48538c9137a5f6c3e86b22df46d95700",
-     "date": "2026-11-25",
-     "subject": "docs: add Copyright 2026 Google LLC notice"
-    },
-    {
-     "commit": "2cbc91edc6fc4ba47f75c1999ab0c6c480a8026a",
-     "date": "2026-11-25",
-     "subject": "ci: add PDL satellite GHA workflow and hooks"
-    },
-    {
-     "commit": "acfac672e8c9aef508c98386ed512b974031b908",
-     "date": "2026-11-25",
-     "subject": "build: harden Makefile.PL and native dep checks"
-    },
-    {
-     "commit": "f7ec0b048e4c787e2f4ef19ffd764e4738a420d8",
-     "date": "2026-11-24",
-     "subject": "chore(pdl): bump all 12 PDL ML/IO distributions to 3-decimal version 0.011"
-    },
-    {
-     "commit": "1f1fc80bb48e179a1d36e0ba30b4ce18737e2bad",
-     "date": "2026-11-24",
-     "subject": "refactor(pdl): rename to PDL::ML::*/PDL::IO::* hierarchy, use XSMULTI, hard-depend ExtUtils::CppGuess, add TYPES POD"
     }
    ],
-   "count": 28,
+   "count": 10,
    "distribution": true,
    "head": "7d4d74c2e90635884a987bcc51d00b686dfb5d64",
+   "tag": "0.018",
+   "tag_date": "2026-12-27",
    "url": "https://github.com/PDLPorters/PDL-ML-Engine-ONNX"
   },
   "PDL-ML-Engine-TensorRT": {
-   "commits": [
-    {
-     "commit": "6e30c69e4f2bf8c85ac052daae2b34b0777dcbb1",
-     "date": "2026-12-21",
-     "subject": "chore: bump version to 0.016 and update Changes"
-    },
-    {
-     "commit": "50b902f717bcb830f7f99653b195e09ae766fa40",
-     "date": "2026-12-21",
-     "subject": "chore: add missing files to MANIFEST"
-    },
-    {
-     "commit": "1aee2426c536022e1d6c1b7c4fbc745033aaf9a9",
-     "date": "2026-12-20",
-     "subject": "feat: add run_dlpack() to PDL::ML::Engine::TensorRT"
-    },
-    {
-     "commit": "c60afe153da78b3fd25cd338038d76e92f664a74",
-     "date": "2026-12-11",
-     "subject": "chore: bump version and Changes for release (sync galp 3b6402f5)"
-    },
-    {
-     "commit": "64bf85c55cb10da1b3db8459c527f7977f988041",
-     "date": "2026-12-10",
-     "subject": "sync: ingest galp PR #69 review & audit fixes (37f85c13)"
-    },
-    {
-     "commit": "c08e25d76eefcff93569e6c46ca58122e19d29cd",
-     "date": "2026-12-10",
-     "subject": "fix: address PR #66 review feedback and trim doc filler"
-    },
-    {
-     "commit": "37e432b1c92a9ef60e356f7b43a4571120834031",
-     "date": "2026-12-09",
-     "subject": "Sync Wave 1 RFC v6 updates from galp/PDL"
-    },
-    {
-     "commit": "453fc5f764ca534811079dbed2117b0d326b480c",
-     "date": "2026-12-01",
-     "skipped": "merge",
-     "subject": "Merge pull request #1 from PDLPorters/feat/initial"
-    },
-    {
-     "commit": "70e2fe01f9f73e67a724e0886499ab314f251038",
-     "date": "2026-12-01",
-     "subject": "Bump version to 0.012"
-    },
-    {
-     "commit": "bfd5e6f7d488e7f562ddbdfd4a1f7d9456170eb9",
-     "date": "2026-12-01",
-     "subject": "Security hardening: bounds/null/overflow/validation checks"
-    },
-    {
-     "commit": "a10711917b4ef6f1a577087fcb6ca41fec71c19a",
-     "date": "2026-12-01",
-     "subject": "Implement C++/XS bindings and PDL tensor bridge"
-    },
-    {
-     "commit": "ff4af148c8ee0f9bd7e5ed61dd1dd980528e8eda",
-     "date": "2026-12-01",
-     "subject": "Initial PDL-ML-Engine-TensorRT distribution scaffold"
-    },
-    {
-     "commit": "f808d24720c9efb0f6a563743d228838265821a1",
-     "date": "2026-12-01",
-     "subject": "Initial commit"
-    }
-   ],
-   "count": 12,
+   "commits": [],
+   "count": 0,
    "distribution": true,
    "head": "6e30c69e4f2bf8c85ac052daae2b34b0777dcbb1",
+   "tag": "0.016",
+   "tag_date": "2026-12-27",
    "url": "https://github.com/PDLPorters/PDL-ML-Engine-TensorRT"
   },
   "PDL-ML-Engine-TensorRT-EdgeLLM": {
-   "commits": [
-    {
-     "commit": "8e8f874137eaace38d5e37d0ebffeea47e66d4a7",
-     "date": "2026-12-21",
-     "subject": "chore: bump version to 0.017 and update Changes"
-    },
-    {
-     "commit": "cb5d7eabdff39527c77c238f5e204e251a463429",
-     "date": "2026-12-21",
-     "subject": "Call trt_edgellm::loadEdgellmPluginLib() in create and build"
-    },
-    {
-     "commit": "fc22cbb58aab1d6dbd09d1beabf17d6d703b6d72",
-     "date": "2026-12-21",
-     "subject": "Guard LLMBuilderConfig::useTrtNativeOps via C++17 SFINAE for SDK >= 0.12"
-    },
-    {
-     "commit": "22ee8733fbb547cee2ce098fc51a12e7785137af",
-     "date": "2026-12-19",
-     "subject": "chore: sync PR #95 release updates from google-auth-library-perl"
-    },
-    {
-     "commit": "2165d84602ddd4a1c639a3292353717147246946",
-     "date": "2026-12-11",
-     "subject": "chore: bump version and Changes for release (sync galp 3b6402f5)"
-    },
-    {
-     "commit": "17899e24e5a1aca2db368e6c87e98d2fafbc9825",
-     "date": "2026-12-10",
-     "subject": "sync: ingest galp PR #69 review & audit fixes (37f85c13)"
-    },
-    {
-     "commit": "db8dd1fb5c495a4fb3d6fa8a4e089cc116308786",
-     "date": "2026-12-10",
-     "subject": "fix: address PR #66 review feedback and trim doc filler"
-    },
-    {
-     "commit": "1aac3330c020b1ce4ae19f0de84c9a1544abf1cc",
-     "date": "2026-12-09",
-     "subject": "Sync Wave 1 RFC v6 updates from galp/PDL"
-    },
-    {
-     "commit": "34c0f5a727be211a2961d85b2dbad23350a8a102",
-     "date": "2026-12-01",
-     "skipped": "merge",
-     "subject": "Merge pull request #1 from PDLPorters/feat/initial"
-    },
-    {
-     "commit": "c98210e98e8b2d433f2e97f892d657125562d4b9",
-     "date": "2026-12-01",
-     "subject": "Bump version to 0.012"
-    },
-    {
-     "commit": "d979ee0d96a21b26a324531288664801a3e26cbe",
-     "date": "2026-12-01",
-     "subject": "Implement C++/XS bindings and PDL tensor bridge"
-    },
-    {
-     "commit": "f8931f8f24ac417b098b356f8cedb0f8be907630",
-     "date": "2026-12-01",
-     "subject": "Initial PDL-ML-Engine-TensorRT-EdgeLLM distribution scaffold"
-    },
-    {
-     "commit": "b3deddaf3531c9cae6d53753c3c69fe59a0e1d66",
-     "date": "2026-12-01",
-     "subject": "Initial commit"
-    }
-   ],
-   "count": 12,
+   "commits": [],
+   "count": 0,
    "distribution": true,
    "head": "8e8f874137eaace38d5e37d0ebffeea47e66d4a7",
+   "tag": "0.017",
+   "tag_date": "2026-12-27",
    "url": "https://github.com/PDLPorters/PDL-ML-Engine-TensorRT-EdgeLLM"
   },
   "PDL-ML-Engine-XGBoost": {
-   "commits": [
-    {
-     "commit": "5277c60a71f03c0d2a958dc4fb0e607bf95f0019",
-     "date": "2026-12-21",
-     "subject": "chore: bump version to 0.018 and update Changes"
-    },
-    {
-     "commit": "4808a3028abb52c9d11d0ac4fa65cced2923c69b",
-     "date": "2026-12-21",
-     "subject": "fix: use XGBoosterPredictFromDMatrix for XGBoost 3.5+ compatibility"
-    },
-    {
-     "commit": "e0f5291bad2cfcac37f13a908b7be08cc31c6b4c",
-     "date": "2026-12-21",
-     "subject": "chore: add missing files to MANIFEST"
-    },
-    {
-     "commit": "58463bcf472827b5ce0ccd613a153a594b4426cd",
-     "date": "2026-12-20",
-     "subject": "build: remove PDL_USE_SYSTEM_LIBS override from Makefile.PL"
-    },
-    {
-     "commit": "da0b2344025565aa966389ef68cc283a45936e31",
-     "date": "2026-12-11",
-     "subject": "chore: bump version and Changes for release (sync galp 3b6402f5)"
-    },
-    {
-     "commit": "4c42c129b9c15d236c63213c5bd6656297a0d37d",
-     "date": "2026-12-10",
-     "subject": "sync: ingest galp PR #69 review & audit fixes (37f85c13)"
-    },
-    {
-     "commit": "bc10fa04e76804bf1bd222cc7d7e1bb7a0e3fd66",
-     "date": "2026-12-10",
-     "subject": "fix: address PR #66 review feedback and trim doc filler"
-    },
-    {
-     "commit": "bf116ea09894af2911d64f6811baad381ae2745a",
-     "date": "2026-12-07",
-     "skipped": "merge",
-     "subject": "Merge pull request #4 from LLC-Technologies-Collier/chore/sync-galp-bump"
-    },
-    {
-     "commit": "675974c05e6c622a8d0c690aa40f7c6bfa8f6259",
-     "date": "2026-12-07",
-     "subject": "docs(ci): sync README.md and maint/verify-readme/Dockerfile.debian (libcrypt-dev / cppguess)"
-    },
-    {
-     "commit": "21d3a57d199346e14cdc375dcf8d8630b39f6837",
-     "date": "2026-12-07",
-     "subject": "chore: sync updates and bump version to 0.015 from google-auth-library-perl"
-    },
-    {
-     "commit": "72c639b41ac20761d9d504a2accf71cfba74f3d2",
-     "date": "2026-12-06",
-     "skipped": "merge",
-     "subject": "Merge pull request #3 from LLC-Technologies-Collier/ci/debian-armhf"
-    },
-    {
-     "commit": "3de27010d20a617cd4322ce620283112a4f42d4d",
-     "date": "2026-12-06",
-     "skipped": "ci",
-     "subject": "ci: add blocking Debian sid (amd64, arm64) and trixie/forky/sid (armhf) CI jobs"
-    },
-    {
-     "commit": "9eca0873181dac28e3228e673113145831645619",
-     "date": "2026-12-05",
-     "skipped": "merge",
-     "subject": "Merge pull request #2 from LLC-Technologies-Collier/feat/pkg-config-fallback"
-    },
-    {
-     "commit": "cfda595bd1ee5b99d706ae4b8487b2411aa07756",
-     "date": "2026-12-06",
-     "subject": "Release 0.014: CPAN Testers NA exit and portable File::Spec->devnull"
-    },
-    {
-     "commit": "bcab06c24de05a8671f39e83e7c0d9ff05e9348c",
-     "date": "2026-12-05",
-     "subject": "Bump version to 0.013"
-    },
-    {
-     "commit": "695413b9ab25357ac73960356714b248b6f16a2b",
-     "date": "2026-12-05",
-     "subject": "Prefer pkg-config for system libxgboost before falling back to Alien::XGBoost"
-    },
-    {
-     "commit": "a90567547189f0c50d3bf7053664f10b935ed981",
-     "date": "2026-12-01",
-     "skipped": "merge",
-     "subject": "Merge pull request #1 from LLC-Technologies-Collier/chore/pdl562-hardening"
-    },
-    {
-     "commit": "317ea5522ad7506ad232032bf31beba4a2371fab",
-     "date": "2026-12-01",
-     "subject": "Bump version to 0.012"
-    },
-    {
-     "commit": "882f3abc9f873f4a6d6f8c157967c2380f4c8a1f",
-     "date": "2026-12-01",
-     "subject": "build: use Alien::* for native library flags in Makefile.PL and CI"
-    },
-    {
-     "commit": "47cbd493934c4b753658e1e74bc0b755944b372a",
-     "date": "2026-11-30",
-     "subject": "feat: add lib/PDL/Demos/XGBoost.pm for PDL::Demos"
-    },
-    {
-     "commit": "9f7ed81ddbcd03f3b6cbd0294bca8370657847c5",
-     "date": "2026-11-30",
-     "skipped": "ci",
-     "subject": "ci: use PDLPorters/devops install-dep-* action"
-    },
-    {
-     "commit": "d8750fb1a985cdbf6290178622c71fd8a837f1fd",
-     "date": "2026-11-25",
-     "subject": "docs: add Copyright 2026 Google LLC notice"
-    },
-    {
-     "commit": "caed58e2e751fb15bf01111ac9eb6d886da5d0b5",
-     "date": "2026-11-25",
-     "subject": "build: harden Makefile.PL and native dep checks"
-    },
-    {
-     "commit": "bfd8958ecf7e1e90d16f51df828a9777c507fd84",
-     "date": "2026-11-24",
-     "subject": "chore(pdl): bump all 12 PDL ML/IO distributions to 3-decimal version 0.011"
-    },
-    {
-     "commit": "a5ef207092c2bdd4432c1f91cdbe9a7edc8cf1c8",
-     "date": "2026-11-24",
-     "subject": "refactor(pdl): rename to PDL::ML::*/PDL::IO::* hierarchy, use XSMULTI, hard-depend ExtUtils::CppGuess, add TYPES POD"
-    }
-   ],
-   "count": 19,
+   "commits": [],
+   "count": 0,
    "distribution": true,
    "head": "5277c60a71f03c0d2a958dc4fb0e607bf95f0019",
+   "tag": "0.018",
+   "tag_date": "2026-12-27",
    "url": "https://github.com/PDLPorters/PDL-ML-Engine-XGBoost"
   },
   "PDL-ML-Gateway": {
@@ -4180,113 +2333,13 @@
      "commit": "61c0a147ef2c2c4d2840b323930a9f6b609dc9ba",
      "date": "2026-12-25",
      "subject": "fix(security): enable TLS verify_SSL in Client"
-    },
-    {
-     "commit": "7661362ec3f5adc479109d8ba07157117fa949de",
-     "date": "2026-12-24",
-     "subject": "release: v0.016"
-    },
-    {
-     "commit": "6f924fa2bc23d9cec68d374a1c3953574c1a2c2d",
-     "date": "2026-12-24",
-     "subject": "feat(Client): add retry/backoff, cache hooks, JSON extraction, and send_request"
-    },
-    {
-     "commit": "e3dc080985fbb11f33950b3b35401732f4edf139",
-     "date": "2026-12-24",
-     "subject": "release: v0.015"
-    },
-    {
-     "commit": "f551ecd34e92a2a28ce7c86726a028b4857b1c95",
-     "date": "2026-12-23",
-     "subject": "docs(Changes): add unreleased {{$NEXT}} entries"
-    },
-    {
-     "commit": "3fbdea3ffde67804bd3a8b7bac165b560147c339",
-     "date": "2026-12-23",
-     "skipped": "ci",
-     "subject": "ci(windows): run windows-ci in cjacgoog/pdl-ml-ci-windows:5.42-pdl-base"
-    },
-    {
-     "commit": "ff23a6f304f337089c1178994af5c3b068ba3543",
-     "date": "2026-12-22",
-     "skipped": "ci",
-     "subject": "ci(win32): use cached Strawberry Perl 5.42.3.2 PDL edition"
-    },
-    {
-     "commit": "1fbf86164eea4d7e0a2491a4f8f5696be748bd9c",
-     "date": "2026-12-22",
-     "subject": "feat: add PDL::ML::Gateway::Client with OpenAI/Ollama/Gemini support and local-to-cloud escalation"
-    },
-    {
-     "commit": "8b427422d219be4a63c021e3e73005c2263c07ef",
-     "date": "2026-12-22",
-     "skipped": "ci",
-     "subject": "ci(win32): add windows-latest Strawberry Perl job"
-    },
-    {
-     "commit": "425b7b0a2445bd67ec961c646af20d39422e8c54",
-     "date": "2026-12-22",
-     "skipped": "ci",
-     "subject": "ci: fix workflow configure deps, optional xt guard, and fork irc-notify"
-    },
-    {
-     "commit": "6fc68e9cdd2e11f38b717702d89037888fb34d85",
-     "date": "2026-12-22",
-     "subject": "chore: apply PDLPorters review hygiene (tests, pdldoc_add, ndarray wording, CI)"
-    },
-    {
-     "commit": "4ef695ce7b7bbd7b08e12da14bdbd6b22196a88d",
-     "date": "2026-12-19",
-     "skipped": "empty",
-     "subject": "ci: trigger fork GHA workflow"
-    },
-    {
-     "commit": "c1335c9cdd52f647e778efe1decd6ce2a16a9f46",
-     "date": "2026-12-19",
-     "subject": "chore: sync PR #95 release updates from google-auth-library-perl"
-    },
-    {
-     "commit": "f98d9ffbf005592fe134e7d4971733b42c418880",
-     "date": "2026-12-07",
-     "skipped": "merge",
-     "subject": "Merge pull request #2 from LLC-Technologies-Collier/chore/sync-galp-bump"
-    },
-    {
-     "commit": "4f48781c587d6aae7ad1fef47185e61a3424b603",
-     "date": "2026-12-07",
-     "subject": "chore: sync updates and bump version to 0.013 from google-auth-library-perl"
-    },
-    {
-     "commit": "a87ee5d6d714859a76b99d3faafc9f82847f3208",
-     "date": "2026-12-01",
-     "skipped": "merge",
-     "subject": "Merge pull request #1 from PDLPorters/feat/initial"
-    },
-    {
-     "commit": "3081bc87aca34606dee5f7c041d90b73404b7f63",
-     "date": "2026-12-01",
-     "subject": "Bump version to 0.012"
-    },
-    {
-     "commit": "7209d2a81dba836d6579bd4b3c8f244fe9996569",
-     "date": "2026-12-01",
-     "subject": "Implement capability-aware Mojolicious LLM gateway and tests"
-    },
-    {
-     "commit": "58d3a8af2d73e487a4d794384d6faaf487bd5749",
-     "date": "2026-12-01",
-     "subject": "Initial PDL-ML-Gateway distribution scaffold"
-    },
-    {
-     "commit": "29579bf378fb7de6ba9927cd50b199a295cc2285",
-     "date": "2026-12-01",
-     "subject": "Initial commit"
     }
    ],
-   "count": 16,
+   "count": 4,
    "distribution": true,
    "head": "1556a25d02a6d3174c85eaf5f70f711274a8b842",
+   "tag": "0.016",
+   "tag_date": "2026-12-27",
    "url": "https://github.com/PDLPorters/PDL-ML-Gateway"
   },
   "PDL-ML-Hub": {
@@ -4300,108 +2353,13 @@
      "commit": "fbca34dfde8043fc81e15da637e3be538611b737",
      "date": "2026-12-24",
      "subject": "docs: update copyright notice to Google LLC and contributors"
-    },
-    {
-     "commit": "522ab7f2225d998e363333809b0e53a01676f805",
-     "date": "2026-12-24",
-     "subject": "release: v0.015"
-    },
-    {
-     "commit": "8710543129055d867afec81c0227bd77001847d9",
-     "date": "2026-12-23",
-     "subject": "docs(Changes): add unreleased {{$NEXT}} entries"
-    },
-    {
-     "commit": "1e01f0eeaa80d0ce89fdba98c1419ca91bb83d07",
-     "date": "2026-12-23",
-     "skipped": "ci",
-     "subject": "ci(windows): run windows-ci in cjacgoog/pdl-ml-ci-windows:5.42-pdl-base"
-    },
-    {
-     "commit": "6b982734fcdd0a4ca36d0b25a86c54212b1ff321",
-     "date": "2026-12-22",
-     "skipped": "ci",
-     "subject": "ci(win32): use cached Strawberry Perl 5.42.3.2 PDL edition"
-    },
-    {
-     "commit": "399db385101542d81cb040b1aa5360043bb94bc9",
-     "date": "2026-12-22",
-     "skipped": "ci",
-     "subject": "ci(win32): add windows-latest Strawberry Perl job"
-    },
-    {
-     "commit": "2c41e13b996ab9d74a16668c2414955d2e6fe420",
-     "date": "2026-12-22",
-     "subject": "build: defer PDL::Core::Dev require to postamble for clean cpanm --installdeps"
-    },
-    {
-     "commit": "c6f50eae5c3c9ec9f473255f52a1914b3f03b42e",
-     "date": "2026-12-22",
-     "skipped": "ci",
-     "subject": "ci: fix workflow configure deps, optional xt guard, and fork irc-notify"
-    },
-    {
-     "commit": "b6cd5322239188ea4b7d509f29974b6d298df16c",
-     "date": "2026-12-22",
-     "subject": "chore: apply PDLPorters review hygiene (tests, pdldoc_add, ndarray wording, CI)"
-    },
-    {
-     "commit": "1b9f69d444b2c169426850506235efc79206f4f3",
-     "date": "2026-12-09",
-     "skipped": "ci",
-     "subject": "Fix CI workflow (setup-perl / docker-verify COPY . .)"
-    },
-    {
-     "commit": "4be423a53c0c49961aca41fdeed07aa28e766028",
-     "date": "2026-12-09",
-     "subject": "Sync Wave 1 RFC v6 updates from galp/PDL"
-    },
-    {
-     "commit": "885886c40f3be65c4272ab4a5f075a8fac847390",
-     "date": "2026-12-07",
-     "skipped": "merge",
-     "subject": "Merge pull request #2 from LLC-Technologies-Collier/chore/sync-galp-bump"
-    },
-    {
-     "commit": "729f8f62dad635dacaeffab76fb8a00f1e3635b1",
-     "date": "2026-12-07",
-     "subject": "chore: sync updates and bump version to 0.013 from google-auth-library-perl"
-    },
-    {
-     "commit": "b7dc9f131aa373b4c24744de909ce23fb8433822",
-     "date": "2026-12-01",
-     "skipped": "merge",
-     "subject": "Merge pull request #1 from PDLPorters/feat/initial"
-    },
-    {
-     "commit": "5b19eda61c486821b1771382109b8b1e846e0393",
-     "date": "2026-12-01",
-     "subject": "Bump version to 0.012"
-    },
-    {
-     "commit": "5778b5e73d47af5bd5b146c827e112d4be91855e",
-     "date": "2026-12-01",
-     "subject": "Security hardening: bounds/null/overflow/validation checks"
-    },
-    {
-     "commit": "6a6f7f9a17c12b78d7a9417a62954a9464443064",
-     "date": "2026-12-01",
-     "subject": "Implement provider-agnostic Kaggle, GCS, OCI, HF model hub client"
-    },
-    {
-     "commit": "fa7605e16325eb27bc505be81d4946fe7a2db463",
-     "date": "2026-12-01",
-     "subject": "Initial PDL-ML-Hub distribution scaffold"
-    },
-    {
-     "commit": "bf188b3ff096b7819008f05556a766288cfdb38b",
-     "date": "2026-12-01",
-     "subject": "Initial commit"
     }
    ],
-   "count": 13,
+   "count": 2,
    "distribution": true,
    "head": "929658264dd9c4dc5d2ad20f2efbfb5985e0bda7",
+   "tag": "0.015",
+   "tag_date": "2026-12-27",
    "url": "https://github.com/PDLPorters/PDL-ML-Hub"
   },
   "PDL-ML-MCP": {
@@ -4430,46 +2388,13 @@
      "commit": "72938489eb3208a78ca5d363824e3a5ad06f3285",
      "date": "2026-12-22",
      "subject": "chore: apply PDLPorters review hygiene (tests, pdldoc_add, ndarray wording, CI)"
-    },
-    {
-     "commit": "40a7a2d883010b9878163711eef601bc0a34c4c8",
-     "date": "2026-12-21",
-     "subject": "chore: bump version to 0.002 and update Changes"
-    },
-    {
-     "commit": "4a882042253f090df2cac671f7248d2758e307a7",
-     "date": "2026-12-20",
-     "subject": "fix: add top-level PDL::ML::MCP package for PAUSE indexing"
-    },
-    {
-     "commit": "8b45345d3acf8b6e147870417895970fd21e6e98",
-     "date": "2026-12-19",
-     "subject": "ci: avoid Win32 IPC::Open2 deadlock in t/01-mcp-server.t"
-    },
-    {
-     "commit": "5c5b0d0ad327bfa492f80ccbb35708bddd178100",
-     "date": "2026-12-19",
-     "subject": "fix(windows): enable autoflush on stdio child script to prevent pipe deadlock"
-    },
-    {
-     "commit": "e6baf107f8f88d34db55400a3f8ab58f3ba99031",
-     "date": "2026-12-19",
-     "subject": "fix(windows): portable path separators, symlink skip, and stdio child script"
-    },
-    {
-     "commit": "21098b85cbfe2a4594961fd48304a1efba32dc25",
-     "date": "2026-12-19",
-     "subject": "Initial PDL-ML-MCP 0.001 release from google-auth-library-perl"
-    },
-    {
-     "commit": "97d1fea2f793c2bd87484655ffa05e802aed8c40",
-     "date": "2026-12-12",
-     "subject": "Initial commit"
     }
    ],
-   "count": 12,
+   "count": 5,
    "distribution": true,
    "head": "ffc8e82e52601e2a1063d6cdf5570516a2e8afcb",
+   "tag": "0.002",
+   "tag_date": "2026-12-27",
    "url": "https://github.com/PDLPorters/PDL-ML-MCP"
   },
   "PDL-ML-Metrics": {
@@ -4490,99 +2415,13 @@
      "date": "2026-12-25",
      "skipped": "ci",
      "subject": "ci: add issue-notify workflow"
-    },
-    {
-     "commit": "915f6cda063293bc5163afa441a7bf5080244f12",
-     "date": "2026-12-24",
-     "subject": "release: v0.016"
-    },
-    {
-     "commit": "bb9223a4cacd303e36df1208bbb97df03c6e6a8e",
-     "date": "2026-12-23",
-     "subject": "docs(Changes): add unreleased {{$NEXT}} entries"
-    },
-    {
-     "commit": "219246b9388e741e34715c2a34ba033948cbbf4c",
-     "date": "2026-12-22",
-     "subject": "chore: apply PDLPorters review hygiene (tests, pdldoc_add, ndarray wording, CI)"
-    },
-    {
-     "commit": "811501668efa5b887ffa0932201266cde8a26bf6",
-     "date": "2026-12-11",
-     "subject": "chore: bump version and Changes for release (sync galp 3b6402f5)"
-    },
-    {
-     "commit": "ca72da025dccbbc1044d63aadb6583ce4906fd9c",
-     "date": "2026-12-10",
-     "subject": "fix: address PR #66 review feedback and trim doc filler"
-    },
-    {
-     "commit": "ece88990a5b85bdf63004968dd83f4ee7828298b",
-     "date": "2026-12-09",
-     "skipped": "ci",
-     "subject": "Fix CI workflow (setup-perl / docker-verify COPY . .)"
-    },
-    {
-     "commit": "fec62789c553324ef3a091c83627c59e9cc433fd",
-     "date": "2026-12-09",
-     "subject": "Sync Wave 1 RFC v6 updates from galp/PDL"
-    },
-    {
-     "commit": "9b921ce2921d790d631bb35000f0faadd204b13e",
-     "date": "2026-12-07",
-     "skipped": "merge",
-     "subject": "Merge pull request #2 from LLC-Technologies-Collier/chore/sync-galp-bump"
-    },
-    {
-     "commit": "7b6da05b40c54f0da8410fd24f9445b1eab36c72",
-     "date": "2026-12-07",
-     "subject": "chore: sync updates and bump version to 0.013 from google-auth-library-perl"
-    },
-    {
-     "commit": "d02a472a3e0829a980f1945d928b417e63b2fdd1",
-     "date": "2026-12-01",
-     "skipped": "merge",
-     "subject": "Merge pull request #1 from LLC-Technologies-Collier/chore/pdl562-hardening"
-    },
-    {
-     "commit": "c4adecbc0f2169f15083bedaaf20681515a358a3",
-     "date": "2026-12-01",
-     "subject": "Bump version to 0.012"
-    },
-    {
-     "commit": "3655ef7275aa1093fb486818576352b69ad13774",
-     "date": "2026-11-25",
-     "subject": "ci: add PDL satellite GHA workflow and hooks"
-    },
-    {
-     "commit": "df190625163664c05aadd71566f860c6173e649c",
-     "date": "2026-11-25",
-     "subject": "test: add negative and edge-case tests"
-    },
-    {
-     "commit": "27cf82e7a7f670cce7ef3b0b170da4f4330feef7",
-     "date": "2026-11-25",
-     "subject": "docs: add =head1 TYPES POD, Changes, and 0.011 bump"
-    },
-    {
-     "commit": "a75f4cea316fdfde73636a61c03eacf421a4259f",
-     "date": "2026-11-25",
-     "subject": "build: harden Makefile.PL and native dep checks"
-    },
-    {
-     "commit": "f0a91b5687c9519b6b4ab7f9ea7819774b6c4843",
-     "date": "2026-11-24",
-     "subject": "chore(pdl): bump all 12 PDL ML/IO distributions to 3-decimal version 0.011"
-    },
-    {
-     "commit": "fc2146440fda6fbe9233056eb1d7d07e29e84f50",
-     "date": "2026-11-24",
-     "subject": "feat(pdl): add Safetensors, GGUF, ML-Preprocess, ML-Metrics, Tokenizers, SentencePiece, and Llama"
     }
    ],
-   "count": 15,
+   "count": 1,
    "distribution": true,
    "head": "cf1203209abf5b5eabd33a18f54f77881678b3ec",
+   "tag": "0.016",
+   "tag_date": "2026-12-27",
    "url": "https://github.com/PDLPorters/PDL-ML-Metrics"
   },
   "PDL-ML-NDArray": {
@@ -4649,56 +2488,13 @@
      "commit": "83693699f31e5e6491fccbfb3bbdc2540d0a05f7",
      "date": "2026-12-24",
      "subject": "docs: replace remaining tensor prose and croak wording with ndarray"
-    },
-    {
-     "commit": "e20a329e46763fa07d85f5a03e3368f7747c3320",
-     "date": "2026-12-21",
-     "subject": "chore: bump version to 0.002 and update Changes"
-    },
-    {
-     "commit": "d1fe16bd4e308cb3c709ae46f145cf58cb03c8b9",
-     "date": "2026-12-21",
-     "subject": "fix: keep dTHX at top of pdl_dlpack_deleter for PerlMemShared_free"
-    },
-    {
-     "commit": "5851914d223382aebc3c36bb91f59a59a74d04f6",
-     "date": "2026-12-21",
-     "subject": "fix: pair PerlMemShared_calloc/free on Windows and add libcrypt-dev to Dockerfiles"
-    },
-    {
-     "commit": "d1cc88b62fe5265e93a42a8dd5ea6f64c6da2be6",
-     "date": "2026-12-21",
-     "subject": "fix: add dTHX in dlpack deleter for Windows and gcc in Dockerfiles"
-    },
-    {
-     "commit": "0cf663a85bc8943b5e3c80337f065b9f762f8e23",
-     "date": "2026-12-20",
-     "subject": "perf: avoid copy in to_dlpack() when _handle is already a PDL ndarray"
-    },
-    {
-     "commit": "b2d3a52d9b0264dc5e691b4ab5fc1bf2e472c093",
-     "date": "2026-12-20",
-     "subject": "docs: replace tensor with ndarray in PDL::ML::NDArray prose and errors"
-    },
-    {
-     "commit": "f85c1e01748f9a383747208a499ca56f00f56ad1",
-     "date": "2026-12-20",
-     "subject": "feat: add DLPack C/XS, Dev helper, PDL-ordered dtypes, and PDL_IND rejection"
-    },
-    {
-     "commit": "7fe0424fa12144543d4c9196724d9500ba167537",
-     "date": "2026-12-19",
-     "subject": "Initial PDL-ML-NDArray 0.001 release from google-auth-library-perl"
-    },
-    {
-     "commit": "db086419851296d53413ff427b174f7d9ff76fcf",
-     "date": "2026-12-12",
-     "subject": "Initial commit"
     }
    ],
-   "count": 18,
+   "count": 9,
    "distribution": true,
    "head": "8ec27a533f68e917b15d8bee0520f85f189ee441",
+   "tag": "0.002",
+   "tag_date": "2026-12-27",
    "url": "https://github.com/PDLPorters/PDL-ML-NDArray"
   },
   "PDL-ML-Preprocess": {
@@ -4739,104 +2535,13 @@
      "commit": "66e4a336c337283dbf31dc069c5ddab666e984b4",
      "date": "2026-12-24",
      "subject": "docs: update copyright notice to Google LLC and contributors"
-    },
-    {
-     "commit": "17a742aed95975c8652b4e4825f1ba08c981a38c",
-     "date": "2026-12-24",
-     "subject": "release: v0.016"
-    },
-    {
-     "commit": "cbf0648bfad249bd49b11b5c81b85bed53905323",
-     "date": "2026-12-23",
-     "subject": "docs(Changes): add unreleased {{$NEXT}} entries"
-    },
-    {
-     "commit": "173418f2031e2f59da3c8cc2abec711881fcd685",
-     "date": "2026-12-22",
-     "subject": "chore: apply PDLPorters review hygiene (tests, pdldoc_add, ndarray wording, CI)"
-    },
-    {
-     "commit": "f098de46232011abaf6205a8f5f88785091659f1",
-     "date": "2026-12-11",
-     "subject": "chore: bump version and Changes for release (sync galp 3b6402f5)"
-    },
-    {
-     "commit": "a1915901a7d7e841aae35d33aed005a6f5d7683e",
-     "date": "2026-12-10",
-     "subject": "fix: address PR #66 review feedback and trim doc filler"
-    },
-    {
-     "commit": "3c15e323197c072ea322679d2c2a311c1a3a749c",
-     "date": "2026-12-09",
-     "skipped": "ci",
-     "subject": "Fix CI workflow (setup-perl / docker-verify COPY . .)"
-    },
-    {
-     "commit": "79c8acd000423bf65b5c5bc1c4dda5f6d19d06d9",
-     "date": "2026-12-09",
-     "subject": "Sync Wave 1 RFC v6 updates from galp/PDL"
-    },
-    {
-     "commit": "d5ebf51beca7bb05a36708d8c60cbd6fe56f5f90",
-     "date": "2026-12-07",
-     "skipped": "merge",
-     "subject": "Merge pull request #2 from LLC-Technologies-Collier/chore/sync-galp-bump"
-    },
-    {
-     "commit": "7660431e9b2cbfe8abb48f2c54f8e0a1629c1c3a",
-     "date": "2026-12-07",
-     "subject": "chore: sync updates and bump version to 0.013 from google-auth-library-perl"
-    },
-    {
-     "commit": "fe0cc78380d0e4cf634a8f2afd73a2474ddc804f",
-     "date": "2026-12-01",
-     "skipped": "merge",
-     "subject": "Merge pull request #1 from LLC-Technologies-Collier/chore/pdl562-hardening"
-    },
-    {
-     "commit": "269dd2ee98afb50dd67448169df08917f957abff",
-     "date": "2026-12-01",
-     "subject": "Bump version to 0.012"
-    },
-    {
-     "commit": "ebd2ad8bc64a9eeec895ba65d7aa37704ddd21b6",
-     "date": "2026-11-30",
-     "subject": "feat: add lib/PDL/Demos/ML_Preprocess.pm for PDL::Demos"
-    },
-    {
-     "commit": "84c36be08bf5b321547a58b53b06e6a7358f5cea",
-     "date": "2026-11-25",
-     "subject": "ci: add PDL satellite GHA workflow and hooks"
-    },
-    {
-     "commit": "e2075e29b304c8d36ee8ce4b287cf4cabb7a613e",
-     "date": "2026-11-25",
-     "subject": "test: add negative and edge-case tests"
-    },
-    {
-     "commit": "e9761258b177b13fadfd339deabb2eb30c03a065",
-     "date": "2026-11-25",
-     "subject": "docs: add =head1 TYPES POD, Changes, and 0.011 bump"
-    },
-    {
-     "commit": "5cc6a76c1019f2d2290ce1b048378a985a9020ea",
-     "date": "2026-11-25",
-     "subject": "build: harden Makefile.PL and native dep checks"
-    },
-    {
-     "commit": "bc988e60254d8675dc1c5588f4a9f0273234c1d0",
-     "date": "2026-11-24",
-     "subject": "chore(pdl): bump all 12 PDL ML/IO distributions to 3-decimal version 0.011"
-    },
-    {
-     "commit": "c560fb06efe35f7ceaea5dd579c689d24f4eabbc",
-     "date": "2026-11-24",
-     "subject": "feat(pdl): add Safetensors, GGUF, ML-Preprocess, ML-Metrics, Tokenizers, SentencePiece, and Llama"
     }
    ],
-   "count": 20,
+   "count": 5,
    "distribution": true,
    "head": "2816eba9c124e9d44126474c90dc352c6911286c",
+   "tag": "0.016",
+   "tag_date": "2026-12-27",
    "url": "https://github.com/PDLPorters/PDL-ML-Preprocess"
   },
   "PDL-ML-Quantize": {
@@ -4888,205 +2593,22 @@
      "commit": "638c8b93d0d74b1cbae80e8c6cefb5d7ab878cce",
      "date": "2026-12-24",
      "subject": "chore: apply PDLPorters review hygiene (tests, pdldoc_add, ndarray wording, CI)"
-    },
-    {
-     "commit": "0f0f6df0023254451ddabe68007285aede463514",
-     "date": "2026-12-21",
-     "subject": "chore: bump version to 0.016 and update Changes"
-    },
-    {
-     "commit": "fa270834a2aaea967493bf13a6b76049b1bd070e",
-     "date": "2026-12-21",
-     "subject": "build: require PDL::IO::Safetensors >= 0.017 for low-precision dtypes"
-    },
-    {
-     "commit": "ad4ee2e41d0a6ad1e4468e885bb77eec820d9fa3",
-     "date": "2026-12-21",
-     "subject": "Emit MIXED_PRECISION when any 2D weight remains unquantized"
-    },
-    {
-     "commit": "5967207eaf24259c69847f23658897e2da7c8589",
-     "date": "2026-12-21",
-     "subject": "Preserve JSON float literals when rewriting config.json"
-    },
-    {
-     "commit": "4f19e51a1d663e07d29dcb38d544a718e6e16df0",
-     "date": "2026-12-21",
-     "subject": "Vectorize BF16/FP16/FP8 conversions in PDL::ML::Quantize"
-    },
-    {
-     "commit": "9149ad37b8d0c086da56f5015789c478b558e735",
-     "date": "2026-12-20",
-     "subject": "Add ModelOpt-compatible checkpoint exporter and FP8 scale packing"
-    },
-    {
-     "commit": "8895ed84cee85697f774cf0f7ec60eeb4d6f6607",
-     "date": "2026-12-20",
-     "subject": "Fix FP16 mantissa carry-out, RTNE rounding, and subnormals in _f32_to_f16_bits"
-    },
-    {
-     "commit": "022b71f4266d6ebf8c736f1b5464cdc51b32010d",
-     "date": "2026-12-19",
-     "subject": "chore: sync PR #95 release updates from google-auth-library-perl"
-    },
-    {
-     "commit": "4fadea092cf293332345b0a672399135ea8ad893",
-     "date": "2026-12-09",
-     "skipped": "ci",
-     "subject": "Fix CI workflow (setup-perl / docker-verify COPY . .)"
-    },
-    {
-     "commit": "9519cff56865b516d5de29503413cea5e9c93dfa",
-     "date": "2026-12-09",
-     "subject": "Sync Wave 1 RFC v6 updates from galp/PDL"
-    },
-    {
-     "commit": "120f364badbc1407f54e53e0e67836a554c18a5b",
-     "date": "2026-12-07",
-     "skipped": "merge",
-     "subject": "Merge pull request #2 from LLC-Technologies-Collier/chore/sync-galp-bump"
-    },
-    {
-     "commit": "e453f7fb3f27e03da39d0eac71ef796d527adf79",
-     "date": "2026-12-07",
-     "subject": "chore: sync updates and bump version to 0.013 from google-auth-library-perl"
-    },
-    {
-     "commit": "d6db634b08e4102dc6ec4fc6420774e99caac8f1",
-     "date": "2026-12-01",
-     "skipped": "merge",
-     "subject": "Merge pull request #1 from PDLPorters/feat/initial"
-    },
-    {
-     "commit": "4917d3603ec2221c525c6223dfe066f5d350a2f9",
-     "date": "2026-12-01",
-     "subject": "Bump version to 0.012"
-    },
-    {
-     "commit": "0dd1490044c385b9e8afa0eb92231c3db1f2e334",
-     "date": "2026-12-01",
-     "subject": "Implement BF16, FP16, FP8, NVFP4, MXFP4, INT8, Q4_0, Q8_0 quantization"
-    },
-    {
-     "commit": "f2cbed35a34f4f35b9110d2cf068045d2b4c9163",
-     "date": "2026-12-01",
-     "subject": "Initial PDL-ML-Quantize distribution scaffold"
-    },
-    {
-     "commit": "d8746df4deee10ff45a4c9f28f5b0327b17b3d5c",
-     "date": "2026-12-01",
-     "subject": "Initial commit"
     }
    ],
-   "count": 20,
+   "count": 6,
    "distribution": true,
    "head": "04bed5cce8d3c72da5dc90988b0335375dd6eeee",
+   "tag": "0.016",
+   "tag_date": "2026-12-27",
    "url": "https://github.com/PDLPorters/PDL-ML-Quantize"
   },
   "PDL-ML-RAG": {
-   "commits": [
-    {
-     "commit": "2de04011552a339aabc0225a65487813b438f43b",
-     "date": "2026-12-24",
-     "subject": "release: v0.017"
-    },
-    {
-     "commit": "5a1cb4b5ee513f8e520a54d9775ca20d254d1bf3",
-     "date": "2026-12-23",
-     "subject": "docs(Changes): add unreleased {{$NEXT}} entries"
-    },
-    {
-     "commit": "891d4abc4566a44888a0a4d522c833766bc991cf",
-     "date": "2026-12-22",
-     "subject": "ci: fix workflow configure deps, optional xt guard, and fork irc-notify"
-    },
-    {
-     "commit": "7d76432ce473681a947b444f05c6c9326fc5c0c1",
-     "date": "2026-12-22",
-     "subject": "chore: apply PDLPorters review hygiene (tests, pdldoc_add, xt FAISS)"
-    },
-    {
-     "commit": "1fb74c3c00f675fd7ac82d96812dcce055e52561",
-     "date": "2026-12-19",
-     "subject": "chore: sync PR #95 release updates from google-auth-library-perl"
-    },
-    {
-     "commit": "e82a858e3b5b519690274c0eef53fcfa7e2cd52e",
-     "date": "2026-12-11",
-     "subject": "chore: bump version and Changes for release (sync galp 3b6402f5)"
-    },
-    {
-     "commit": "a84bee5696a806a5d6c838ec7cc635b3f1536cad",
-     "date": "2026-12-10",
-     "subject": "fix: address PR #66 review feedback and trim doc filler"
-    },
-    {
-     "commit": "0add56890541f4fa8341f7ccf7d178f493893003",
-     "date": "2026-12-09",
-     "skipped": "ci",
-     "subject": "Fix CI workflow (setup-perl / docker-verify COPY . .)"
-    },
-    {
-     "commit": "dcf100be15091517e1d0b422d568a2655b4e0976",
-     "date": "2026-12-09",
-     "subject": "Sync Wave 1 RFC v6 updates from galp/PDL"
-    },
-    {
-     "commit": "8b9e69dd4cc74fc5a0c5e39379b5ea0d177444aa",
-     "date": "2026-12-07",
-     "skipped": "merge",
-     "subject": "Merge pull request #2 from LLC-Technologies-Collier/chore/sync-galp-bump"
-    },
-    {
-     "commit": "003ccce46aeec1865a18854a85c11351913a9c26",
-     "date": "2026-12-07",
-     "subject": "chore: sync updates and bump version to 0.013 from google-auth-library-perl"
-    },
-    {
-     "commit": "3923a5394267df64d718b392d74e14bc42b079f3",
-     "date": "2026-12-01",
-     "skipped": "merge",
-     "subject": "Merge pull request #1 from LLC-Technologies-Collier/chore/pdl562-hardening"
-    },
-    {
-     "commit": "678be87e3b1d95a4a1686f989f334dbd6f0bc106",
-     "date": "2026-12-01",
-     "subject": "Bump version to 0.012"
-    },
-    {
-     "commit": "1f53363dffd6dda46bec123554fab78fad8a6497",
-     "date": "2026-12-01",
-     "subject": "Security hardening: bounds/null/overflow/validation checks"
-    },
-    {
-     "commit": "904da2231dd25ce1ce936bc6cadc8a1a0c518a0d",
-     "date": "2026-11-25",
-     "subject": "docs: add Copyright 2026 Google LLC notice"
-    },
-    {
-     "commit": "c9d2d8d08da4f93d31ba5c94cd983895bbd7c7c5",
-     "date": "2026-11-25",
-     "subject": "ci: add PDL satellite GHA workflow and hooks"
-    },
-    {
-     "commit": "5353b2a8f5e35e6f329622db1de8f815ecef5155",
-     "date": "2026-11-25",
-     "subject": "build: harden Makefile.PL and native dep checks"
-    },
-    {
-     "commit": "870724f1b7d974c921890d6029e479ed207a6eb1",
-     "date": "2026-11-24",
-     "subject": "chore(pdl): bump all 12 PDL ML/IO distributions to 3-decimal version 0.011"
-    },
-    {
-     "commit": "ab84eb691cd10d17bb69c2408ac83500a9adff2a",
-     "date": "2026-11-24",
-     "subject": "refactor(pdl): rename to PDL::ML::*/PDL::IO::* hierarchy, use XSMULTI, hard-depend ExtUtils::CppGuess, add TYPES POD"
-    }
-   ],
-   "count": 16,
+   "commits": [],
+   "count": 0,
    "distribution": true,
    "head": "2de04011552a339aabc0225a65487813b438f43b",
+   "tag": "0.017",
+   "tag_date": "2026-12-27",
    "url": "https://github.com/PDLPorters/PDL-ML-RAG"
   },
   "PDL-ML-Serve": {
@@ -5106,246 +2628,22 @@
      "commit": "b246709b269d7929cf2485effccfdedfaddbab12",
      "date": "2026-12-26",
      "subject": "feat: add a web server with the OpenAI chat API"
-    },
-    {
-     "commit": "16f6758f70eaa70520d168dd10ef8390c00f9652",
-     "date": "2026-12-24",
-     "subject": "release: v0.017"
-    },
-    {
-     "commit": "52eda14aa4a5403ac3f78c0bf5c967edc9d8e760",
-     "date": "2026-12-24",
-     "subject": "feat(Serve): add Schema, LogitProcessor, admit(), cancel(), SSE, and LRU prefix cache"
-    },
-    {
-     "commit": "ffb5ecb54a9fba63137dd592655f38b89e34fd63",
-     "date": "2026-12-24",
-     "subject": "docs: update copyright notice to Google LLC and contributors"
-    },
-    {
-     "commit": "664bc679a7164cf3999e78014c5b5457660c9205",
-     "date": "2026-12-24",
-     "subject": "release: v0.016"
-    },
-    {
-     "commit": "b26a3c0048157932d96326412c0f87849205438f",
-     "date": "2026-12-23",
-     "subject": "docs(Changes): add unreleased {{$NEXT}} entries"
-    },
-    {
-     "commit": "8edc6fd388c7d430c905344f9c9f198f38451fee",
-     "date": "2026-12-23",
-     "skipped": "ci",
-     "subject": "ci(windows): run windows-ci in cjacgoog/pdl-ml-ci-windows:5.42-pdl-base"
-    },
-    {
-     "commit": "dad7a2e29a0b907b7c1a6052c9dc8248464d598d",
-     "date": "2026-12-22",
-     "skipped": "ci",
-     "subject": "ci(win32): use cached Strawberry Perl 5.42.3.2 PDL edition"
-    },
-    {
-     "commit": "572fd82736599c21ffb16309096d044d35f36c6a",
-     "date": "2026-12-22",
-     "skipped": "ci",
-     "subject": "ci(win32): add windows-latest Strawberry Perl job"
-    },
-    {
-     "commit": "fd71f7c3f79ff6aefad17b5894c2f06648cf26ca",
-     "date": "2026-12-22",
-     "subject": "chore: apply PDLPorters review hygiene (tests, pdldoc_add, ndarray wording, CI)"
-    },
-    {
-     "commit": "660643b7a780c8286bfa0ccc8208d1fb0674a115",
-     "date": "2026-12-19",
-     "subject": "chore: sync PR #95 release updates from google-auth-library-perl"
-    },
-    {
-     "commit": "328e0aca7e980dbe8833d5c7d93c06a125266f1e",
-     "date": "2026-12-09",
-     "skipped": "ci",
-     "subject": "Fix CI workflow (setup-perl / docker-verify COPY . .)"
-    },
-    {
-     "commit": "074287de5134c1626226b67a95879d49ada0cf58",
-     "date": "2026-12-09",
-     "subject": "Sync Wave 1 RFC v6 updates from galp/PDL"
-    },
-    {
-     "commit": "541c913751346a7dc09dbcde7b5b22f24717f421",
-     "date": "2026-12-07",
-     "skipped": "merge",
-     "subject": "Merge pull request #2 from LLC-Technologies-Collier/chore/sync-galp-bump"
-    },
-    {
-     "commit": "a4f5bff8dfd271ec01201f98e5df400f5f3ea608",
-     "date": "2026-12-07",
-     "subject": "chore: sync updates and bump version to 0.013 from google-auth-library-perl"
-    },
-    {
-     "commit": "b525721cf9f5292bf134ffb6d74a2c77b6a3fa87",
-     "date": "2026-12-01",
-     "skipped": "merge",
-     "subject": "Merge pull request #1 from PDLPorters/feat/initial"
-    },
-    {
-     "commit": "365a255d74c7de0d6ab3e539334919df8e456d90",
-     "date": "2026-12-01",
-     "subject": "Bump version to 0.012"
-    },
-    {
-     "commit": "e67dd4c1f8e96b4026f2c111fcabcb0598e264f3",
-     "date": "2026-12-01",
-     "subject": "Implement PagedAttention KV-cache, continuous batching scheduler, and PDL logits sampler"
-    },
-    {
-     "commit": "f9c1b04e2729f866ee6c9dff55a5ba1ca0982714",
-     "date": "2026-12-01",
-     "subject": "Initial PDL-ML-Serve distribution scaffold"
-    },
-    {
-     "commit": "5310fd16393052932238670bc9dec2f8581bbee6",
-     "date": "2026-12-01",
-     "subject": "Initial commit"
     }
    ],
-   "count": 15,
+   "count": 2,
    "distribution": true,
    "head": "8a4df79a62d4ab45ac161a782f558fd214fcc250",
+   "tag": "0.017",
+   "tag_date": "2026-12-27",
    "url": "https://github.com/PDLPorters/PDL-ML-Serve"
   },
   "PDL-ML-Token-SentencePiece": {
-   "commits": [
-    {
-     "commit": "fb5a1437eb772eeb27cd8299f0c8aeb650fcf807",
-     "date": "2026-12-21",
-     "subject": "chore: bump version to 0.017 and update Changes"
-    },
-    {
-     "commit": "022136959b73bf276555894100ecdef509724960",
-     "date": "2026-12-20",
-     "subject": "build: remove PDL_USE_SYSTEM_LIBS override from Makefile.PL"
-    },
-    {
-     "commit": "d71d1783ac98e5683ee4af5fda0eb8ae1b230f37",
-     "date": "2026-12-11",
-     "subject": "chore: bump version and Changes for release (sync galp 3b6402f5)"
-    },
-    {
-     "commit": "b97a7782e91d337f173db7fd3fa4e1e29d22aefd",
-     "date": "2026-12-10",
-     "subject": "sync: ingest galp PR #69 review & audit fixes (37f85c13)"
-    },
-    {
-     "commit": "24889f1290775d2820c2c1ea2b446b8a51239993",
-     "date": "2026-12-10",
-     "subject": "fix: address PR #66 review feedback and trim doc filler"
-    },
-    {
-     "commit": "bdc386d39b5f58313b3df17bb4da3c6fe44485ac",
-     "date": "2026-12-09",
-     "subject": "Sync Wave 1 RFC v6 updates from galp/PDL"
-    },
-    {
-     "commit": "4321516d7c053376fdd63b6cd8b7ab90e0b06445",
-     "date": "2026-12-07",
-     "skipped": "merge",
-     "subject": "Merge pull request #4 from LLC-Technologies-Collier/chore/sync-galp-bump"
-    },
-    {
-     "commit": "18179525e15db7e99a7c987075e511fe0ce6b792",
-     "date": "2026-12-07",
-     "subject": "fix(build): link absl_status when sentencepiece.pc omits it (Debian sid 0.2.3)"
-    },
-    {
-     "commit": "37d03b2e5e936e4a8e31e185ad6b3e7082bc71df",
-     "date": "2026-12-07",
-     "subject": "docs(ci): sync README.md and maint/verify-readme/Dockerfile.debian (libcrypt-dev / cppguess)"
-    },
-    {
-     "commit": "5850ca3dda10debb217c9b1052ea8700c34372ff",
-     "date": "2026-12-07",
-     "subject": "chore: sync updates and bump version to 0.014 from google-auth-library-perl"
-    },
-    {
-     "commit": "64588e4e0798d674915a00edcce812771aa68fc6",
-     "date": "2026-12-06",
-     "skipped": "merge",
-     "subject": "Merge pull request #3 from LLC-Technologies-Collier/ci/debian-armhf"
-    },
-    {
-     "commit": "a0b5500a57034d05d128990c27791cb6d6493d51",
-     "date": "2026-12-06",
-     "skipped": "ci",
-     "subject": "ci: add blocking Debian sid (amd64, arm64) and trixie/forky/sid (armhf) CI jobs"
-    },
-    {
-     "commit": "9d02a0454e8d40a89e1e181d4686dc885941049e",
-     "date": "2026-12-06",
-     "skipped": "merge",
-     "subject": "Merge pull request #2 from LLC-Technologies-Collier/feat/pkg-config-fallback"
-    },
-    {
-     "commit": "7a9fa866f41015fba05e91db3f652864e7a676e1",
-     "date": "2026-12-06",
-     "subject": "Prefer system pkg-config before Alien::* and exit 0 (NA) if unavailable (0.013)"
-    },
-    {
-     "commit": "9735de3a4e52ff11ea7dfa5f0c77bd2303a93dbd",
-     "date": "2026-12-01",
-     "skipped": "merge",
-     "subject": "Merge pull request #1 from LLC-Technologies-Collier/chore/pdl562-hardening"
-    },
-    {
-     "commit": "441d4f26009f0a8706622345a0b712d362cc2b19",
-     "date": "2026-12-01",
-     "subject": "Bump version to 0.012"
-    },
-    {
-     "commit": "e81ee156905f3f2cae5885b770251a576e1bc877",
-     "date": "2026-12-01",
-     "subject": "Security hardening: bounds/null/overflow/validation checks"
-    },
-    {
-     "commit": "b2e7dc317245906df76790251fd759d15142ca04",
-     "date": "2026-12-01",
-     "subject": "build: use Alien::* for native library flags in Makefile.PL and CI"
-    },
-    {
-     "commit": "a64ce769740ba346920eb7107f8a138a427b5109",
-     "date": "2026-11-30",
-     "skipped": "ci",
-     "subject": "ci: use PDLPorters/devops install-dep-* action"
-    },
-    {
-     "commit": "221e6f276b285fb4ba2711090fcd71a5e777ab13",
-     "date": "2026-11-25",
-     "subject": "ci: add PDL satellite GHA workflow and hooks"
-    },
-    {
-     "commit": "c453610d9eed4c2c82e91a3890c8ccb53ec1c98b",
-     "date": "2026-11-25",
-     "subject": "docs: add =head1 TYPES POD, Changes, and 0.011 bump"
-    },
-    {
-     "commit": "4d85344aad2e646b4c210d6b56c1f4411d0a6b29",
-     "date": "2026-11-25",
-     "subject": "build: harden Makefile.PL and native dep checks"
-    },
-    {
-     "commit": "9772fa787929fc54bdde18a18aa26764ba976e2a",
-     "date": "2026-11-24",
-     "subject": "chore(pdl): bump all 12 PDL ML/IO distributions to 3-decimal version 0.011"
-    },
-    {
-     "commit": "254e6e73a8b5e3bab20ba6845b1778d2343472e1",
-     "date": "2026-11-24",
-     "subject": "refactor(pdl): rename to PDL::ML::*/PDL::IO::* hierarchy, use XSMULTI, hard-depend ExtUtils::CppGuess, add TYPES POD"
-    }
-   ],
-   "count": 18,
+   "commits": [],
+   "count": 0,
    "distribution": true,
    "head": "fb5a1437eb772eeb27cd8299f0c8aeb650fcf807",
+   "tag": "0.017",
+   "tag_date": "2026-12-27",
    "url": "https://github.com/PDLPorters/PDL-ML-Token-SentencePiece"
   },
   "PDL-ML-Token-Tokenisers": {
@@ -5366,73 +2664,13 @@
      "date": "2026-12-25",
      "skipped": "ci",
      "subject": "ci: add issue-notify workflow"
-    },
-    {
-     "commit": "5a38f391be566d3940dd6d2f02a7a3b614898485",
-     "date": "2026-12-24",
-     "subject": "release: v0.015"
-    },
-    {
-     "commit": "2f123176631e48a4599c532ca2aa2553704cb4f9",
-     "date": "2026-12-23",
-     "subject": "docs(Changes): add unreleased {{$NEXT}} entries"
-    },
-    {
-     "commit": "2cb8dfa0ca9ee49cbb0d50e73148a13f5b701adb",
-     "date": "2026-12-22",
-     "subject": "chore: apply PDLPorters review hygiene (tests, pdldoc_add, ndarray wording, CI)"
-    },
-    {
-     "commit": "8bd7720dc5a09ba0a9fdf3056a2355b98657e477",
-     "date": "2026-12-09",
-     "subject": "Sync Wave 1 RFC v6 updates from galp/PDL"
-    },
-    {
-     "commit": "5ddc814af40740394297a902823d7ba27c0de1b9",
-     "date": "2026-12-07",
-     "skipped": "merge",
-     "subject": "Merge pull request #2 from LLC-Technologies-Collier/chore/sync-galp-bump"
-    },
-    {
-     "commit": "9a2871d94f08315428105692a3a2c1cfd1d42208",
-     "date": "2026-12-07",
-     "subject": "chore: sync updates and bump version to 0.013 from google-auth-library-perl"
-    },
-    {
-     "commit": "355d24be1d718d5f00dcba44b3cfc1d485dbe536",
-     "date": "2026-12-01",
-     "skipped": "merge",
-     "subject": "Merge pull request #1 from LLC-Technologies-Collier/chore/pdl562-hardening"
-    },
-    {
-     "commit": "54bcd6af8ce51b87fb15fdafd8358b06b5436781",
-     "date": "2026-12-01",
-     "subject": "Bump version to 0.012"
-    },
-    {
-     "commit": "2206979d9f7041fc7954777bbfc22fb696678e86",
-     "date": "2026-11-25",
-     "subject": "ci: add PDL satellite GHA workflow and hooks"
-    },
-    {
-     "commit": "9ad1d900b85c7202ed4a9a1503fa5085e5aadcb5",
-     "date": "2026-11-25",
-     "subject": "docs: add =head1 TYPES POD, Changes, and 0.011 bump"
-    },
-    {
-     "commit": "aadd939d603a50298658fd99be6f0c29e50859b1",
-     "date": "2026-11-25",
-     "subject": "build: harden Makefile.PL and native dep checks"
-    },
-    {
-     "commit": "eb4b2b7a7bd7aaa3862cdfc0a20ea007d205b623",
-     "date": "2026-11-24",
-     "subject": "refactor(pdl): use British spelling PDL::ML::Token::Tokenisers"
     }
    ],
-   "count": 11,
+   "count": 1,
    "distribution": true,
    "head": "8b9961ea91b3690f659aba7aea2fadd5e11792ca",
+   "tag": "0.015",
+   "tag_date": "2026-12-27",
    "url": "https://github.com/PDLPorters/PDL-ML-Token-Tokenisers"
   },
   "PDL-ML-Transformers": {
@@ -5453,36 +2691,13 @@
      "date": "2026-12-25",
      "skipped": "ci",
      "subject": "ci: add issue-notify workflow"
-    },
-    {
-     "commit": "1bc3c4b1c0d438206fb90e5bbef89df2419c57a6",
-     "date": "2026-12-24",
-     "subject": "release: v0.002"
-    },
-    {
-     "commit": "35cf295b314a6ddb53410ea3ce02df29fdc38620",
-     "date": "2026-12-23",
-     "subject": "docs(Changes): add unreleased {{$NEXT}} entries"
-    },
-    {
-     "commit": "5c7cf08270d5b51d87be06f2dc1f53484d2cba82",
-     "date": "2026-12-22",
-     "subject": "chore: apply PDLPorters review hygiene (tests, pdldoc_add, ndarray wording, CI)"
-    },
-    {
-     "commit": "17f0a10b482861702eebec37e1cce13001c950be",
-     "date": "2026-12-19",
-     "subject": "Initial PDL-ML-Transformers 0.001 release from google-auth-library-perl"
-    },
-    {
-     "commit": "45e7d3bc9ab04c25812477b2d350aaeeb57dcd9a",
-     "date": "2026-12-12",
-     "subject": "Initial commit"
     }
    ],
-   "count": 6,
+   "count": 1,
    "distribution": true,
    "head": "4ceb69424030c9262fe519de07b232e812afb59c",
+   "tag": "0.002",
+   "tag_date": "2026-12-27",
    "url": "https://github.com/PDLPorters/PDL-ML-Transformers"
   },
   "PDL-ML-Vector-FAISS": {
@@ -5558,137 +2773,13 @@
      "commit": "40af59299435461af0462f75d23b75973e3e1a09",
      "date": "2026-12-24",
      "subject": "chore: apply PDLPorters review hygiene (tests, pdldoc_add, ndarray wording, CI)"
-    },
-    {
-     "commit": "9bd3cf51afdbe706980c735362375f5a84efed54",
-     "date": "2026-12-21",
-     "subject": "chore: bump version to 0.017 and update Changes"
-    },
-    {
-     "commit": "2a6af1eb8087f0073d0e5a1873bd79cc7e1557bf",
-     "date": "2026-12-20",
-     "subject": "build: remove PDL_USE_SYSTEM_LIBS override from Makefile.PL"
-    },
-    {
-     "commit": "01d215034592ba73201bf99cca1858184b815ef2",
-     "date": "2026-12-11",
-     "subject": "chore: bump version and Changes for release (sync galp 3b6402f5)"
-    },
-    {
-     "commit": "a248480b59eceaf1c4f070a02471946b9bcf7360",
-     "date": "2026-12-10",
-     "subject": "sync: ingest galp PR #71 cross-distro fixes (7a0f89b3)"
-    },
-    {
-     "commit": "e6c2d63079f064379c54abd4b1b89c2018e2c95b",
-     "date": "2026-12-10",
-     "subject": "sync: ingest galp PR #69 review & audit fixes (37f85c13)"
-    },
-    {
-     "commit": "db039a2bea0f7e227b870ee5a115bb2250240236",
-     "date": "2026-12-10",
-     "subject": "fix: address PR #66 review feedback and trim doc filler"
-    },
-    {
-     "commit": "c5b560ff5525809c57aeef9f08ed7671f0f88a1f",
-     "date": "2026-12-09",
-     "subject": "Sync Wave 1 RFC v6 updates from galp/PDL"
-    },
-    {
-     "commit": "95ded51b9b5b4257f07bd405f5d4ee6964507729",
-     "date": "2026-12-07",
-     "skipped": "merge",
-     "subject": "Merge pull request #4 from LLC-Technologies-Collier/chore/sync-galp-bump"
-    },
-    {
-     "commit": "b092d51460055689cec4c1e70b58547578decd3b",
-     "date": "2026-12-07",
-     "subject": "docs(ci): sync README.md and maint/verify-readme/Dockerfile.debian (libcrypt-dev / cppguess)"
-    },
-    {
-     "commit": "55c79defd525c5bccb7e4b4f45b817e83a10e4f2",
-     "date": "2026-12-07",
-     "subject": "chore: sync updates and bump version to 0.014 from google-auth-library-perl"
-    },
-    {
-     "commit": "ba75a4121d7e646b4f5615581366a48c5f081e1e",
-     "date": "2026-12-06",
-     "skipped": "merge",
-     "subject": "Merge pull request #3 from LLC-Technologies-Collier/ci/debian-armhf"
-    },
-    {
-     "commit": "d98e7f0e4e93d50559df6f48fa13d24d0ce13dc4",
-     "date": "2026-12-06",
-     "skipped": "ci",
-     "subject": "ci: add blocking Debian sid (amd64, arm64) and trixie/forky/sid (armhf) CI jobs"
-    },
-    {
-     "commit": "64fa3d102af3745d5bfa9f8d9ff40a39562e96c8",
-     "date": "2026-12-06",
-     "skipped": "merge",
-     "subject": "Merge pull request #2 from LLC-Technologies-Collier/feat/pkg-config-fallback"
-    },
-    {
-     "commit": "fe55b2805171e77ab17bdefe0f7db2c2346f6761",
-     "date": "2026-12-06",
-     "subject": "Prefer system pkg-config before Alien::* and exit 0 (NA) if unavailable (0.013)"
-    },
-    {
-     "commit": "dc656592134b98fb559a3603ea1049557f73e93e",
-     "date": "2026-12-01",
-     "skipped": "merge",
-     "subject": "Merge pull request #1 from LLC-Technologies-Collier/chore/pdl562-hardening"
-    },
-    {
-     "commit": "f464af2992773125cfd05588dd47fa92f98afb67",
-     "date": "2026-12-01",
-     "subject": "Bump version to 0.012"
-    },
-    {
-     "commit": "e3172e2c3f09f7e5f7f279f4fa5ab697e28deba7",
-     "date": "2026-12-01",
-     "subject": "Security hardening: bounds/null/overflow/validation checks"
-    },
-    {
-     "commit": "319093a5a49b21080fc4cc1096f83957eaf59eee",
-     "date": "2026-12-01",
-     "subject": "build: use Alien::* for native library flags in Makefile.PL and CI"
-    },
-    {
-     "commit": "1b15e029141bbeddd30e0bf91b9ff0fe1caed434",
-     "date": "2026-11-30",
-     "subject": "feat: add lib/PDL/Demos/FAISS.pm for PDL::Demos"
-    },
-    {
-     "commit": "2f6783091d45dd5665fddc1c5ca4381034309454",
-     "date": "2026-11-30",
-     "skipped": "ci",
-     "subject": "ci: use PDLPorters/devops install-dep-* action"
-    },
-    {
-     "commit": "6c2e3cc0de93ea93d2af55a1550e2b0a9d47a21b",
-     "date": "2026-11-25",
-     "subject": "docs: add Copyright 2026 Google LLC notice"
-    },
-    {
-     "commit": "cc34473bd3b19a063a4c545deb86c696890f13a5",
-     "date": "2026-11-25",
-     "subject": "build: harden Makefile.PL and native dep checks"
-    },
-    {
-     "commit": "5c0cda52446e8304522489500c199fdea2c6d57f",
-     "date": "2026-11-24",
-     "subject": "chore(pdl): bump all 12 PDL ML/IO distributions to 3-decimal version 0.011"
-    },
-    {
-     "commit": "aec1049653a7fcc0a892103dc363d78b316381b4",
-     "date": "2026-11-24",
-     "subject": "refactor(pdl): rename to PDL::ML::*/PDL::IO::* hierarchy, use XSMULTI, hard-depend ExtUtils::CppGuess, add TYPES POD"
     }
    ],
-   "count": 24,
+   "count": 6,
    "distribution": true,
    "head": "48da4d19d10d2a978facb3c137260538993e3e38",
+   "tag": "0.017",
+   "tag_date": "2026-12-27",
    "url": "https://github.com/PDLPorters/PDL-ML-Vector-FAISS"
   },
   "PDL-ML-Vision": {
@@ -5724,41 +2815,13 @@
      "commit": "7180fd9bc2c5e9be58fbf47e9f9e495c49ef9faa",
      "date": "2026-12-25",
      "subject": "feat: add imread/imwrite (PNM, PDL::IO::Pic, OpenCV) and wire PDL::Transform::OpenCV"
-    },
-    {
-     "commit": "70ba7cac2997fe8d9fe6063cde6365ec40837917",
-     "date": "2026-12-24",
-     "subject": "release: v0.002"
-    },
-    {
-     "commit": "d231b5e155dc3d64f4c06c86e49f39266616a95e",
-     "date": "2026-12-23",
-     "subject": "docs(Changes): add unreleased {{$NEXT}} entries"
-    },
-    {
-     "commit": "d267615e3ad717a091d880df68d667e92e3d7916",
-     "date": "2026-12-23",
-     "subject": "feat(Transforms): add fusable PDL::Transform ChannelAffine with try_fuse()"
-    },
-    {
-     "commit": "9e41d01e04fb14a02bf36a7fc138aa9092e96395",
-     "date": "2026-12-22",
-     "subject": "chore: apply PDLPorters review hygiene (tests, pdldoc_add, ndarray wording, CI)"
-    },
-    {
-     "commit": "5c9032efcb6e9b2a14e16201d7c92508968fad05",
-     "date": "2026-12-19",
-     "subject": "Initial PDL-ML-Vision 0.001 release from google-auth-library-perl"
-    },
-    {
-     "commit": "3298b879b9aaa25e5ec85be3ead0a02938355826",
-     "date": "2026-12-12",
-     "subject": "Initial commit"
     }
    ],
-   "count": 10,
+   "count": 4,
    "distribution": true,
    "head": "2493bed4b06bb5d93322688a79c67d94a84186e4",
+   "tag": "0.002",
+   "tag_date": "2026-12-27",
    "url": "https://github.com/PDLPorters/PDL-ML-Vision"
   },
   "PDL-Minuit": {
