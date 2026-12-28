@@ -38,6 +38,7 @@ Needs `git`, `curl` and a perl with PDL 2.106 or later.
 ```sh
 sh run_survey.sh                       # list, clone, read, count, report
 perl tools/find_function.pl parquet    # search the JSON by words
+perl tools/find_installable.pl 'moving average'    # like apropos, also over what is not installed
 perl tools/list_open_issues.pl         # open issues and pull requests, as Markdown
 prove t/
 ```
@@ -47,6 +48,8 @@ prove t/
 ```sh
 perl tools/write_report.pl results/functions.json results/repositories.tsv results/commits_after_tag.json > /dev/null
 ```
+
+`tools/find_installable.pl` is a prototype. It puts the documented functions of the survey in a temporary pdldoc database, searches it with PDL::Doc's own search, and lists the matches of the installed pdldoc databases apart from those that are not installed. The survey reads GitHub, so a function that it lists may not be in a CPAN release.
 
 `tools/list_open_issues.pl` is separate from the survey: it asks GitHub for the current state and saves nothing. It prints the number of open issues and pull requests of each repository, then their titles. GitHub's own lists: [issues](https://github.com/issues?q=is%3Aopen+is%3Aissue+org%3APDLPorters), [pull requests](https://github.com/pulls?q=is%3Aopen+is%3Apr+org%3APDLPorters).
 
@@ -64,6 +67,7 @@ The clones go into `clones/` and take about 125 MB (December 2026). A second run
 | `tools/count_commits_after_tag.pl` | step 5 |
 | `tools/write_report.pl` | JSON to `REPORT.md` |
 | `tools/find_function.pl` | word search |
+| `tools/find_installable.pl` | search with PDL::Doc, installed and not installed apart |
 | `tools/list_open_issues.pl` | open issues and pull requests of all the repositories |
 | `tools/compare_with_built.pl` | check against built pdldoc databases |
 

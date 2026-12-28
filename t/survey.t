@@ -197,6 +197,14 @@ SKIP: {
   like $report, qr/^No tag, and no .* \(1\): Site$/m, 'repositories that hold no distribution';
 }
 
+{    # find_installable.pl, on the made-up distribution, which is not installed
+  my $run = sub { qx{"$^X" @{[ map qq{"-I$_"}, @INC ]} "$FindBin::Bin/../tools/find_installable.pl" --survey "$dir/out.json" @_ 2>&1} };
+  my $found = $run->('"reference line"');
+  like $found, qr/^reference line\n  installed here: 0\n  not installed: 1\n    listed +PDL::Toy \[PDL-Toy\] +Has a reference line\.$/m, 'a function that is not installed';
+  like $run->('sumover'), qr/^  installed here: [1-9].*\n    sumover +PDL::Ufunc /m, 'and one that is';
+  like $run->('silent'), qr/not installed: 0$/m, 'subs without POD left out';
+}
+
 {    # list_open_issues.pl, with a curl that gives made-up answers
   my $item = sub {
     my ($repo, $number, $title, $updated, %more) = @_;
